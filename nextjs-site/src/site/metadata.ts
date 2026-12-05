@@ -3,6 +3,9 @@ import type { LegacyPageContent } from "@/src/site/legacy-content";
 import rawMetadataOverrides from "@/src/site/metadata-overrides.json";
 
 const defaultSocialImage = "https://himmp.net/assets/images/og-image.jpg";
+const socialImageAlt = new Map([
+  [defaultSocialImage, "HiMMP wordmark in pale green on a green background."]
+]);
 
 type MetadataOverrides = {
   title: Record<string, string>;
@@ -97,18 +100,15 @@ export function legacyContentToMetadata(content: LegacyPageContent): Metadata {
   };
 
   if (Object.keys(content.openGraph).length || openGraphImage) {
-    const openGraphType =
-      content.openGraph.type === "article" || content.openGraph.type === "website"
-        ? content.openGraph.type
-        : undefined;
-
     metadata.openGraph = {
-      ...(openGraphType ? { type: openGraphType } : {}),
+      type: content.openGraph.type === "article" ? "article" : "website",
       title: openGraphTitleFor(content),
       description: openGraphDescriptionFor(content),
       url: openGraphUrlFor(content),
       siteName: content.openGraph.site_name,
-      images: openGraphImage ? [openGraphImage] : undefined,
+      images: openGraphImage
+        ? [{ url: openGraphImage, alt: socialImageAlt.get(openGraphImage) }]
+        : undefined,
       locale: content.openGraph.locale
     };
   }
