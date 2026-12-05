@@ -4,7 +4,7 @@ import rawMetadataOverrides from "@/src/site/metadata-overrides.json";
 
 const defaultSocialImage = "https://himmp.net/assets/images/og-image.jpg";
 const socialImageAlt = new Map([
-  [defaultSocialImage, "HiMMP logo centred on a teal background."]
+  [defaultSocialImage, "HiMMP wordmark in pale green on a green background."]
 ]);
 
 type MetadataOverrides = {
