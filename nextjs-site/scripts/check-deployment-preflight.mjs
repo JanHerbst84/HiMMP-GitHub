@@ -196,6 +196,10 @@ for (const sourceFile of routeSourceFiles) {
   const ogUrl = firstAttr(html, /<meta\s+property="og:url"\s+content="([^"]+)"/i);
   const robots = metaContentBy(html, "name", "robots");
   const ogImage = metaContentBy(html, "property", "og:image");
+  const ogImageAlt = metaContentBy(html, "property", "og:image:alt");
+  const ogType = metaContentBy(html, "property", "og:type");
+  const sourceOgType = metaContentBy(sourceHtml, "property", "og:type");
+  const expectedOgType = sourceOgType === "article" ? "article" : "website";
   const robotsDirectives = metaDirectiveSet(robots);
   const expectedCanonical = metadataOverrides.canonical[sourceFile] ?? sourceCanonical;
   const expectedOgUrl = metadataOverrides.openGraphUrl[sourceFile] ?? sourceOgUrl ?? expectedCanonical;
@@ -212,6 +216,12 @@ for (const sourceFile of routeSourceFiles) {
 
   if (!ogImage) {
     fail(`${sourceFile}: missing Open Graph image`);
+  } else if (!ogImageAlt?.trim()) {
+    fail(`${sourceFile}: missing Open Graph image alt text`);
+  }
+
+  if (ogType !== expectedOgType) {
+    fail(`${sourceFile}: og:type is ${ogType ?? "missing"}, expected ${expectedOgType}`);
   }
 
   if (expectedCanonical && !urlsEqual(canonical, expectedCanonical)) {
