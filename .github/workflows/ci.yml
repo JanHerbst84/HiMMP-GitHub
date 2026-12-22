@@ -33,7 +33,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v6
         with:
-          node-version: 24.22.1
+          node-version: 24.24.0
           cache: npm
           cache-dependency-path: nextjs-site/package-lock.json
       - run: npm ci
@@ -124,7 +124,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v6
         with:
-          node-version: 24.22.1
+          node-version: 24.24.0
 
       - name: Verify vendored tools offline
         run: python3 tools/vendor/vendor_sync.py check --offline

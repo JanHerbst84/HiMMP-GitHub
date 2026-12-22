@@ -56,7 +56,7 @@ checks the exported sitemap after `npm run build`.
 ## CI and required checks
 
 GitHub Actions runs on pull requests and on pushes to `main`, using Node
-24.22.1 and a clean `npm ci` install. The proposed required checks are:
+24.24.0 and a clean `npm ci` install. The proposed required checks are:
 
 - **Static export and browser QA** builds the production static export with the
   45 MP3s tracked in Git. It runs the deployment preflight locally on the
