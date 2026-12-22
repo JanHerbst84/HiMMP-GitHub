@@ -2324,6 +2324,20 @@
 <script>
     document.addEventListener('DOMContentLoaded', function() {
         const navButtons = document.querySelectorAll('.section-nav-button');
+        const sectionNav = document.querySelector('.publication-section-nav');
+
+        // The pills wrap differently with viewport width and font size.
+        if (sectionNav) {
+            const updateNavHeight = () => {
+                document.documentElement.style.setProperty('--publications-nav-height', `${sectionNav.offsetHeight}px`);
+            };
+            updateNavHeight();
+            if ('ResizeObserver' in window) {
+                new ResizeObserver(updateNavHeight).observe(sectionNav);
+            } else {
+                window.addEventListener('resize', updateNavHeight);
+            }
+        }
 
         navButtons.forEach(button => {
             button.addEventListener('click', function() {

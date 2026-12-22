@@ -310,11 +310,88 @@ for (const width of [1280, 390, 375, 320]) {
           .map((child) => Math.round(child.getBoundingClientRect().right - right)).filter((excess) => excess > 0);
       });
       expect(overflow).toEqual([]);
+      const clippedText = await details.locator(".publication-title").evaluateAll((titles) =>
+        titles.flatMap((title) => {
+          const { left, right } = title.getBoundingClientRect();
+          const text = document.createRange();
+          text.selectNodeContents(title);
+          const clipped = [...text.getClientRects()].some((line) => line.left < left - 1 || line.right > right + 1);
+          return clipped ? [title.textContent?.trim()] : [];
+        })
+      );
+      expect(clippedText, "publication titles fit their text columns").toEqual([]);
       const [outer, inner] = await Promise.all([details.boundingBox(), details.locator(".panel").boundingBox()]);
       expect(inner!.width).toBeCloseTo(outer!.width, 0);
     }
   });
 }
+
+for (const mode of [...themes, "without JavaScript"] as const) {
+  test.describe(`Publications at 320 × 568 (${mode})`, () => {
+    test.use({ javaScriptEnabled: mode !== "without JavaScript", viewport: { width: 320, height: 568 } });
+
+    test("keyboard focus clears the sticky section bar immediately", async ({ page }) => {
+      if (mode !== "without JavaScript") {
+        await page.addInitScript((theme) => localStorage.setItem("himmp-theme", theme), mode);
+      }
+      await page.goto("/publications.html");
+      await page.evaluate(() => document.fonts.ready);
+      if (mode === "dark") {
+        await page.addStyleTag({ content: ".section-nav-button { font-size: 120%; }" });
+        await expect.poll(() => page.locator(".publication-section-nav").evaluate((nav) => {
+          const height = getComputedStyle(document.documentElement).getPropertyValue("--publications-nav-height");
+          return height === `${(nav as HTMLElement).offsetHeight}px`;
+        })).toBe(true);
+      }
+      const lastOutputLink = page.locator("#himmp-outputs a[href]").last();
+      const firstSummary = page.locator(".publications-accordion summary").first();
+      const firstLink = firstSummary.locator("+ .panel a[href]").first();
+
+      async function expectClear(target: Locator) {
+        const state = await target.evaluate((element) => {
+          const nav = document.querySelector(".publication-section-nav")!.getBoundingClientRect();
+          const focused = element.getBoundingClientRect();
+          return {
+            focused: document.activeElement === element,
+            outlined: /^(solid|auto)$/.test(getComputedStyle(element).outlineStyle),
+            clearOfBar: focused.top >= nav.bottom + 3,
+            inViewport: focused.bottom <= window.innerHeight - 3
+          };
+        });
+        expect.soft(state).toEqual({ focused: true, outlined: true, clearOfBar: true, inViewport: true });
+      }
+
+      await lastOutputLink.focus();
+      await page.keyboard.press("Tab");
+      await expectClear(firstSummary);
+      await page.keyboard.press("Enter");
+      await page.keyboard.press("Tab");
+      await expectClear(firstLink);
+    });
+  });
+}
+
+test("Publications section buttons keep the jump position on keyboard navigation at 320px", async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 568 });
+  await page.goto("/publications.html");
+  await page.evaluate(() => document.fonts.ready);
+  const first = page.locator('[data-target="herbst-publications"]');
+  const second = page.locator('[data-target="mynett-publications"]');
+  await first.focus();
+  await page.keyboard.press("Enter");
+  await expect.poll(() => page.locator("#herbst-publications").evaluate((section) => {
+    const nav = document.querySelector(".publication-section-nav")!.getBoundingClientRect();
+    return Math.round(section.getBoundingClientRect().top - nav.bottom);
+  })).toBe(16);
+  const scrollPosition = await page.evaluate(() => window.scrollY);
+
+  await page.keyboard.press("Tab");
+  await expect(second).toBeFocused();
+  expect(await page.evaluate(() => window.scrollY)).toBe(scrollPosition);
+  await page.keyboard.press("Shift+Tab");
+  await expect(first).toBeFocused();
+  expect(await page.evaluate(() => window.scrollY)).toBe(scrollPosition);
+});
 
 test("Publications section buttons scroll to a closed panel's button", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
