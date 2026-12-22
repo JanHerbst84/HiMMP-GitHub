@@ -257,6 +257,7 @@ At 768 px, removing “our” changes the line wrapping in the Team page’s pro
 | `/findings/05-naturalistic.html` | Sidebar: The Evolution of Natural | Sidebar: The evolution of natural | 1 |
 | `/findings/05-naturalistic.html` | Minimize | Minimise | 8 |
 | `/findings/05-naturalistic.html` | quantization | quantisation | 8 |
+| `/findings/05-naturalistic.html` | favor | favour | 8 |
 | `/findings/06-hyperreal.html` | All Chapters | All chapters | 1 |
 | `/findings/06-hyperreal.html` | Challenges and Limitations | Challenges and limitations | 1 |
 | `/findings/06-hyperreal.html` | Chapter 6 — The hyperreal approach &#124; HiMMP Findings | Chapter 6 — The hyperreal approach &#124; HiMMP findings | 1 |
@@ -414,6 +415,7 @@ At 768 px, removing “our” changes the line wrapping in the Team page’s pro
 | `/findings/10-spatial.html` | Call to Action 2 | Call to action 2 | 1 |
 | `/findings/10-spatial.html` | Sidebar: Reverb as a Strategic Tool | Sidebar: Reverb as a strategic tool | 1 |
 | `/findings/10-spatial.html` | maximizing | maximising | 8 |
+| `/findings/10-spatial.html` | maximize | maximise | 8 |
 | `/findings/11-subjective.html` | All Chapters | All chapters | 1 |
 | `/findings/11-subjective.html` | Balancing Act | Balancing act | 1 |
 | `/findings/11-subjective.html` | Beyond Technical Definitions | Beyond technical definitions | 1 |
@@ -475,6 +477,7 @@ At 768 px, removing “our” changes the line wrapping in the Team page’s pro
 | `/findings/12-application.html` | Typical Approach | Typical approach | 1 |
 | `/findings/12-application.html` | Analyze | Analyse | 8 |
 | `/findings/12-application.html` | hybridization | hybridisation | 8 |
+| `/findings/12-application.html` | favor | favour | 8 |
 | `/findings/13-future.html` | Access the Full Dataset → | Access the full dataset → | 1 |
 | `/findings/13-future.html` | All Chapters | All chapters | 1 |
 | `/findings/13-future.html` | Beyond Western Production Paradigms | Beyond Western production paradigms | 1 |
@@ -503,8 +506,8 @@ At 768 px, removing “our” changes the line wrapping in the Team page’s pro
 | `/findings/14-recommended-reading.html` | Listen to Audio Examples | Listen to audio examples | 1 |
 | `/findings/14-recommended-reading.html` | Navigate Chapters | Navigate chapters | 1 |
 | `/findings/14-recommended-reading.html` | Professional Production Guide | Professional production guide | 1 |
-| `/findings/14-recommended-reading.html` | Volume 1: Theoretical Framework | Volume 1: theoretical framework | 1 |
-| `/findings/14-recommended-reading.html` | Volume 2: Producer Case Studies | Volume 2: producer case studies | 1 |
+| `/findings/14-recommended-reading.html` | Volume 1: Theoretical Framework | Volume 1: Theoretical framework | 1 |
+| `/findings/14-recommended-reading.html` | Volume 2: Producer Case Studies | Volume 2: Producer case studies | 1 |
 | `/findings/14-recommended-reading.html` | Watch Producer Videos | Watch producer videos | 1 |
 | `/findings/14-recommended-reading.html` | ← Prev: Ch. 13 Future Directions | ← Prev: Ch. 13 Future directions | 1 |
 | `/findings/14-recommended-reading.html` | This guide | Heaviness in Metal Music Production: A Practical Guide | 3 |
