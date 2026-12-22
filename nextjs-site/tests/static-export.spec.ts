@@ -1,5 +1,6 @@
-import { expect, type Page, test } from "@playwright/test";
+import { expect, type Page } from "@playwright/test";
 import { legacyRoutes } from "../src/site/routes";
+import { test } from "./site-test";
 
 const legacyPaths = legacyRoutes.map((route) =>
   route.sourceFile === "index.html" ? "/index.html" : `/${route.sourceFile}`

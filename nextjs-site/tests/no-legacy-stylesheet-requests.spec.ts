@@ -12,7 +12,8 @@
  * See `docs/nextjs-phase-2-far-goal.md` criterion 1.
  */
 
-import { test, expect } from "@playwright/test";
+import { expect } from "@playwright/test";
+import { test } from "./site-test";
 
 test.describe.configure({ mode: "default" });
 
