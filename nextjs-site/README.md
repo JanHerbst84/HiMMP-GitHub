@@ -61,16 +61,17 @@ GitHub Actions runs on pull requests and on pushes to `main`, using Node
 - **Static export and browser QA** builds the production static export with the
   45 MP3s tracked in Git. It runs the deployment preflight locally on the
   runner, all five export parity gates, contrast, JSON-LD, inline-style checks,
-  and the full Playwright suite with Playwright-managed Chromium.
+  the production dependency audit, and the full Playwright suite with
+  Playwright-managed Chromium.
 - **Vendor, visual ledger, and PHP hardening** checks the vendored tools
   offline, validates the review ledger against the PR base or previous
   `main` commit, and runs the sitemap, audit-equivalence, and PHP hardening
   regression tests. The PHP tests use temporary state and require no secrets.
 
 The [CI audit ledger](../docs/reviews/2026-12-22-ci/visual-ledger.md) explains the
-advisory token-coverage, standalone site-audit, and production dependency
-findings. The Playwright layout regression checks and standalone audit tool
-errors remain blocking. The workflow has read-only repository permissions.
+advisory token-coverage and standalone site-audit findings. The Playwright
+layout regression checks and standalone audit tool errors remain blocking.
+The workflow has read-only repository permissions.
 Deployments are manual. Dependabot checks npm and GitHub Actions weekly
 and groups minor and patch updates by ecosystem.
 

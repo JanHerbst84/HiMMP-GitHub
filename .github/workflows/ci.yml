@@ -39,9 +39,7 @@ jobs:
       - run: npm ci
       - run: npm run typecheck
 
-      # CI3 in docs/reviews/2026-12-22-ci/visual-ledger.md.
       - name: Audit production dependencies
-        continue-on-error: true
         run: npm audit --omit=dev
 
       - name: Build the production export with audio
