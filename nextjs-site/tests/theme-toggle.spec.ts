@@ -91,4 +91,34 @@ test.describe("D-9-d theme toggle", () => {
     expect(bodyBg).toBe("rgb(242, 239, 232)");
     await ctx.close();
   });
+
+  test("the Team university logo has a light backing only in dark mode", async ({ page }) => {
+    await page.emulateMedia({ colorScheme: "dark" });
+    await page.addInitScript(() => localStorage.setItem("himmp-theme", "light"));
+    await page.goto("/team.html", { waitUntil: "domcontentloaded" });
+
+    const toggle = page.locator("button.theme-toggle");
+    const logo = page.locator(".university-logo-container img");
+    const paper = await page.evaluate(() => {
+      const swatch = document.createElement("span");
+      swatch.style.backgroundColor = "var(--color-paper)";
+      document.body.append(swatch);
+      const color = getComputedStyle(swatch).backgroundColor;
+      swatch.remove();
+      return color;
+    });
+    await expect(toggle).toHaveAttribute("data-theme-choice", "light");
+    await expect(logo).toHaveCSS("background-color", "rgba(0, 0, 0, 0)");
+
+    await page.emulateMedia({ colorScheme: "light" });
+    await toggle.click();
+    await expect(toggle).toHaveAttribute("data-theme-choice", "dark");
+    await expect(logo).toHaveCSS("background-color", paper);
+
+    await toggle.click();
+    await expect(toggle).toHaveAttribute("data-theme-choice", "system");
+    await expect(logo).toHaveCSS("background-color", "rgba(0, 0, 0, 0)");
+    await page.emulateMedia({ colorScheme: "dark" });
+    await expect(logo).toHaveCSS("background-color", paper);
+  });
 });

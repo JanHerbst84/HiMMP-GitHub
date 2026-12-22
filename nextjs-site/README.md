@@ -65,7 +65,12 @@ npm run typecheck
 npm run test:e2e
 python3 tools/vendor/vendor_sync.py check --offline
 python3 tools/vendor/site_freshness.py site-harness.json --repo ..
+python3 tools/vendor/visual_review_ledger.py site-harness.json --repo .. --base origin/main
 ```
+
+Run the ledger validator before pushing a UI change. It compares the branch and
+working tree with the merge base of `origin/main` and requires a changed,
+valid review ledger for paths covered by the harness.
 
 The browser suite audits all 27 public pages at six viewport widths. It uses
 the lightweight export and a contact-token fixture. For the standalone audit
@@ -78,9 +83,10 @@ php -S 127.0.0.1:4173 -t out scripts/serve-site-harness.php
 ```
 
 ```bash
-python3 tools/vendor/site_audit.py site-harness.json --json > /tmp/himmp-audit.json
-python3 -c 'import json; print(json.dumps([entry["path"] for entry in json.load(open("site-harness.json"))["routes"]]))' > /tmp/himmp-routes.json
-python3 tools/vendor/site_review_shots.py site-harness.json --changed /tmp/himmp-routes.json --out /tmp/himmp-review
+mkdir -p .migration/harness-review
+python3 tools/vendor/site_audit.py site-harness.json --json > .migration/harness-review/audit.json
+python3 -c 'import json; print(json.dumps([entry["path"] for entry in json.load(open("site-harness.json"))["routes"]]))' > .migration/harness-review/routes.json
+python3 tools/vendor/site_review_shots.py site-harness.json --changed .migration/harness-review/routes.json --out .migration/harness-review/packet
 ```
 
 Use the explicit route list above for header, footer, layout and asset

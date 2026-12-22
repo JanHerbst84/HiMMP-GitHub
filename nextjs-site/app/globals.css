@@ -4250,8 +4250,8 @@ html a.download-link {
   text-decoration-color: var(--color-chrome-fg);
 }
 
-/* The linked university wordmark keeps its brand colours on a light field. */
-[data-page="team"] .university-logo-container img {
+/* In dark mode, the linked wordmark needs a light field for its brand blue. */
+[data-theme="dark"] [data-page="team"] .university-logo-container img {
   background-color: var(--color-paper);
 }
 
@@ -4261,6 +4261,9 @@ html a.download-link {
 }
 
 @media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) [data-page="team"] .university-logo-container img {
+    background-color: var(--color-paper);
+  }
   :root:not([data-theme="light"]) [data-page="audio"] .mix-comparison-player audio,
   :root:not([data-theme="light"]) [data-page="audio"] .mix-player audio {
     color-scheme: dark;

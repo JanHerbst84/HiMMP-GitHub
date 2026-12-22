@@ -3,6 +3,15 @@
 The run reports identify the original `packet-himmp` and the final
 `packet2-himmp` review packets.
 
+The PNG names below identify captures in those original review packets.
+The repository keeps the dispositions and the Playwright checks for the
+fixes. Use the [capture procedure](../../../nextjs-site/README.md#shared-website-harness)
+to generate a packet from a checkout. The original pass-2 packet is 124 MB,
+so this branch keeps the PNGs with the review evidence.
+
+HiMMP has no CI workflow. The same procedure documents the local ledger
+validator command for checking UI changes before pushing.
+
 The packet covers all 27 routes in the production export. Each page has six
 fold screenshots and two full-page captures. The automated audit retains the
 80-character running-text limit and the 240 px blank-band limit. The
@@ -38,12 +47,12 @@ its decoded image width.
 | V13 | Contact, 390 px | Missing partner logos in the footer, A028/S1 | warning | rejected | The three logos appear above the links in `after-010-390-001.png` and all three decoded when scrolled into view on the live page. Footer spacing is tracked separately. |
 | V14 | Chapter 11 | The copyright line reads “Â© 2025”, B070/B072 | high | fixed | The exported notice begins with “© 2025”. The UTF-8 smoke and the full visible-text comparison assert the corrected string against the archived baseline with this exact correction. |
 | V15 | Chapter 13 | The copyright line reads “Â© 2025”, B076/B078 | high | fixed | The same two checks cover chapter 13. The root HTML archive remains byte-identical. |
-| V16 | All chapters and glossary, 1440 px | The current chapter can start below the scrollable sidebar fold, A039/A042 and B A1 | high | fixed | The initial scroll stays inside the sticky sidebar. Playwright verifies the page stays at the top and the sidebar can scroll back to Guide home. See chapter 14 in `after-027-1440-005.png` and glossary in `after-015-1440-005.png`. |
+| V16 | All chapters and glossary, 1440 px | The current chapter can start below the scrollable sidebar fold, A039/A042 and B A1 | high | fixed | The sidebar reveals the current chapter the first time it is visible. Playwright covers direct desktop entry, expansion from a compact viewport, and retaining the reader's scroll position after a desktop resize. See chapter 14 in `after-027-1440-005.png` and glossary in `after-015-1440-005.png` for the original reveal. |
 | V17 | About | The dark AHRC wordmark is hard to read, A004/A006 | high | to-JPH | The wordmark is an unlinked brand mark, and “Arts and Humanities Research Council” appears in the preceding text. Decide whether to use a lighter field for visual legibility. [W3C, Understanding Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html#logos) |
-| V18 | Team | The linked University of Huddersfield wordmark is hard to read, A010/A012 | high | fixed | The logo is the university link's sole visible content. Its opaque brand blue `#003876` now sits on the existing light paper token, about 10.4:1 against `#f6f3ec`. The logo asset is unchanged. |
+| V18 | Team | The linked University of Huddersfield wordmark is hard to read in dark mode, A010/A012 | high | fixed | In dark mode the logo's opaque brand blue `#003876` sits on the paper token. The rendered background measured `#f6eef0` in Chromium for about 10.1:1 contrast. In light mode the image is transparent over the existing pale panel. Playwright verifies both explicit and system theme choices. |
 | V19 | Publications | Section navigation buttons look like browser defaults, A013–A015 | high | fixed | Theme tokens supply a solid border and mint fill. The active section is underlined to distinguish it without colour and from a hovered button. Playwright checks the style and existing section/accordion interaction. |
 | V20 | Videos | Section navigation buttons look like browser defaults, A020 | high | fixed | Uses the same shared button treatment and retains the existing active-button navigation test. |
-| V21 | Audio | The download lines look like plain text, A022–A024 | warning | fixed | All nine existing download links get the site's underlined link treatment. Playwright checks all nine. |
+| V21 | Audio | The download lines look like plain text, A022–A024 | warning | fixed | All nine existing download links get the site's underlined link treatment. Hover and keyboard focus change the underline colour. Removing the old grey hover background keeps the pale text on the higher-contrast dark pill. Playwright checks that all nine are underlined. |
 | V22 | Chapters, 768 px | Hero pushes the first body paragraph to around y=638, B A11 | high | to-JPH | Decide how much first-fold reading space to reclaim alongside the title-width discussion. |
 | V23 | Chapters, 1440 px | Empty zones above and below the bottom navigation, B A2 | high | to-JPH | Review the desktop chapter-ending spacing as one composition. The blind review measures roughly 297 px and 223 px. |
 | V24 | Chapters, 390 px | Long empty bands surround the stacked bottom navigation, B A16 | high | to-JPH | Review the mobile navigation spacing with the desktop version. The blind review measures about 243 px and 343 px. |
@@ -58,7 +67,7 @@ its decoded image width.
 | V33 | Shared viewport | 10 px strip near the right edge, A S3 and B A10/A15/A18 | warning | rejected | The captures show a 1430 px content area at 1440 px and a 758 px content area at 768 px. The strip is the browser scrollbar gutter. |
 | V34 | Shared hero | Background photography is very dark, A S4 and B A14 | warning | deferred | Keep the current artwork treatment pending a shared hero review. |
 | V35 | Shared navigation | All links underlined and the active route is hard to discern, A S5 and B A9 | warning | deferred | Shared navigation styling is outside the approved fixes. |
-| V36 | Home | Outlined calls to action look faint, A001/A003 | high | deferred | Button contrast on Home is a separate issue from the section and audio controls authorised here. |
+| V36 | Home | Outlined calls to action look faint, A001/A003 | high | deferred | HiMMP site maintainers to measure Home button contrast against the hero image in both themes during the Home layout review. |
 | V37 | Home | Archive cards' buttons end at different heights, A003 | warning | deferred | Review card-height and CTA alignment together. |
 | V38 | Home | Paired information columns put buttons at different heights, A003 | warning | deferred | Review paired-column alignment together. |
 | V39 | Home | “Project Archive & Key Outputs” has unique all-caps styling, A003 | warning | deferred | Typography hierarchy is outside this slice. |
@@ -78,7 +87,7 @@ its decoded image width.
 | V53 | Team | Striped rules run into Producers and Artists headings, A012 | warning | deferred | Review the section-title treatment with Publications. |
 | V54 | Team | Researcher cards end at different heights, A012 | warning | deferred | The cards have different lengths of copy. Review their alignment with the Team grid. |
 | V55 | Team | Advisory Board alignment changes to centred, A012 | warning | deferred | Review the shared section grid before re-aligning this block. |
-| V56 | Publications | Accordions run edge to edge, A015 | high | deferred | Real layout issue outside the approved section-button styling. |
+| V56 | Publications | Accordions run edge to edge, A015 | high | deferred | HiMMP site maintainers to compare accordion insets with the Publications content grid at desktop and phone widths during the Publications layout review. |
 | V57 | Publications | Year panel ends short of its card, A015 | warning | deferred | Review publication-card padding with the card treatment. |
 | V58 | Publications | Last card rows are partly filled, A015 | warning | deferred | Existing item counts leave spare grid columns. Review together with card layout. |
 | V59 | Publications | Striped rule collides with project outputs heading, A015 | warning | deferred | Review the heading treatment with Team. |
@@ -90,7 +99,7 @@ its decoded image width.
 | V65 | Findings, 768 px | Gap below the title and close introduction paragraphs, A017 | warning | deferred | Review the guide's first fold alongside V28. |
 | V66 | Videos | Hero buttons are indented from the title, A020/A021 | warning | deferred | Hero alignment is outside the approved section-button fix. |
 | V67 | Videos | Introduction callout is 8 px below the hero, A020 | warning | deferred | Review post-hero spacing consistently with Audio. |
-| V68 | Audio | The Key Findings Guide link appears on a line by itself, A022–A024 | high | deferred | The existing introduction's link styling is separate from the download affordance. |
+| V68 | Audio | The Key Findings Guide link appears on a line by itself, A022–A024 | high | deferred | HiMMP site maintainers to review the introduction's line breaks and link placement alongside the Audio hero in V73. |
 | V69 | Audio | Context box is 8 px below the hero, A023/A024 | warning | deferred | Review post-hero spacing consistently with Videos. |
 | V70 | Audio | Team download sits inside a card and the producer downloads outside, A024 | warning | deferred | Link styling is fixed in V21. Card placement needs a separate decision. |
 | V71 | Audio | Left edges shift down the page, A024 | warning | deferred | Review the audio sections' alignment in a dedicated layout pass. |
@@ -118,7 +127,7 @@ its decoded image width.
 | V93 | Chapters, 768 px | Titles wrap early, including Meta-Instrument, A041 and B A12 | warning | to-JPH | Review title width with the tablet hero-height decision in V22. |
 | V94 | Chapters, 768 px | Compact chapter bar has a different left inset, A038/A041 and B A13 | warning | deferred | Review the horizontal inset with the broader compact-header grid. |
 | V95 | Glossary | Heading is repeated inside the definitions, B043–B045 | warning | deferred | Removing it would change authored content. |
-| V96 | Glossary | Long, single-column glossary without an index, B043/B045 | high | deferred | Designing a lookup aid is outside this slice. |
+| V96 | Glossary | Long, single-column glossary without an index, B043/B045 | high | deferred | HiMMP site maintainers to review an alphabetical jump index on phone and desktop in the Glossary navigation pass. |
 | V97 | Glossary | Final page leaves a vacant next-link slot, B045 | warning | rejected | The glossary is the last route in the guide sequence and has only a preceding chapter. This is the existing terminal paging behavior. |
 | V98 | Glossary, 390 px | Compact navigation repeats the title and takes two lines, B043/B044 | warning | deferred | The disclosure reports the current page. Review its label with compact navigation. |
 | V99 | Glossary | Definition spacing differs from chapter prose, B044 | warning | deferred | Review glossary list typography in a glossary-specific pass. |
@@ -144,5 +153,5 @@ its decoded image width.
 | V119 | Glossary | No citation or Explore the Research block, review B comparison | warning | deferred | Confirm desired chapter-end treatment for the glossary before adding content. |
 | V120 | Chapters, 390 and 768 px | Top previous/next cards disappear and the chapter list collapses, review B comparison | warning | rejected | This is the responsive navigation arrangement. The closed disclosure exposes the chapter list when opened and bottom paging remains available. |
 | V121 | Chapters 8 and 12 | Table captions have numbers while some cited figures lack them, review B comparison | warning | deferred | Give caption numbering a content review alongside V100. |
-| V122 | End of chapters 11–12 | Sidebar section links can extend below the viewport, B072/B075 | warning | fixed | V16 retains native scrolling through the full chapter list and makes the current chapter visible on arrival. Section links remain reachable within the scrollable panel. |
+| V122 | End of chapters 11–12 | Sidebar section links can extend below the viewport, B072/B075 | warning | deferred | At 1440×900, one of five section links in chapter 11 and three of five in chapter 12 are initially below the sidebar fold, matching main. V16 reveals the chapter link. The section links remain reachable by scrolling the panel. HiMMP site maintainers to review section-list placement in a separate Findings navigation pass. |
 | V123 | Chapter 12, 390 px | Table text appeared about 5 px wider than the surrounding prose, B073 | warning | deferred | V115 tracks mobile table layout. The Playwright width gates cover document overflow. |

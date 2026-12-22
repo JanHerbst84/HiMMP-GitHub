@@ -13,7 +13,7 @@ export function FindingsReaderPanel({ children }: { children: ReactNode }) {
     // Scroll the sidebar alone, keeping the chapter hero and any deep link
     // at the page's existing scroll position.
     const revealCurrent = () => {
-      if (!panel.clientHeight) return;
+      if (!panel.clientHeight) return false;
       const bounds = panel.getBoundingClientRect();
       const link = current.getBoundingClientRect();
       const edgePadding = 8;
@@ -22,10 +22,16 @@ export function FindingsReaderPanel({ children }: { children: ReactNode }) {
       } else if (link.top < bounds.top + edgePadding) {
         panel.scrollTop += Math.floor(link.top - bounds.top - edgePadding);
       }
+      return true;
     };
 
-    revealCurrent();
-    const observer = new ResizeObserver(revealCurrent);
+    if (revealCurrent()) return;
+
+    // A compact viewport hides the sidebar. Reveal the chapter when the
+    // sidebar first appears, then leave later scrolling to the reader.
+    const observer = new ResizeObserver(() => {
+      if (revealCurrent()) observer.disconnect();
+    });
     observer.observe(panel);
     return () => observer.disconnect();
   }, []);

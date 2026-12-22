@@ -804,7 +804,7 @@ test.describe("static export legacy route smoke", () => {
     expect(unexpectedFailures).toEqual([]);
   });
 
-  test("desktop chapter sidebar starts with the current chapter in view", async ({ page }) => {
+  test("desktop chapter sidebar reveals the current chapter once without overriding manual scrolling", async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
     for (const route of ["/findings/14-recommended-reading.html", "/findings/glossary.html"]) {
       await page.goto(route);
@@ -813,7 +813,25 @@ test.describe("static export legacy route smoke", () => {
       expect(await page.evaluate(() => window.scrollY)).toBe(0);
       await sidebar.evaluate((panel) => { panel.scrollTop = 0; });
       await expect(sidebar.getByRole("link", { name: "Guide home" })).toBeInViewport({ ratio: 1 });
+      await page.setViewportSize({ width: 1440, height: 890 });
+      // Let the browser deliver resize observations before checking the scroll position.
+      const scrollTop = await sidebar.evaluate((panel) => new Promise<number>((resolve) => {
+        requestAnimationFrame(() => requestAnimationFrame(() => resolve(panel.scrollTop)));
+      }));
+      expect(scrollTop).toBe(0);
+      await page.setViewportSize({ width: 1440, height: 900 });
     }
+  });
+
+  test("a chapter sidebar first revealed at desktop width scrolls to the current chapter", async ({ page }) => {
+    await page.setViewportSize({ width: 768, height: 900 });
+    await page.goto("/findings/14-recommended-reading.html");
+    const sidebar = page.locator(".findings-reader-panel");
+    await expect(sidebar).toBeHidden();
+
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await expect(sidebar.locator('[aria-current="page"]')).toBeInViewport({ ratio: 1 });
+    expect(await page.evaluate(() => window.scrollY)).toBe(0);
   });
 
   test("chapter copyright notices render as UTF-8", async ({ page }) => {
