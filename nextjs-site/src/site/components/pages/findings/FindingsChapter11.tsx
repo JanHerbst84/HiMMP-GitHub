@@ -11,6 +11,8 @@
  * component calls (D-3-a) so the chapter audio surfaces own their
  * markup and state. D-3-b retired the controller; nothing
  * DOM-walks chapter audio surfaces any more.
+ * This chapter also carries a markup correction from `correctSource`
+ * in that script.
  */
 export type FindingsChapterHeading = { id: string; text: string };
 

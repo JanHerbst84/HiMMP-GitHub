@@ -486,24 +486,29 @@ test.describe("static export legacy route smoke", () => {
     await expect(mynettNavButton).toHaveClass(/active/);
     await expect(mynettNavButton).toHaveCSS("text-decoration-line", "underline");
 
-    const firstAccordion = page.locator("button.accordion").first();
-    const secondAccordion = page.locator("button.accordion").nth(1);
+    const firstAccordion = page.locator("summary.accordion").first();
+    const secondAccordion = page.locator("summary.accordion").nth(1);
     const firstPanel = firstAccordion.locator("+ .panel");
     const secondPanel = secondAccordion.locator("+ .panel");
+    const disclosures = page.locator(".publications-accordion");
 
     await firstAccordion.click();
-    await expect(firstAccordion).toHaveClass(/active/);
-    await expect
-      .poll(() => firstPanel.evaluate((panel) => (panel as HTMLElement).style.maxHeight))
-      .toMatch(/px$/);
+    await expect(disclosures.first()).toHaveAttribute("open");
+    await expect(firstPanel).toBeVisible();
 
     await secondAccordion.click();
-    await expect(firstAccordion).not.toHaveClass(/active/);
-    await expect.poll(() => firstPanel.evaluate((panel) => (panel as HTMLElement).style.maxHeight)).toBe("");
-    await expect(secondAccordion).toHaveClass(/active/);
-    await expect
-      .poll(() => secondPanel.evaluate((panel) => (panel as HTMLElement).style.maxHeight))
-      .toMatch(/px$/);
+    await expect(disclosures.first()).not.toHaveAttribute("open");
+    await expect(firstPanel).toBeHidden();
+    await expect(disclosures.nth(1)).toHaveAttribute("open");
+    await expect(secondPanel).toBeVisible();
+
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await mynettNavButton.click();
+    await expect.poll(async () => page.locator("#mynett-publications").evaluate((section) => {
+      const nav = document.querySelector(".publication-section-nav")!;
+      const gap = section.getBoundingClientRect().top - nav.getBoundingClientRect().bottom;
+      return gap >= 0 && gap <= 40;
+    })).toBe(true);
 
     await waitForLocalResponses();
     expect(unexpectedFailures).toEqual([]);

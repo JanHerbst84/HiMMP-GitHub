@@ -18,14 +18,10 @@
  *
  * - section-nav-button scrolling (5 buttons + scroll-to-target +
  *   active-section-highlight) — same pattern as the videos page.
- * - accordion toggle behaviour for the 4 `<button class="accordion">`
- *   sections.
  * - publication-section-nav highlight on scroll.
  *
- * All three scripts come through the standard
- * <LegacyScripts scripts={content.bodyScripts}> path in the route
- * file. They only ADD event listeners; they do not write to React-
- * managed DOM, so no hydration race is expected.
+ * The route retains the legacy section navigation scripts. The 4
+ * accordion sections are native <details> and need no script.
  *
  * `parity:text` byte-compares visible <main> text against the
  * legacy file and confirms zero content drift — this is the
@@ -91,7 +87,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Media</div>
                         <div className="publication-content">
@@ -102,7 +98,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Dataset</div>
                         <div className="publication-content">
@@ -136,7 +132,7 @@ export function PublicationsPage() {
                         </div>
                     </div>
                 </div>
-                
+
                 <h4 className="section-heading">Books</h4>
                 <div className="publication-grid">
                     <div className="publication-card">
@@ -172,7 +168,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Book</div>
                         <div className="publication-content">
@@ -190,10 +186,10 @@ export function PublicationsPage() {
                         </div>
                     </div>
                 </div>
-                
+
                 <h4 className="section-heading">Articles and chapters</h4>
                 <div className="publication-grid">
-                    
+
                    <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -243,8 +239,8 @@ export function PublicationsPage() {
 
                         </div>
                     </div>
-                    
-                    
+
+
                     <div className="publication-card">
                         <div className="publication-type">Chapter</div>
                         <div className="publication-content">
@@ -260,7 +256,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -276,7 +272,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Chapter</div>
                         <div className="publication-content">
@@ -292,7 +288,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -308,7 +304,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -324,7 +320,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -340,7 +336,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -356,7 +352,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -372,7 +368,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -388,7 +384,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -408,9 +404,10 @@ export function PublicationsPage() {
             </div>
         </section>
 
-        <button className="accordion">Prof. Dr. Dr. Jan Herbst // HiMMP Principal Investigator</button>
+        <details id="herbst-publications" className="publications-accordion" name="publications-accordion">
+        <summary className="accordion">Prof. Dr. Dr. Jan Herbst // HiMMP Principal Investigator</summary>
         <div className="panel">
-            <section className="content-section researcher-publications" id="herbst-publications" style={{ paddingTop: "20px" }}>
+            <section className="content-section researcher-publications" style={{ paddingTop: "20px" }}>
                 <div className="container">
                     <h4 className="section-heading">Books (selection)</h4>
                 <div className="publication-grid">
@@ -428,7 +425,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Book</div>
                         <div className="publication-content">
@@ -444,7 +441,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Book</div>
                         <div className="publication-content">
@@ -459,7 +456,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Book</div>
                         <div className="publication-content">
@@ -475,7 +472,7 @@ export function PublicationsPage() {
                         </div>
                     </div>
                 </div>
-                
+
                 <h4 className="section-heading">Academic Articles (selection)</h4>
                 <ul className="publication-list">
                     <li className="publication-item">
@@ -488,7 +485,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Metal Music Studies, 9(1), pp. 27–58</div>
                         <a href="https://janherbst.net/publications/research_articles/Boddington%20&%20Herbst%202023%20-%20Harmonic%20Structures.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2022</div>
                         <div className="publication-title">Dissonance in Metal Music: Musical and Sociocultural Reasons for Metal's Appreciation of Dissonance</div>
@@ -499,7 +496,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Metal Music Studies, 8(3), pp. 351–379</div>
                         <a href="https://janherbst.net/publications/research_articles/Swallow%20&%20Herbst%202022%20-%20Dissonance%20in%20Metal%20Music.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2022</div>
                         <div className="publication-title">Keeper of the Seven Keys: Audio Heritage in Metal Music Production</div>
@@ -509,7 +506,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Metal Music Studies, 8(1), pp. 109–126</div>
                         <a href="https://janherbst.net/publications/research_articles/Herbst%202022%20-%20Keeper.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2021</div>
                         <div className="publication-title">Teutonic Metal: Effects of Place- and Mythology-Based Labels on Record Production</div>
@@ -520,7 +517,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">International Journal of the Sociology of Leisure, 4, pp. 291–313</div>
                         <a href="https://doi.org/10.1007/s41978-021-00084-5" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2022</div>
                         <div className="publication-title">The Recording Industry as the Enemy? A Case Study of Early West German Metal Music</div>
@@ -530,7 +527,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">International Journal of the Sociology of Leisure, 5, pp. 229–254</div>
                         <a href="https://link.springer.com/article/10.1007%2Fs41978-021-00098-z" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2021</div>
                         <div className="publication-title">The Politics of Rammstein's Sound: Decoding a Production Aesthetic</div>
@@ -540,7 +537,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Journal of Popular Music Studies, 33(2), pp. 51–76</div>
                         <a href="https://janherbst.net/publications/research_articles/Herbst%202021%20-%20Politics.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2021</div>
                         <div className="publication-title">Culture-Specific Production and Performance Characteristics. An Interview Study with "Teutonic" Metal Producers</div>
@@ -550,7 +547,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Metal Music Studies, 7(3), pp. 445–467</div>
                         <a href="http://gfpm-samples.de/Samples18/Herbst2.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2020</div>
                         <div className="publication-title">Metronomic Precision of 'Teutonic Metal': A Methodological Challenge for Rhythm and Performance Research</div>
@@ -560,7 +557,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">ASPM Samples, 18, pp. 1–27</div>
                         <a href="http://gfpm-samples.de/Samples18/Herbst.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2020</div>
                         <div className="publication-title">Sonic Signatures in Metal Music Production. Teutonic vs British vs American Sound</div>
@@ -570,7 +567,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">ASPM Samples, 18, pp. 1–26</div>
                         <a href="https://janherbst.net/publications/research_articles/Herbst%202020%20-%20From%20Bach%20to%20Helloween.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2020</div>
                         <div className="publication-title">From Bach to Helloween. "Teutonic" Stereotypes in the History of Popular Music</div>
@@ -580,7 +577,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Metal Music Studies, 6(1), pp. 87–108</div>
                         <a href="https://janherbst.net/publications/research_articles/Herbst%202019%20-%20Distortion%20and%20Rock%20Guitar%20Harmony.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2019</div>
                         <div className="publication-title">Distortion and Rock Guitar Harmony. The Influence of Distortion Level and Structural Complexity on Acoustic Features and Perceived Pleasantness of Guitar Chords</div>
@@ -590,7 +587,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Music Perception, 36(4), pp. 335-352</div>
                         <a href="https://janherbst.net/publications/research_articles/Herbst%202019%20-%20Formation.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2019</div>
                         <div className="publication-title">The Formation of the West German Power Metal Scene and the Question of a "Teutonic" Sound</div>
@@ -600,7 +597,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Metal Music Studies, 5(2), pp. 201–223</div>
                         <a href="https://janherbst.net/publications/research_articles/Herbst%202019%20-%20Old%20Sounds.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2019</div>
                         <div className="publication-title">Old Sounds with New Technologies? Examining the Creative Potential of Guitar "Profiling" Technology and the Future of Metal Music from Producers' Perspectives</div>
@@ -610,7 +607,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Metal Music Studies, 5(1), pp. 53–69</div>
                         <a href="https://janherbst.net/publications/research_articles/Herbst%20et%20al%202018%20-%20Profiling.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2018</div>
                         <div className="publication-title">Guitar Profiling Technology in Metal Music Production: Public Reception, Capability, Consequences and Perspectives</div>
@@ -622,7 +619,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Metal Music Studies, 4(3), pp. 481-506</div>
                         <a href="https://janherbst.net/publications/research_articles/Herbst%202018%20-%20Heaviness.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2018</div>
                         <div className="publication-title">Heaviness and the Electric Guitar: Considering the Interaction Between Distortion and Harmonic Structures</div>
@@ -632,7 +629,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Metal Music Studies, 4(1), pp. 95–113</div>
                         <a href="https://janherbst.net/publications/research_articles/Herbst%202017%20-%20Historical%20Development.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2017</div>
                         <div className="publication-title">Historical Development, Sound Aesthetics and Production Techniques of the Distorted Electric Guitar in Metal Music</div>
@@ -643,7 +640,7 @@ export function PublicationsPage() {
                         <a href="https://www.psycharchives.org/bitstream/20.500.12034/2420/1/27_2017_02_Herbst.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
                 </ul>
-                
+
                 <h4 className="section-heading">Book Chapters</h4>
                 <ul className="publication-list">
                     <li className="publication-item">
@@ -654,7 +651,7 @@ export function PublicationsPage() {
                         </div>
                         <div className="publication-meta">In Oliver Seibt, Martin Ringsmut & David-Emil Wickström (eds). Made in Germany. Abingdon: Routledge, pp. 81–89</div>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2020</div>
                         <div className="publication-title">Views of German Producers on "Teutonic" metal: Production Approaches and Generational Effects</div>
@@ -664,7 +661,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">In Ralf von Appen & Thorsten Hindrichs (eds). One Nation Under a Groove. Nation als Kategorie populärer Musik?. Bielefeld: transcript, 183–206</div>
                         <a href="https://janherbst.net/publications/chapters/Herbst%202020%20-%20Views%20of%20German%20Producers%20on%20Teutonic%20Metal.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Download</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2017</div>
                         <div className="publication-title">Influence of Distortion on Guitar Chord Structures: Acoustic Effects and Perceptual Correlates</div>
@@ -675,7 +672,7 @@ export function PublicationsPage() {
                         <a href="#" className="external-link">Download</a>
                     </li>
                 </ul>
-                
+
                 <h4 className="section-heading">Thesis</h4>
                 <ul className="publication-list">
                     <li className="publication-item">
@@ -687,7 +684,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Higher Doctorate by Publication, Leuphana University of Lüneburg</div>
                         <a href="https://doi.org/10.48548/pubdata-1664" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2023</div>
                         <div className="publication-title">Metal Music in the Federal Republic of Germany in the 1980s and 1990s: Record Production, Industry, and Heritage</div>
@@ -698,15 +695,17 @@ export function PublicationsPage() {
                         <a href="https://pure.hud.ac.uk/en/studentTheses/metal-music-in-the-federal-republic-of-germany-in-the-1980s-and-1" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
                 </ul>
-                
+
                     <p className="see-more-link">The complete list of Jan's published work is available <a href="https://pure.hud.ac.uk/en/persons/jan-herbst" className="external-link">here</a>.</p>
                 </div>
             </section>
         </div>
+        </details>
 
-        <button className="accordion">Dr. Mark Mynett // HiMMP Co-Investigator</button>
+        <details id="mynett-publications" className="publications-accordion" name="publications-accordion">
+        <summary className="accordion">Dr. Mark Mynett // HiMMP Co-Investigator</summary>
         <div className="panel">
-            <section className="content-section researcher-publications" id="mynett-publications" style={{ paddingTop: "20px" }}>
+            <section className="content-section researcher-publications" style={{ paddingTop: "20px" }}>
                 <div className="container">
                     <h4 className="section-heading">Thesis</h4>
                 <ul className="publication-list">
@@ -751,7 +750,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Metal Music Studies, 5(3), pp. 297–313</div>
                         <a href="https://www.ingentaconnect.com/contentone/intellect/mms/2019/00000005/00000003/art00002" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2012</div>
                         <div className="publication-title">Achieving Intelligibility whilst Maintaining Heaviness when Producing Contemporary Metal Music</div>
@@ -761,7 +760,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Journal on the Art of Record Production, 6</div>
                         <a href="https://www.arpjournal.com/asarpwp/achieving-intelligibility-whilst-maintaining-heaviness-when-producing-contemporary-metal-music" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2011</div>
                         <div className="publication-title">Sound at Source: The Creative Practice of Re-Heading, Dampening and Drum Tuning for the Contemporary Metal Genre</div>
@@ -784,7 +783,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">In Simon Zagorski-Thomas & Andrew Bourbon (eds). The Bloomsbury Handbook of Music Production. London: Bloomsbury, pp. 293–302</div>
                         <a href="https://www.bloomsbury.com/us/the-bloomsbury-handbook-of-music-production-9781501334047" className="external-link" target="_blank" rel="noopener noreferrer">Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2019</div>
                         <div className="publication-title">Heaviness in Three Dimensions: The Use of Sonic Space in Contemporary Metal Music Production</div>
@@ -794,7 +793,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">In Simon Zagorski-Thomas, Katia Isakoff, Sophie Stévance & Serge Lacasse (eds). The Art of Record Production: Creative Practice in the Studio. Abingdon: Routledge, pp. 66–79</div>
                         <a href="https://www.routledge.com/The-Art-of-Record-Production-Creative-Practice-in-the-Studio/Zagorski-Thomas-Isakoff-Lacasse-Stevance/p/book/9781138205161" className="external-link" target="_blank" rel="noopener noreferrer">Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2016</div>
                         <div className="publication-title">The Distortion Paradox: Analysing Contemporary Metal Production</div>
@@ -804,7 +803,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">In Andy R. Brown, Karl Spracklen, Keith Kahn-Harris & Niall Scott (eds). Global Metal Music and Culture: Current Directions in Metal Studies. Abingdon: Routledge, pp. 68–87</div>
                         <a href="https://www.routledge.com/Global-Metal-Music-and-Culture-Current-Directions-in-Metal-Studies-1st/Brown-Spracklen-Kahn-Harris-Scott/p/book/9781138822382" className="external-link" target="_blank" rel="noopener noreferrer">Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-year">2010</div>
                         <div className="publication-title">Intelligent Equalisation Principles and Techniques for Minimising Masking when Mixing the Extreme Modern Metal Genre</div>
@@ -834,7 +833,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -849,7 +848,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -864,7 +863,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -876,7 +875,7 @@ export function PublicationsPage() {
                             <div className="publication-meta">Computer Music, 12/2010, pp. 63–70</div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -891,7 +890,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -906,7 +905,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -921,7 +920,7 @@ export function PublicationsPage() {
                             </div>
                         </div>
                     </div>
-                    
+
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
                         <div className="publication-content">
@@ -937,15 +936,17 @@ export function PublicationsPage() {
                         </div>
                     </div>
                 </div>
-                
+
                     <p className="see-more-link">The complete list of Mark's published work is available <a href="https://pure.hud.ac.uk/en/persons/mark-mynett" className="external-link" target="_blank" rel="noopener noreferrer">here</a>.</p>
                 </div>
             </section>
         </div>
+        </details>
 
-        <button className="accordion">Additional Research // Bibliography</button>
+        <details id="other-research" className="publications-accordion" name="publications-accordion">
+        <summary className="accordion">Additional Research // Bibliography</summary>
         <div className="panel">
-            <section className="content-section bibliography-section" id="other-research" style={{ paddingTop: "20px" }}>
+            <section className="content-section bibliography-section" style={{ paddingTop: "20px" }}>
                 <div className="container">
                     <h4 className="section-heading">Academic Texts</h4>
                 <ul className="publication-list">
@@ -958,7 +959,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">In Paul D. Greene & Thomas Porcello (eds). Wired for Sound. Engineering and Technology in Sonic Cultures. Connecticut: Wesleyan University Press, pp. 181–197</div>
                         <a href="https://www.hfsbooks.com/books/wired-for-sound-greene-porcello/" className="external-link" target="_blank" rel="noopener noreferrer">Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">Was macht Musik "hart"? Klangliche Merkmale zur genreübergreifenden Identifikation musikalischer Härte ('What makes music "heavy"?')</div>
                         <div className="publication-authors">
@@ -969,7 +970,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Fortschritte der Akustik. DAGA 2017, 43th German Annual Conference for Acoustics, Kiel, 3–5 March, pp. 186–89</div>
                         <a href="https://homepage.univie.ac.at/christoph.reuter/unterwegs/DAGA2017_Paper_Czedik-Eysenberg_Knauf_Reuter.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">"Hardness" as a Semantic Audio Descriptor for Music Using Automatic Feature Extraction</div>
                         <div className="publication-authors">
@@ -980,7 +981,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Informatik 2017, Chemnitz</div>
                         <a href="https://www.researchgate.net/publication/320373714_Hardness_as_a_semantic_audio_descriptor_for_music_using_automatic_feature_extraction" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">Extended Range Guitars: Cultural Impact, Specifications, and the Context of a Mix</div>
                         <div className="publication-authors">
@@ -989,7 +990,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">MA thesis, California State University</div>
                         <a href="https://www.academia.edu/11771703/Extended_Range_Guitars_Cultural_Impact_Specifications_and_the_Context_of_a_Mix" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">Musical Style, Ideology, and Mythology in Norwegian Black Metal</div>
                         <div className="publication-authors">
@@ -998,7 +999,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">In Jeremy Wallach, Harris M. Berger & Paul D. Greene (eds). Metal Rules the Globe. Heavy Metal Music Around the World. Durham: Duke University Press, pp. 180–199</div>
                         <a href="https://read.dukeupress.edu/books/book/1452/chapter-abstract/169796/Musical-Style-Ideology-and-Mythology-in-Norwegian?redirectedFrom=fulltext" className="external-link" target="_blank" rel="noopener noreferrer">Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">Difficulty as Heaviness: Links Between Rhythmic Difficulty and Perceived Heaviness in the Music of Meshuggah and The Dillinger Escape Plan</div>
                         <div className="publication-authors">
@@ -1007,7 +1008,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Metal Music Studies, 3(1), pp. 433–458</div>
                         <a href="https://www.ingentaconnect.com/content/intellect/mms/2018/00000004/00000003/art00003" className="external-link" target="_blank" rel="noopener noreferrer">Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">Discordant Systems: Uses and Meanings of Rhythmic Difficulty in the Music of Meshuggah and Related Extreme and Progressive Metal Bands</div>
                         <div className="publication-authors">
@@ -1016,7 +1017,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Major thesis, University of Virginia</div>
                         <a href="https://libraetd.lib.virginia.edu/public_view/f7623c97q" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">Dealing with the 3rd: Anatomy of distorted chords and subsequent compositional features of classic heavy metal</div>
                         <div className="publication-authors">
@@ -1025,7 +1026,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">In Toni-Matti Karjalainen & Kimi Kärki (eds). Modern Heavy Metal. Markets, Practices and Cultures. Helsinki, Finland: Aalto University, pp. 393–403</div>
                         <a href="https://pdfs.semanticscholar.org/b2e2/c20f8fe3ad45d39bc8f5623b50100338e35c.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">What Makes Heavy Metal 'Heavy'?</div>
                         <div className="publication-authors">
@@ -1034,7 +1035,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">The Journal of Aesthetics and Art Criticism, 80(1), pp. 70–82</div>
                         <a href="https://doi.org/10.1093/jaac/kpab065" className="external-link" target="_blank" rel="noopener noreferrer">Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">Blacker than Death: Recollecting the "Black Turn" in Metal Aesthetics</div>
                         <div className="publication-authors">
@@ -1043,7 +1044,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Journal of Popular Music Studies, 25, pp. 240–257</div>
                         <a href="https://digitalcommons.uri.edu/cgi/viewcontent.cgi?article=1034&context=com_facpubs" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">Sound, Technology, and the Interpretation in Subcultures of Heavy Music Production</div>
                         <div className="publication-authors">
@@ -1052,7 +1053,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">PhD thesis, Pittsburgh University</div>
                         <a href="https://core.ac.uk/download/pdf/12207017.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">Genre and Expression in Extreme Metal Music, ca. 1990–2015</div>
                         <div className="publication-authors">
@@ -1061,7 +1062,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">PhD thesis, McGill University</div>
                         <a href="https://www.academia.edu/24562305/Genre_and_Expression_in_Extreme_Metal_Music_ca_1990_2015" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">"It's kind of in the middle": The 'Mid-Fi' Aesthetic: Toward a New Designation of Black Metal Aesthetic of Recording. The Case of the Québec Black Metal Scene</div>
                         <div className="publication-authors">
@@ -1070,7 +1071,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">In Gullö, J.O., Rambarran, S., & Isakoff, K., (Eds.), Proceedings of the 12th Art of Record Production Conference Mono: Stereo: Multi. Stockholm: Royal College of Music, pp. 267–286</div>
                         <a href="https://www.arpjournal.com/asarpwp/wp-content/uploads/2021/12/Mei-Ra-St-Laurent_ARP2019.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">Production Perspectives of Heavy Metal Record Producers</div>
                         <div className="publication-authors">
@@ -1079,7 +1080,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Popular Music, 38(3), pp. 498–517</div>
                         <a href="https://cris.winchester.ac.uk/ws/portalfiles/portal/2648727/271019_Thomas_ProductionHeavyMetal_withstatement.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">The Development of Technology and its Influence on Recorded Heavy Metal Music 1969-2015</div>
                         <div className="publication-authors">
@@ -1088,7 +1089,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">PhD thesis, University of Hull</div>
                         <a href="https://www.academia.edu/25049600/The_Development_of_Technology_and_its_Influence_on_Recorded_Heavy_Metal_Music_1969_2015" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">Outlining the Fundamental Production Aesthetics of Commercial Heavy Metal Music Utilising Systematic Empirical Analysis</div>
                         <div className="publication-authors">
@@ -1097,7 +1098,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">The Art of Record Production Conference, Cardiff</div>
                         <a href="https://www.artofrecordproduction.com/aorpjoom/arp-conferences/arp-archive-conference-papers/21-arp-2009/117-turner-2009" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">Heaviness: A Key Concept of Metal Music Through the Lens of Deleuzian Philosophy</div>
                         <div className="publication-authors">
@@ -1106,7 +1107,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Studia de Cultura, 14(3), pp. 53–62</div>
                         <a href="https://doi.org/10.24917/20837275.14.3.4" className="external-link" target="_blank" rel="noopener noreferrer">Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">Tracking Timbral Changes in Metal Productions from 1990 to 2013</div>
                         <div className="publication-authors">
@@ -1115,7 +1116,7 @@ export function PublicationsPage() {
                         <div className="publication-meta">Metal Music Studies, 1(1), pp. 39–68</div>
                         <a href="https://www.ingentaconnect.com/content/intellect/mms/2014/00000001/00000001/art00004" className="external-link" target="_blank" rel="noopener noreferrer">Access</a>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title">Real and Unreal Performances: The Interaction of Recording Technology and Rock Drum Kit Performance</div>
                         <div className="publication-authors">
@@ -1128,33 +1129,35 @@ export function PublicationsPage() {
                 </div>
             </section>
         </div>
+        </details>
 
-        <button className="accordion">Professional Resources</button>
+        <details id="professional-resources" className="publications-accordion" name="publications-accordion">
+        <summary className="accordion">Professional Resources</summary>
         <div className="panel">
-            <section className="content-section bibliography-section" id="professional-resources" style={{ paddingTop: "20px" }}>
+            <section className="content-section bibliography-section" style={{ paddingTop: "20px" }}>
                 <div className="container">
                 <h4 className="section-heading">Professional Resources</h4>
                 <ul className="publication-list">
                     <li className="publication-item">
                         <div className="publication-title"><a href="https://www.youtube.com/channel/UCsP-jKD7lKkfBZZ-wfzTocQ" target="_blank">Mark Mynett's YouTube channel with tutorials and video interviews with renowned metal producers</a></div>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title"><a href="https://www.youtube.com/watch?v=f-Uy9d2H2ak" target="_blank">Mark Mynett's tutorial to recording and mixing metal music</a></div>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title"><a href="https://www.soundonsound.com/" target="_blank">Sound on Sound: Useful (online) magazine and forum for music production with many resources for rock and metal</a></div>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title"><a href="https://www.nailthemix.com/" target="_blank">Nail the Mix: Online recording school for metal production with monthly mix-throughs by internationally renowned producers</a></div>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title"><a href="https://www.pensadosplace.tv/category/into-the-lair" target="_blank">Pensado's Place – Into the Lair: Not focused on metal, but tons of studio tricks by renowned mixing engineer Dave Pensado</a></div>
                     </li>
-                    
+
                     <li className="publication-item">
                         <div className="publication-title"><a href="https://www.recordproduction.com/" target="_blank">Record Production: Great resource for all sorts of recording, engineering and production</a></div>
                     </li>
@@ -1162,6 +1165,7 @@ export function PublicationsPage() {
                 </div>
             </section>
         </div>
+        </details>
     </main>
   );
 }
