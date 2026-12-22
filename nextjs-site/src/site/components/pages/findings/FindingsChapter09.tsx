@@ -24,9 +24,9 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter09Headings: FindingsChapterHeading[] = [
-  { id: "guitar-tone-development", text: "Guitar Tone Development" },
-  { id: "bass-guitar-processing", text: "Bass Guitar Processing" },
-  { id: "practical-implementation", text: "Practical Implementation" }
+  { id: "guitar-tone-development", text: "Guitar tone development" },
+  { id: "bass-guitar-processing", text: "Bass guitar processing" },
+  { id: "practical-implementation", text: "Practical implementation" }
 ];
 
 export function FindingsChapter09() {
@@ -36,14 +36,14 @@ export function FindingsChapter09() {
       <div className="hero-overlay"></div>
       <div className="container">
         <div className="hero-content">
-          <h1 className="hero-title">Chapter 9: Guitar &amp; Bass Engineering</h1>
+          <h1 className="hero-title">Chapter 9: Guitar &amp; bass engineering</h1>
           <p className="hero-text">Low-end management, dynamic EQ, and the wall of sound.</p>
         </div>
       </div>
     </section>
     <div className="chapter-section-nav">
       <div className="container">
-        <h3>Navigate Chapters</h3>
+        <h3>Navigate chapters</h3>
         <div className="chapter-nav-buttons">
           <a href="./01-introduction.html" className="chapter-nav-button">Ch. 1</a>
           <a href="./02-producers.html" className="chapter-nav-button">Ch. 2</a>
@@ -64,10 +64,10 @@ export function FindingsChapter09() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'9'" } as Record<string, string>}>
-        <p>Guitar and bass processing form the tonal centre of metal production, as they occupy the majority of the frequency spectrum and define the music's textural character. Our research documented different approaches to engineering these instruments, with specific techniques that varied dramatically between producers, yet shared common conceptual foundations.</p>
+        <p>Guitar and bass processing form the tonal centre of metal music production, as they occupy the majority of the frequency spectrum and define the music's textural character. Our research documented different approaches to engineering these instruments, with specific techniques that varied dramatically between producers, yet shared common conceptual foundations.</p>
 
-        <h2 id="guitar-tone-development">Guitar Tone Development</h2>
-        <p>All producers agreed that guitar heaviness begins at the source, with appropriate amplification, cabinet selection, and microphone placement. In the 'In Solitude' mix, all producers but Scheps and Exeter reamped the provided DI tracks or used amplifier simulation<sup id="ref-1"><a href="#endnote-1">1</a></sup> to craft their signature high-gain sound, rather than working with pre-recorded guitar tracks (Figure 9.1). This approach emphasizes a central principle: in metal production, the foundational guitar tone must be established before mixing begins.</p>
+        <h2 id="guitar-tone-development">Guitar tone development</h2>
+        <p>All producers agreed that guitar heaviness begins at the source, with appropriate amplification, cabinet selection, and microphone placement. In the 'In Solitude' mix, all producers but Scheps and Exeter reamped the provided DI tracks or used amplifier simulation<sup id="ref-1"><a href="#endnote-1">1</a></sup> to craft their signature high-gain sound, rather than working with pre-recorded guitar tracks (Figure 9.1). This approach emphasises a central principle: in metal production, the foundational guitar tone must be established before mixing begins.</p>
 
         <div className="figure figure-numbered">
           <ChapterFigure src="Figures/Fig9.1_Amp1.png" alt="Virtual amplifier simulation in Middleton's mix, using his signature STL Tonality amplifier" />
@@ -83,7 +83,7 @@ export function FindingsChapter09() {
         <p>'I would compress the bass frequencies of the guitar whenever the guitarist palm-mutes and causes a low-end build-up', Nordström explained. 'In practice, I set a multiband compressor on guitars that kicks in around &lt;200 Hz whenever needed to reduce ~2-3 dB on chugging parts'. This selective compression maintains guitar heaviness while creating space for other elements to cut through.</p>
 
         <aside className="sidebar-box">
-          <strong>Sidebar: Understanding the Chugging Problem</strong>
+          <strong>Sidebar: Understanding the chugging problem</strong>
           <p>Palm‑muted passages create substantial low‑frequency energy that can mask bass and kick. Solutions range from frequency‑specific dynamic EQ to sidechain networks. Controlling this interaction is essential for clarity and power in modern metal production.</p>
         </aside>
         <blockquote className="pull-quote">
@@ -104,7 +104,7 @@ export function FindingsChapter09() {
         <p>As Andrew Scheps noted, 'In modern metal, guitars often act as much in the low-end as the bass does because bass is distorted and thus has a lot of mid content... their low-end is being borrowed by the guitars'. This inversion of traditional frequency allocation creates the characteristic "wall of sound" effect where guitars and bass blend into a unified low-end mass rather than occupying separate spectral regions.</p>
 
         <ul>
-          <li><strong>Width Enhancement Strategies:</strong> Stereo guitar treatment revealed another spectrum of approaches. All producers double-tracked rhythm guitars (panning one take left, another right), but with significant variations in implementation. All producers but Odeholm employed quad-tracking<sup id="ref-5"><a href="#endnote-5">5</a></sup> for enhanced thickness. Getgood and Middleton applied psychoacoustic widening techniques<sup id="ref-6"><a href="#endnote-6">6</a></sup> to create a stereo spread that exceeded the natural width of panned guitars. Exeter and Scheps achieved similar width through EQ differentiation: they applied slightly different equalization to left and right guitar channels, creating a perceived width enhancement without dedicated widening processors (Figures 9.2–9.3).</li>
+          <li><strong>Width Enhancement Strategies:</strong> Stereo guitar treatment revealed another spectrum of approaches. All producers double-tracked rhythm guitars (panning one take left, another right), but with significant variations in implementation. All producers but Odeholm employed quad-tracking<sup id="ref-5"><a href="#endnote-5">5</a></sup> for enhanced thickness. Getgood and Middleton applied psychoacoustic widening techniques<sup id="ref-6"><a href="#endnote-6">6</a></sup> to create a stereo spread that exceeded the natural width of panned guitars. Exeter and Scheps achieved similar width through EQ differentiation: they applied slightly different equalisation to left and right guitar channels, creating a perceived width enhancement without dedicated widening processors (Figures 9.2–9.3).</li>
         </ul>
 
         <div className="figure figure-numbered">
@@ -117,10 +117,10 @@ export function FindingsChapter09() {
           <div className="figure-caption">Different EQ settings in the mixes of Mike Exeter and Andrew Scheps, creating an asymmetrical stereo impression comparably wide to other symmetrical mixes.</div>
         </div>
 
-        <p>Our analysis showed that distinct EQ treatment between channels could create a stereo image as expansive as specialized widening techniques and offer a more transparent alternative to psychoacoustic processing.</p>
+        <p>Our analysis showed that distinct EQ treatment between channels could create a stereo image as expansive as specialised widening techniques and offer a more transparent alternative to psychoacoustic processing.</p>
 
-        <div className="mix-comparison-embed" aria-label="Interactive Mix Comparison">
-          <h3>Interactive Mix Comparison</h3>
+        <div className="mix-comparison-embed" aria-label="Interactive mix comparison">
+          <h3>Interactive mix comparison</h3>
           <p className="embed-intro">A/B low-end management and stereo width strategies across producers.</p>
           <MixComparisonEmbed note={"Tip: Focus on palm-muted passages and bass definition."} mixes={[
         { src: "../assets/audio/HiMMP.mp3", name: "HiMMP Team", label: "HiMMP" },
@@ -136,7 +136,7 @@ export function FindingsChapter09() {
         </div>
 
         <div className="mix-comparison-embed" aria-label="Interactive Guitar Stem Comparison">
-          <h3>Isolated Guitar Stems Comparison</h3>
+          <h3>Isolated guitar stems comparison</h3>
           <p className="embed-intro">Compare isolated guitar processing to hear stereo width, low-end management, and tonal characteristics across producers.</p>
           <MixComparisonEmbed note={"Tip: Listen for palm-mute control, stereo width, and frequency allocation."} mixes={[
         { src: "../assets/audio/stems/guitars/himmp.mp3", name: "HiMMP Team", label: "HiMMP" },
@@ -151,7 +151,7 @@ export function FindingsChapter09() {
       ]} waveformHeights={[65, 47, 66, 46, 51, 51, 67, 82, 58, 86, 74, 73, 72, 71, 91, 66, 92, 88, 75, 68, 75, 90, 92, 74, 74, 84, 92, 90, 92, 92, 81, 85, 67, 92, 83, 69, 77, 80, 56, 87, 75, 73, 62, 83, 48, 51, 45, 63]} />
         </div>
 
-        <h2 id="bass-guitar-processing">Bass Guitar Processing</h2>
+        <h2 id="bass-guitar-processing">Bass guitar processing</h2>
         <p>Bass treatment varied considerably between producers, which reflects different conceptual approaches to its role in the meta-instrument:</p>
         <ul>
           <li><strong>Extreme Dynamic Control:</strong> All producers applied substantial compression to bass but with varying philosophies. Bogren, Getgood, and Middleton employed aggressive limiting<sup id="ref-7"><a href="#endnote-7">7</a></sup> and multiband compression to create what Odeholm described as a 'sausage of low-end', an extremely consistent dynamic profile where every note maintains identical power regardless of playing dynamics. This approach ensures the bass foundation remains stable throughout various performance techniques.</li>
@@ -166,7 +166,7 @@ export function FindingsChapter09() {
         <p>Odeholm, however, challenged convention by applying 'heavy distortion across the entire bass spectrum', considering it essential for consistency. This technique requires exceptional control to avoid creating mud, but when executed correctly, it creates a bass tone that simultaneously provides low-end foundation and midrange aggression.</p>
 
         <div className="mix-comparison-embed" aria-label="Interactive Bass Stem Comparison">
-          <h3>Isolated Bass Stems Comparison</h3>
+          <h3>Isolated bass stems comparison</h3>
           <p className="embed-intro">Compare isolated bass processing to hear dynamic control, distortion techniques, and frequency management across producers.</p>
           <MixComparisonEmbed note={"Tip: Listen for compression consistency, distortion character, and low-end power."} mixes={[
         { src: "../assets/audio/stems/bass/himmp.mp3", name: "HiMMP Team", label: "HiMMP" },
@@ -181,7 +181,7 @@ export function FindingsChapter09() {
       ]} waveformHeights={[47, 44, 42, 71, 63, 45, 85, 82, 66, 71, 77, 75, 57, 92, 81, 91, 92, 92, 92, 92, 74, 92, 66, 85, 92, 92, 92, 89, 92, 92, 64, 78, 85, 91, 60, 91, 71, 85, 86, 84, 75, 81, 57, 50, 75, 54, 54, 73]} />
         </div>
 
-        <h2 id="practical-implementation">Practical Implementation</h2>
+        <h2 id="practical-implementation">Practical implementation</h2>
         <p>The research documented that regardless of philosophical approach, achieving heavy guitar and bass sounds involves addressing several universal challenges:</p>
         <ul>
           <li><strong>Palm-mute control:</strong> Managing the resonant booms that occur during chugging passages through multiband compression or dynamic EQ.</li>
@@ -203,17 +203,17 @@ export function FindingsChapter09() {
         </blockquote>
 
         <aside className="sidebar-box">
-          <strong>Call to Action 1</strong>
+          <strong>Call to action 1</strong>
           <p>Explore the development of guitar and bass production techniques by comparing the isolated stems from different producers' mixes. Pay particular attention to how each producer balances low-end frequencies between kick, bass, and guitar, and how they manage midrange to prevent masking of other instruments.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <strong>Call to Action 2</strong>
+          <strong>Call to action 2</strong>
           <p>Download the guitar and bass DIs from our research archive and experiment with different approaches to frequency allocation and dynamic management. Create one mix using traditional separation techniques and another using meta-instrument concepts, then compare the resulting heaviness and clarity.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <h3>Key Heuristics</h3>
+          <h3>Key heuristics</h3>
           <ul>
             <li>Remember that perceived guitar heaviness often lives in the low-mid and midrange articulation, not just in extended low frequencies.</li>
             <li>Let bass and guitars share the low-end job intelligently: avoid duplicated energy that creates mud without adding weight.</li>
@@ -226,7 +226,7 @@ export function FindingsChapter09() {
         <h2 id="endnotes">Endnotes</h2>
         <ol className="endnotes">
           <li id="endnote-1">Software plugins that replicate hardware amplifiers, cabinets, and microphones. <a className="backref" href="#ref-1">↩</a></li>
-          <li id="endnote-2">Equalization with compression-like controls for specific frequency bands. <a className="backref" href="#ref-2">↩</a></li>
+          <li id="endnote-2">Equalisation with compression-like controls for specific frequency bands. <a className="backref" href="#ref-2">↩</a></li>
           <li id="endnote-3">Overlap with and obscure. <a className="backref" href="#ref-3">↩</a></li>
           <li id="endnote-4">Removing frequencies below a specific point. <a className="backref" href="#ref-4">↩</a></li>
           <li id="endnote-5">Recording and blending four takes of the same performance, two tracks per side. <a className="backref" href="#ref-5">↩</a></li>
@@ -236,7 +236,7 @@ export function FindingsChapter09() {
         </ol>
 
 
-        <p><a className="read-more" href="../audio.html">Access the Full Dataset &rarr;</a></p>
+        <p><a className="read-more" href="../audio.html">Access the full dataset &rarr;</a></p>
 
         <aside className="citation-box" aria-label="Citation and Licence">
           <strong>Citation</strong>
@@ -246,20 +246,20 @@ export function FindingsChapter09() {
         </aside>
         <div className="chapter-resources">
           <div className="container">
-            <h3>Explore the Research</h3>
+            <h3>Explore the research</h3>
             <div className="resource-buttons">
-              <a href="../audio.html" className="resource-button">Listen to Audio Examples</a>
-              <a href="../videos.html" className="resource-button">Watch Producer Videos</a>
-              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download Full Dataset</a>
-              <a href="../findings.html" className="resource-button">All Chapters</a>
+              <a href="../audio.html" className="resource-button">Listen to audio examples</a>
+              <a href="../videos.html" className="resource-button">Watch producer videos</a>
+              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download full dataset</a>
+              <a href="../findings.html" className="resource-button">All chapters</a>
             </div>
           </div>
         </div>
 
         <nav className="chapter-nav">
-          <a className="prev-chapter" href="./08-drums.html">&larr; Prev: Ch. 8 Drum Production</a>
+          <a className="prev-chapter" href="./08-drums.html">&larr; Prev: Ch. 8 Drum production</a>
           <a className="all-chapters" href="../findings.html">Return to All Findings</a>
-          <a className="next-chapter" href="./10-spatial.html">Next: Ch. 10 Spatial Dimensions &rarr;</a>
+          <a className="next-chapter" href="./10-spatial.html">Next: Ch. 10 Spatial dimensions &rarr;</a>
         </nav>
       </div>
     </section>

@@ -59,9 +59,9 @@ export function AudioPage() {
         <div className="hero-overlay"></div>
         <div className="container">
           <div className="hero-content">
-            <h1 className="hero-title">HiMMP Downloads &amp; Resources</h1>
+            <h1 className="hero-title">HiMMP downloads &amp; resources</h1>
             <p className="hero-text">
-              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" className="resource-button">Access all resources HERE</a>
+              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" className="resource-button">Access the HiMMP research dataset →</a>
             </p>
             <p className="hero-text" style={{ marginTop: "10px", fontSize: "0.95em" }}>
               Licensing and citation guidance: see our <a href="faq.html">FAQ</a>.
@@ -80,16 +80,16 @@ export function AudioPage() {
 
       <section className="content-section">
         <div className="container">
-          <aside className="sidebar-box" aria-label="Listening with Context">
-            <strong>Listening with Context</strong>
-            <p>These mixes demonstrate the principles explored in our research. For detailed explanations of <em>what</em> you're hearing and <em>why</em> producers made specific choices, check out our <a href="findings.html"><strong>Key Findings Guide</strong></a> — it walks through each concept with linked audio examples.</p>
+          <aside className="sidebar-box" aria-label="Listening with context">
+            <strong>Listening with context</strong>
+            <p>These mixes demonstrate the principles explored in our research. For detailed explanations of <em>what</em> you're hearing and <em>why</em> producers made specific choices, check out <a href="findings.html"><strong><em>Heaviness in Metal Music Production: A Practical Guide</em></strong></a> — it walks through each concept with linked audio examples.</p>
           </aside>
         </div>
       </section>
 
       <section className="content-section video-comparison-section">
         <div className="container">
-          <h3>Video Comparison of Producer Mixes</h3>
+          <h3>Video comparison of producer mixes</h3>
           <div className="video-container">
             <iframe
               loading="lazy"
@@ -107,14 +107,14 @@ export function AudioPage() {
 
       <section className="content-section mix-comparison-section">
         <div className="container">
-          <h3>HiMMP / Team Mix</h3>
+          <h3>HiMMP / team mix</h3>
           <div className="mix-comparison-player">
             <audio id="mix-player" controls preload="metadata">
               <source src="assets/audio/HiMMP.mp3" type="audio/mpeg" />
               Your browser does not support the audio element.
             </audio>
             <div className="download-link-container">
-              <a href={DOWNLOAD_HREF} className="download-link">Download the hi-res audio and stem files here</a>
+              <a href={DOWNLOAD_HREF} className="download-link">Download the hi-res audio and stem files</a>
             </div>
           </div>
         </div>
@@ -131,7 +131,7 @@ export function AudioPage() {
               </audio>
             </div>
             <div className="download-link-container">
-              <a href={DOWNLOAD_HREF} className="download-link">Download the hi-res audio and stem files here</a>
+              <a href={DOWNLOAD_HREF} className="download-link">Download the hi-res audio and stem files</a>
             </div>
           </div>
         </section>

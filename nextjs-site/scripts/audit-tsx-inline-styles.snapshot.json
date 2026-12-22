@@ -272,7 +272,7 @@
   },
   {
     "file": "src/site/components/pages/ApproachPage.tsx",
-    "line": 43,
+    "line": 38,
     "expr": "{ backgroundImage: \"url('assets/images/background/HiMMP-bg-approach.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
@@ -299,7 +299,7 @@
   },
   {
     "file": "src/site/components/pages/ApproachPage.tsx",
-    "line": 92,
+    "line": 86,
     "expr": "{ marginTop: \"15px\", textAlign: \"center\" }",
     "entries": [
       {
@@ -517,7 +517,7 @@
   {
     "file": "src/site/components/pages/HomeMain.tsx",
     "line": 23,
-    "expr": "{ textAlign: \"center\", fontSize: \"2rem\", marginBottom: \"40px\", fontWeight: \"bold\", textTransform: \"uppercase\", letterSpacing: \"1px\" }",
+    "expr": "{ textAlign: \"center\", fontSize: \"2rem\", marginBottom: \"40px\", fontWeight: \"bold\", letterSpacing: \"1px\" }",
     "entries": [
       {
         "kind": "kv",
@@ -538,11 +538,6 @@
         "kind": "kv",
         "key": "fontWeight",
         "value": "\"bold\""
-      },
-      {
-        "kind": "kv",
-        "key": "textTransform",
-        "value": "\"uppercase\""
       },
       {
         "kind": "kv",
@@ -1287,7 +1282,7 @@
   },
   {
     "file": "src/site/components/pages/TeamPage.tsx",
-    "line": 57,
+    "line": 49,
     "expr": "{ backgroundImage: \"url('assets/images/background/HiMMP-bg-team.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {

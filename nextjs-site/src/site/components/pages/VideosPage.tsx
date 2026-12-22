@@ -150,8 +150,8 @@ export function VideosPage() {
               the HiMMP <a href="team.html">producer</a> interviews.
             </p>
             <div className="hero-buttons">
-              <a href="https://www.youtube.com/@HiMMP-Research" target="_blank" className="resource-button">Visit YouTube Channel</a>
-              <a href="audio.html" className="resource-button">Access Audio Section</a>
+              <a href="https://www.youtube.com/@HiMMP-Research" target="_blank" className="resource-button">Visit YouTube channel</a>
+              <a href="audio.html" className="resource-button">Access audio section</a>
             </div>
           </div>
         </div>
@@ -159,21 +159,21 @@ export function VideosPage() {
 
       <section className="content-section">
         <div className="container">
-          <aside className="sidebar-box" aria-label="Key Findings Guide">
-            <p><strong>Want a structured walkthrough?</strong> The <a href="findings.html">Key Findings Guide</a> organizes these insights chapter-by-chapter with timestamps and audio comparisons.</p>
+          <aside className="sidebar-box" aria-label="The practical guide">
+            <p><strong>Want a structured walkthrough?</strong> <a href="findings.html"><em>Heaviness in Metal Music Production: A Practical Guide</em></a> organises these insights chapter-by-chapter with timestamps and audio comparisons.</p>
           </aside>
         </div>
       </section>
 
       <div className="publication-section-nav">
         <div className="container">
-          <h3>Navigate to Section</h3>
+          <h3>Navigate to section</h3>
           <div className="section-nav-buttons">
-            <button className="section-nav-button" data-target="concept-videos-section">Conceptual Interviews</button>
-            <button className="section-nav-button" data-target="mixing-videos-section">Mixing Sessions</button>
-            <button className="section-nav-button" data-target="bonus-videos-section">Bonus Content</button>
-            <button className="section-nav-button" data-target="user-generated-videos-section">User-Generated</button>
-            <button className="section-nav-button" data-target="practitioner-reuse-videos-section">Practitioner Reuse</button>
+            <button className="section-nav-button" data-target="concept-videos-section">Conceptual interviews</button>
+            <button className="section-nav-button" data-target="mixing-videos-section">Mixing sessions</button>
+            <button className="section-nav-button" data-target="bonus-videos-section">Bonus content</button>
+            <button className="section-nav-button" data-target="user-generated-videos-section">User-generated</button>
+            <button className="section-nav-button" data-target="practitioner-reuse-videos-section">Practitioner reuse</button>
             <button className="section-nav-button" data-target="bilibili-videos-section">Bilibili (中文)</button>
           </div>
         </div>
@@ -181,7 +181,7 @@ export function VideosPage() {
 
       <section className="content-section concept-videos-section" id="concept-videos-section">
         <div className="container">
-          <h3>Conceptual Interviews about 'Heaviness'</h3>
+          <h3>Conceptual interviews about 'heaviness'</h3>
           <div className="video-grid">
             {conceptVideos.map(({ embedId, iframeTitle, heading }) => (
               <div key={embedId} className="video-item">
@@ -213,7 +213,7 @@ export function VideosPage() {
 
       <section className="content-section bonus-videos-section" id="bonus-videos-section">
         <div className="container">
-          <h3>Bonus Content</h3>
+          <h3>Bonus content</h3>
           <div className="video-grid">
             {bonusVideos.map(({ embedId, iframeTitle, heading }) => (
               <div key={embedId} className="video-item">
@@ -229,7 +229,7 @@ export function VideosPage() {
 
       <section className="content-section user-generated-videos-section" id="user-generated-videos-section">
         <div className="container">
-          <h3>User-Generated Content</h3>
+          <h3>User-generated content</h3>
           <p>Third-party videos, reactions, and features of the HiMMP research content:</p>
           <div className="video-grid">
             {userVideos.map(({ embedId, iframeTitle, heading, meta, start }) => (
@@ -247,7 +247,7 @@ export function VideosPage() {
 
       <section className="content-section practitioner-reuse-videos-section" id="practitioner-reuse-videos-section">
         <div className="container">
-          <h3>Practitioner Reuse</h3>
+          <h3>Practitioner reuse</h3>
           <p>Independent producers and engineers who downloaded the open 'In Solitude' multitracks and shared their own mixes, masters, and reamps:</p>
           <div className="video-grid">
             {reuseVideos.map(({ embedId, iframeTitle, heading, meta }) => (
@@ -265,7 +265,7 @@ export function VideosPage() {
 
       <section className="content-section bilibili-videos-section" id="bilibili-videos-section">
         <div className="container">
-          <h3>Chinese-language Republication and Reuse (Bilibili)</h3>
+          <h3>Chinese-language republication and reuse (Bilibili)</h3>
           <p>Translations, reposts, reactions and practitioner reuse of the HiMMP material on Bilibili. These open on Bilibili; the project holds archived copies.</p>
           <div className="video-grid">
             {bilibiliVideos.map(({ bvid, heading, meta, note }) => (

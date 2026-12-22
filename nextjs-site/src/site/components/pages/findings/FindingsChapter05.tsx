@@ -21,10 +21,10 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter05Headings: FindingsChapterHeading[] = [
-  { id: "historical-context-and-evolution", text: "Historical Context and Evolution" },
-  { id: "technical-implementation", text: "Technical Implementation" },
-  { id: "effectiveness-and-application", text: "Effectiveness and Application" },
-  { id: "challenges-and-limitations", text: "Challenges and Limitations" }
+  { id: "historical-context-and-evolution", text: "Historical context and evolution" },
+  { id: "technical-implementation", text: "Technical implementation" },
+  { id: "effectiveness-and-application", text: "Effectiveness and application" },
+  { id: "challenges-and-limitations", text: "Challenges and limitations" }
 ];
 
 export function FindingsChapter05() {
@@ -34,14 +34,14 @@ export function FindingsChapter05() {
       <div className="hero-overlay"></div>
       <div className="container">
         <div className="hero-content">
-          <h1 className="hero-title">Chapter 5: The Naturalistic Approach</h1>
+          <h1 className="hero-title">Chapter 5: The naturalistic approach</h1>
           <p className="hero-text">Organic heaviness: performance capture, dynamics, and human feel.</p>
         </div>
       </div>
     </section>
     <div className="chapter-section-nav">
       <div className="container">
-        <h3>Navigate Chapters</h3>
+        <h3>Navigate chapters</h3>
         <div className="chapter-nav-buttons">
           <a href="./01-introduction.html" className="chapter-nav-button">Ch. 1</a>
           <a href="./02-producers.html" className="chapter-nav-button">Ch. 2</a>
@@ -62,23 +62,23 @@ export function FindingsChapter05() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'5'" } as Record<string, string>}>
-        <p>The naturalistic approach to metal production is one of the two primary philosophical frameworks we identified. Championed most explicitly by Mike Exeter and Fredrik Nordström, and to some extent Andrew Scheps, this school prioritizes capturing and preserving the organic interaction between musicians, even when using modern production tools. This philosophy has deep roots in traditional rock and metal production, dating back to the formative recordings that established the genre's sonic foundation.</p>
+        <p>The naturalistic approach to metal music production is one of the two primary philosophical frameworks we identified. Championed most explicitly by Mike Exeter and Fredrik Nordström, and to some extent Andrew Scheps, this approach prioritises capturing and preserving the organic interaction between musicians, even when using modern production tools. This philosophy has deep roots in traditional rock and metal production, dating back to the formative recordings that established the genre's sonic foundation.</p>
 
-        <h2 id="historical-context-and-evolution">Historical Context and Evolution</h2>
+        <h2 id="historical-context-and-evolution">Historical context and evolution</h2>
         <p>The naturalistic approach emerged during metal's formative years (early 1970s) when technological limitations necessitated capturing bands performing together with minimal editing possibilities. Albums like Black Sabbath's early recordings engineered by Rodger Bain exemplify this approach, where heaviness derived primarily from the band's raw power rather than production enhancement. Mike Exeter, who later worked with Black Sabbath, carries this legacy forward while integrating modern techniques.</p>
         <p>'If everything is super tight, super synced, it's not going to be heavy', explains Fredrik Nordström, articulating the core philosophy. 'You need to have some errors in there. Human feel'. This perspective values the subtle timing discrepancies and performance variations that occur when musicians interact, what Exeter describes as the 'ensemble feel'. Naturalistic producers consider these essential components of a convincing heavy sound rather than mere imperfections to be corrected.</p>
 
-        <h2 id="technical-implementation">Technical Implementation</h2>
+        <h2 id="technical-implementation">Technical implementation</h2>
         <p>While grounded in traditional values, the naturalistic approach has developed considerably with technology. Modern proponents like Exeter and Nordström do not reject contemporary tools, they simply employ them with restraint and purpose. Key characteristics of their technical implementation include:</p>
         <ul>
           <li><strong>Selective Sample Reinforcement:</strong> Unlike the sample-replacement approach that hyperreal producers favour, naturalistic mixing typically employs samples selectively to support rather than replace the original performance. Nordström's technique exemplifies this philosophy where he added samples under the real tom hits to bring out the finer details in the fills. This maintains the original toms' character and resonance while ensuring clarity and impact.</li>
           <li><strong>Minimalist Signal chains:</strong> Exeter demonstrated remarkable restraint in his approach to the 'In Solitude' mix, choosing not to compress<sup id="ref-1"><a href="#endnote-1">1</a></sup> the kick or snare drum at all because he believed it would not improve them. His bass guitar chain similarly had no EQ<sup id="ref-2"><a href="#endnote-2">2</a></sup> or compression; instead, he employed fader automation to manage dynamics while preserving the natural tone. This approach requires advanced critical listening skills and confidence in the source material.</li>
           <li><strong>Dynamic Preservation:</strong> While later sections will explore specific implementation techniques in detail, the naturalistic philosophy generally preserves more of the original dynamic range through careful automation<sup id="ref-3"><a href="#endnote-3">3</a></sup> or parallel processing<sup id="ref-4"><a href="#endnote-4">4</a></sup> rather than aggressive compression. This preserves the emotional impact of dynamic shifts within the composition.</li>
           <li><strong>Performance-Focused Editing:</strong> Though not opposed to editing, naturalistic producers approach it differently. When Exeter found the original tom recordings unsuitable, he spent considerable time programming Superior Drummer with subtle timing and velocity variations<sup id="ref-5"><a href="#endnote-5">5</a></sup> to maintain a convincing performance feel, rather than simply replacing them with mechanical samples. The goal was to make edited elements sound natural and improve the clarity of the performance, not making them perfect.</li>
-          <li><strong>Three-Dimensional Soundstage:</strong> Naturalistic mixing often creates a more three-dimensional sound field where instruments occupy distinct spaces, including the depth plane (foreground and background). This approach gives the listener a sense of being in the room with the band, as opposed to being confronted by a single sonic mass "in your face". This spatial approach will be explored further in <a href="./10-spatial.html">Chapter 10</a>, but it represents a fundamental difference in how naturalistic producers conceptualize the relationship between listener and performance.</li>
+          <li><strong>Three-Dimensional Soundstage:</strong> Naturalistic mixing often creates a more three-dimensional sound field where instruments occupy distinct spaces, including the depth plane (foreground and background). This approach gives the listener a sense of being in the room with the band, as opposed to being confronted by a single sonic mass "in your face". This spatial approach will be explored further in <a href="./10-spatial.html">Chapter 10</a>, but it represents a fundamental difference in how naturalistic producers conceptualise the relationship between listener and performance.</li>
         </ul>
 
-        <h2 id="effectiveness-and-application">Effectiveness and Application</h2>
+        <h2 id="effectiveness-and-application">Effectiveness and application</h2>
         <p>The research demonstrated that naturalistic approaches produce heavy results despite (or perhaps because of) their restrained application of technology. When compared with hyperreal mixes of 'In Solitude', the naturalistic versions displayed several notable characteristics:</p>
         <ul>
           <li>Greater dynamic range between song sections;</li>
@@ -87,7 +87,7 @@ export function FindingsChapter05() {
         </ul>
         <p>This approach is particularly effective in styles like traditional heavy metal, doom, stoner metal, and classic death/thrash where the "band in a room" aesthetic remains culturally significant. As Nordström observed regarding Slayer's <em>Reign in Blood</em>, which 'does not sound good sound-wise' in a traditional sense yet conveys aggressive energy, sometimes technical imperfection creates a more energetic form of heaviness.</p>
 
-        <h2 id="challenges-and-limitations">Challenges and Limitations</h2>
+        <h2 id="challenges-and-limitations">Challenges and limitations</h2>
         <p>The naturalistic approach faces particular challenges in extreme metal subgenres where speed and technical complexity push against human performance capabilities. Techniques like blast beats in subgenres like technical death metal, or sub-bass-rich styles like djent often benefit from more interventionist production techniques. Additionally, the approach requires exceptional performances at the source. As Exeter noted, you should ideally be able to 'broom-handle the mix' (set all faders to equal levels) and have it basically work, which demands impeccable recording balance and performance.</p>
 
         <blockquote className="pull-quote">
@@ -101,7 +101,7 @@ export function FindingsChapter05() {
         </blockquote>
 
         <p>The natural approach suggests that heaviness resides primarily in composition and performance, with production serving to enhance rather than create that inherent power. When implemented by skilled engineers, it delivers an engaging heaviness that connects listeners to the human elements behind the music.</p>
-        <p>While the Naturalistic School maintains connections to metal's organic roots, a contrasting philosophy has emerged alongside technological advancement. The hyperreal approach represents a fundamental reconceptualization of metal production, where engineering precision and mixing sophistication become creative tools in themselves.</p>
+        <p>While the naturalistic approach maintains connections to metal's organic roots, a contrasting philosophy has emerged alongside technological advancement. The hyperreal approach represents a fundamental reconceptualisation of metal production, where engineering precision and mixing sophistication become creative tools in themselves.</p>
 
         <blockquote className="pull-quote">
           <div className="pull-quote-content">
@@ -114,22 +114,22 @@ export function FindingsChapter05() {
         </blockquote>
 
         <aside className="sidebar-box">
-          <strong>Sidebar: The Evolution of Natural</strong>
+          <strong>Sidebar: The evolution of natural</strong>
           <p>Even the most traditional producers in the study employed modern tools and techniques. The difference lies in application philosophy: using technology to enhance rather than replace the human elements that create heaviness at the source.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <strong>Call to Action 1</strong>
+          <strong>Call to action 1</strong>
           <p>Want to hear naturalistic production in action? Compare isolated stems from Exeter's, Nordström's, and Scheps's mixes that demonstrate how minimal processing preserves dynamic character while achieving maximum impact.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <strong>Call to Action 2</strong>
+          <strong>Call to action 2</strong>
           <p>Try applying these principles to your own mixing projects. Start by focusing on capturing strong performances, use automation rather than heavy compression to control dynamics, and process instruments contextually rather than in solo. This approach often reveals that less truly can be more when working with quality source material.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <h3>Key Heuristics</h3>
+          <h3>Key heuristics</h3>
           <ul>
             <li>Prioritise performance and arrangement: get the band playing convincingly before reaching for corrective tools.</li>
             <li>Use editing and processing to clarify and support human feel, not to erase it; leave controlled imperfections that contribute to character.</li>
@@ -141,7 +141,7 @@ export function FindingsChapter05() {
         <h2 id="endnotes">Endnotes</h2>
         <ol className="endnotes">
           <li id="endnote-1">Reduce dynamic range through processing. <a className="backref" href="#ref-1">↩</a></li>
-          <li id="endnote-2">Equalization to adjust frequency response. <a className="backref" href="#ref-2">↩</a></li>
+          <li id="endnote-2">Equalisation to adjust frequency response. <a className="backref" href="#ref-2">↩</a></li>
           <li id="endnote-3">Modifying volume throughout the course of the source material. <a className="backref" href="#ref-3">↩</a></li>
           <li id="endnote-4">Blending heavily processed signals with original signals. <a className="backref" href="#ref-4">↩</a></li>
           <li id="endnote-5">Changes in the volume of MIDI notes. <a className="backref" href="#ref-5">↩</a></li>
@@ -155,20 +155,20 @@ export function FindingsChapter05() {
         </aside>
         <div className="chapter-resources">
           <div className="container">
-            <h3>Explore the Research</h3>
+            <h3>Explore the research</h3>
             <div className="resource-buttons">
-              <a href="../audio.html" className="resource-button">Listen to Audio Examples</a>
-              <a href="../videos.html" className="resource-button">Watch Producer Videos</a>
-              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download Full Dataset</a>
-              <a href="../findings.html" className="resource-button">All Chapters</a>
+              <a href="../audio.html" className="resource-button">Listen to audio examples</a>
+              <a href="../videos.html" className="resource-button">Watch producer videos</a>
+              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download full dataset</a>
+              <a href="../findings.html" className="resource-button">All chapters</a>
             </div>
           </div>
         </div>
 
         <nav className="chapter-nav">
-          <a className="prev-chapter" href="./04-foundations.html">← Prev: Ch. 4 Shared Foundations</a>
+          <a className="prev-chapter" href="./04-foundations.html">← Prev: Ch. 4 Shared foundations</a>
           <a className="all-chapters" href="../findings.html">Return to All Findings</a>
-          <a className="next-chapter" href="./06-hyperreal.html">Next: Ch. 6 The Hyperreal School →</a>
+          <a className="next-chapter" href="./06-hyperreal.html">Next: Ch. 6 The hyperreal approach →</a>
         </nav>
       </div>
     </section>

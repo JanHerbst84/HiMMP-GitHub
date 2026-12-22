@@ -1,5 +1,6 @@
-import { expect, type Page, test } from "@playwright/test";
+import { expect, type Page } from "@playwright/test";
 import { legacyRoutes } from "../src/site/routes";
+import { test } from "./site-test";
 
 const legacyPaths = legacyRoutes.map((route) =>
   route.sourceFile === "index.html" ? "/index.html" : `/${route.sourceFile}`
@@ -389,7 +390,7 @@ test.describe("static export legacy route smoke", () => {
     await expect(
       page.locator(".video-container iframe[data-lazy-youtube-src='https://www.youtube-nocookie.com/embed/s51zs_ZVVoA']")
     ).toHaveCount(1);
-    await expect(page.locator("h1.hero-title")).toHaveText("Research Approach & Methodology");
+    await expect(page.locator("h1.hero-title")).toHaveText("Research approach & methodology");
 
     await waitForLocalResponses();
     expect(unexpectedFailures).toEqual([]);
@@ -406,7 +407,7 @@ test.describe("static export legacy route smoke", () => {
     await expect(page.locator(".advisor-item")).toHaveCount(6);
     await expect(page.locator(".department-item")).toHaveCount(3);
     await expect(page.locator(".team-photo")).toHaveCount(16);
-    await expect(page.locator("h1.hero-title")).toHaveText("Meet the Team");
+    await expect(page.locator("h1.hero-title")).toHaveText("Meet the team");
 
     // Legacy team.html:667 ships the Andrew Scheps card-link with a
     // malformed href (missing closing quote). The original port
@@ -434,10 +435,10 @@ test.describe("static export legacy route smoke", () => {
     await expect(page.locator("[data-page='acknowledgements']")).toHaveCount(1);
     await expect(page.locator("h1.hero-title")).toHaveText("Acknowledgements");
     await expect(page.locator(".content-section h2")).toHaveText(
-      "This guide was supported by the following:"
+      "Heaviness in Metal Music Production: A Practical Guide was supported by the following:"
     );
     await expect(page.locator(".content-section p")).toHaveCount(3);
-    await expect(page.locator("a.read-more")).toHaveText("Back to Findings →");
+    await expect(page.locator("a.read-more")).toHaveText("Back to findings →");
 
     await waitForLocalResponses();
     expect(unexpectedFailures).toEqual([]);
@@ -448,7 +449,7 @@ test.describe("static export legacy route smoke", () => {
     await page.goto("/faq.html");
 
     await expect(page.locator("[data-page='faq']")).toHaveCount(1);
-    await expect(page.locator("h1.hero-title")).toHaveText("Frequently Asked Questions");
+    await expect(page.locator("h1.hero-title")).toHaveText("Frequently asked questions");
     await expect(page.locator(".content-section h2")).toHaveCount(4);
     await expect(page.locator(".content-section p strong")).toHaveCount(15);
 
@@ -661,28 +662,28 @@ test.describe("static export legacy route smoke", () => {
 
     const shell = page.locator(".enhanced-findings-shell");
     await expect(shell).toBeVisible();
-    await expect(page.locator("#main-content h1")).toContainText('The "Meta-Instrument" Concept');
+    await expect(page.locator("#main-content h1")).toHaveText('Chapter 7: The "meta-instrument" concept');
     await expect(page.locator(".findings-reader-panel .findings-reader-panel__nav a[aria-current='page']")).toContainText(
-      '7. The "Meta-Instrument" Concept'
+      '7. The "meta-instrument" concept'
     );
     await expect(page.locator(".findings-reader-topbar a[rel='prev']")).toHaveAttribute(
       "aria-label",
-      "Previous: 6. The Hyperreal Approach"
+      "Previous: 6. The hyperreal approach"
     );
     await expect(page.locator(".findings-reader-topbar a[rel='next']")).toHaveAttribute(
       "aria-label",
-      "Next: 8. Drum Production"
+      "Next: 8. Drum production"
     );
     await expect(page.locator(".findings-reader-bottombar a[rel='prev']")).toHaveAttribute(
       "aria-label",
-      "Previous: 6. The Hyperreal Approach"
+      "Previous: 6. The hyperreal approach"
     );
     await expect(page.locator(".findings-reader-bottombar a[rel='next']")).toHaveAttribute(
       "aria-label",
-      "Next: 8. Drum Production"
+      "Next: 8. Drum production"
     );
     await expect(page.locator(".findings-reader-topbar a[rel='prev'] .findings-reader-paging__title")).toHaveText(
-      "6. The Hyperreal Approach"
+      "6. The hyperreal approach"
     );
 
     await waitForLocalResponses();
@@ -696,7 +697,7 @@ test.describe("static export legacy route smoke", () => {
     await expect(page.locator(".enhanced-findings-shell")).toHaveCount(0);
     await expect(page.locator("#main-content h1")).toContainText("Heaviness in Metal Music Production");
     await expect(page.locator(".chapters-grid .chapter-card")).toHaveCount(15);
-    await expect(page.locator(".chapters-grid .chapter-card").first()).toContainText("1. The Pursuit of Heaviness");
+    await expect(page.locator(".chapters-grid .chapter-card").first()).toContainText("1. The pursuit of heaviness");
 
     const portraits = await page
       .locator("#main-content .author-bio .figure.portrait img")
@@ -740,16 +741,16 @@ test.describe("static export legacy route smoke", () => {
       {
         route: "/findings/01-introduction.html",
         previous: "Previous: Guide home",
-        next: "Next: 2. The Masters of Metal"
+        next: "Next: 2. The masters of metal"
       },
       {
         route: "/findings/07-meta-instrument.html",
-        previous: "Previous: 6. The Hyperreal Approach",
-        next: "Next: 8. Drum Production"
+        previous: "Previous: 6. The hyperreal approach",
+        next: "Next: 8. Drum production"
       },
       {
         route: "/findings/glossary.html",
-        previous: "Previous: 14. Recommended Reading",
+        previous: "Previous: 14. Recommended reading",
         next: null
       }
     ];
@@ -854,7 +855,7 @@ test.describe("static export legacy route smoke", () => {
       await expect(sectionButton).toHaveCSS("border-radius", "999px");
     }
     await page.goto("/audio.html");
-    const downloads = page.getByRole("link", { name: "Download the hi-res audio and stem files here" });
+    const downloads = page.getByRole("link", { name: "Download the hi-res audio and stem files" });
     await expect(downloads).toHaveCount(9);
     for (const download of await downloads.all()) {
       await expect(download).toHaveCSS("text-decoration-line", "underline");
@@ -965,12 +966,12 @@ test.describe("static export legacy route smoke", () => {
     const unexpectedFailures = trackUnexpectedFailures(page);
     await page.goto("/videos.html");
 
-    const bonusButton = page.locator(".section-nav-button", { hasText: "Bonus Content" });
+    const bonusButton = page.locator(".section-nav-button", { hasText: "Bonus content" });
     await bonusButton.click();
 
     await expect(bonusButton).toHaveClass(/active/);
     await expect(bonusButton).toHaveCSS("text-decoration-line", "underline");
-    await expect(page.locator(".section-nav-button", { hasText: "Conceptual Interviews" })).not.toHaveClass(
+    await expect(page.locator(".section-nav-button", { hasText: "Conceptual interviews" })).not.toHaveClass(
       /active/
     );
     await expect
@@ -998,19 +999,19 @@ test.describe("static export legacy route smoke", () => {
     await page.goto("/videos.html");
 
     for (const heading of [
-      "Conceptual Interviews about 'Heaviness'",
+      "Conceptual interviews about 'Heaviness'",
       "Mixing 'In Solitude'",
-      "Bonus Content",
-      "User-Generated Content",
-      "Practitioner Reuse",
-      "Chinese-language Republication and Reuse (Bilibili)"
+      "Bonus content",
+      "User-generated content",
+      "Practitioner reuse",
+      "Chinese-language republication and reuse (Bilibili)"
     ]) {
       await expect(page.locator("#main-content h3", { hasText: heading }), heading).toHaveCount(1);
     }
     await expect(page.locator(".section-nav-button")).toHaveCount(6);
     await expect(page.locator(".bilibili-videos-section a[href^='https://www.bilibili.com/video/']")).toHaveCount(7);
     await expect(page.locator(".practitioner-reuse-videos-section .video-item")).toHaveCount(8);
-    await expect(page.locator("#main-content", { hasText: "Key Findings Guide" })).toHaveCount(1);
+    await expect(page.locator("#main-content", { hasText: "Heaviness in Metal Music Production: A Practical Guide" })).toHaveCount(1);
 
     await waitForLocalResponses();
     expect(unexpectedFailures).toEqual([]);
@@ -1357,7 +1358,7 @@ test.describe("site review 2026-09 slices D-F", () => {
   test("chapter status and section list sit in the reader panel on desktop", async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto("/findings/glossary.html");
-    await expect(page.locator(".findings-reader-panel__status")).toHaveText("Glossary of Technical Terms");
+    await expect(page.locator(".findings-reader-panel__status")).toHaveText("Glossary of technical terms");
     await page.goto("/findings/07-meta-instrument.html");
     await expect(page.locator(".findings-reader-compact")).toBeHidden();
     const sections = page.locator(".findings-reader-panel li:has(a[aria-current='page']) .findings-reader-sections a");

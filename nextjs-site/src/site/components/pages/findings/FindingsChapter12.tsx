@@ -21,11 +21,11 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter12Headings: FindingsChapterHeading[] = [
-  { id: "assessing-musical-context", text: "Assessing Musical Context" },
-  { id: "balancing-philosophy-and-practicality", text: "Balancing Philosophy and Practicality" },
-  { id: "hybrid-implementation-strategies", text: "Hybrid Implementation Strategies" },
-  { id: "workflow-considerations", text: "Workflow Considerations" },
-  { id: "future-proofing-your-approach", text: "Future-Proofing Your Approach" }
+  { id: "assessing-musical-context", text: "Assessing musical context" },
+  { id: "balancing-philosophy-and-practicality", text: "Balancing philosophy and practicality" },
+  { id: "hybrid-implementation-strategies", text: "Hybrid implementation strategies" },
+  { id: "workflow-considerations", text: "Workflow considerations" },
+  { id: "future-proofing-your-approach", text: "Future-proofing your approach" }
 ];
 
 export function FindingsChapter12() {
@@ -35,14 +35,14 @@ export function FindingsChapter12() {
       <div className="hero-overlay"></div>
       <div className="container">
         <div className="hero-content">
-          <h1 className="hero-title">Chapter 12: Application Guide: Choosing Your Approach</h1>
+          <h1 className="hero-title">Chapter 12: Application guide: choosing your approach</h1>
           <p className="hero-text">A practical framework for selecting techniques to suit context.</p>
         </div>
       </div>
     </section>
     <div className="chapter-section-nav">
       <div className="container">
-        <h3>Navigate Chapters</h3>
+        <h3>Navigate chapters</h3>
         <div className="chapter-nav-buttons">
           <a href="./01-introduction.html" className="chapter-nav-button">Ch. 1</a>
           <a href="./02-producers.html" className="chapter-nav-button">Ch. 2</a>
@@ -63,20 +63,20 @@ export function FindingsChapter12() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'12'" } as Record<string, string>}>
-        <p>The research presented in this guide documents multiple valid paths to achieving heaviness in metal production. These findings provide a framework for producers to make informed choices based on both musical context and technical resources, as well as artistic intent, rather than prescribing a single “correct” methodology. This section offers practical guidance for applying these insights to your own productions.</p>
+        <p>The research presented in <em>Heaviness in Metal Music Production: A Practical Guide</em> documents multiple valid paths to achieving heaviness in metal music production. These findings provide a framework for producers to make informed choices based on both musical context and technical resources, as well as artistic intent, rather than prescribing a single “correct” methodology. This section offers practical guidance for applying these insights to your own productions.</p>
 
-        <h2 id="assessing-musical-context">Assessing Musical Context</h2>
-        <p>The first step in selecting appropriate production techniques is analyzing the compositional and performance characteristics of the material:</p>
+        <h2 id="assessing-musical-context">Assessing musical context</h2>
+        <p>The first step in selecting appropriate production techniques is analysing the compositional and performance characteristics of the material:</p>
 
-        <h3>Subgenre Considerations</h3>
+        <h3>Subgenre considerations</h3>
         <p>Different metal subgenres carry distinct production expectations.</p>
         <h4>Table 12.1: Tendential genre aesthetics</h4>
         <table>
           <thead>
             <tr>
               <th scope="col">Subgenre</th>
-              <th scope="col">Typical Approach</th>
-              <th scope="col">Key Characteristics</th>
+              <th scope="col">Typical approach</th>
+              <th scope="col">Key characteristics</th>
             </tr>
           </thead>
           <tbody>
@@ -91,21 +91,21 @@ export function FindingsChapter12() {
         </table>
         <p><em>Note: These are tendencies, not hard and fast rules.</em></p>
 
-        <h3>Performance Capability</h3>
+        <h3>Performance capability</h3>
         <ul>
           <li>Exceptional musicians may benefit from naturalistic approaches that showcase their abilities.</li>
           <li>Developing performers or extremely technical material may require more editing intervention.</li>
           <li>Consider whether precise timing is central to the composition’s effectiveness.</li>
         </ul>
 
-        <h3>Compositional Intent</h3>
+        <h3>Compositional intent</h3>
         <ul>
           <li>Music featuring dynamic contrasts and mood shifts often benefits from naturalistic approaches.</li>
-          <li>Material built around rhythmic precision and technical synchronization may be better served by hyperreal techniques.</li>
+          <li>Material built around rhythmic precision and technical synchronisation may be better served by hyperreal techniques.</li>
           <li>Consider whether heaviness derives from emotional intensity or technical precision in each section.</li>
         </ul>
 
-        <h2 id="balancing-philosophy-and-practicality">Balancing Philosophy and Practicality</h2>
+        <h2 id="balancing-philosophy-and-practicality">Balancing philosophy and practicality</h2>
         <p>Musical considerations aside, practical factors influence which approaches are most appropriate for a given project:</p>
         <ul>
           <li><strong>Technical Resources:</strong> Not all productions have access to the extensive tools employed by elite producers. However, the research demonstrates that the philosophical approach matters more than specific equipment. Mike Exeter achieved competitive results through minimal but strategic processing, proving that sophisticated outcomes do not necessarily require complex signal chains.</li>
@@ -114,7 +114,7 @@ export function FindingsChapter12() {
         </ul>
 
         <aside className="sidebar-box">
-          <strong>Sidebar 1: Production Approach Decision Factors</strong>
+          <strong>Sidebar 1: Production approach decision factors</strong>
           <p>Consider these key factors when choosing your production philosophy:</p>
           <ul>
             <li>Musical Style: Traditional metal often benefits from naturalistic approaches, while technical/extreme subgenres may require hyperreal techniques</li>
@@ -125,7 +125,7 @@ export function FindingsChapter12() {
           </ul>
         </aside>
 
-        <h2 id="hybrid-implementation-strategies">Hybrid Implementation Strategies</h2>
+        <h2 id="hybrid-implementation-strategies">Hybrid implementation strategies</h2>
         <p>Most real-world productions benefit from strategic hybridisation of naturalistic and hyperreal techniques, rather than adopting purist approaches:</p>
         <ul>
           <li><strong>Element-Specific Application:</strong> Apply different philosophies to different instruments based on their role and characteristics. For example, drums might benefit from hyperreal precision to provide a solid foundation, while guitars maintain more natural dynamics to preserve expressive qualities.</li>
@@ -133,26 +133,26 @@ export function FindingsChapter12() {
           <li><strong>Selective Enhancement:</strong> Target specific aspects of the performance for enhancement rather than applying processing universally. A naturalistic base with strategic hyperreal moments often creates more engaging results than consistently processed material.</li>
         </ul>
 
-        <h2 id="workflow-considerations">Workflow Considerations</h2>
+        <h2 id="workflow-considerations">Workflow considerations</h2>
         <p>Implementing these approaches effectively requires thoughtful workflow design:</p>
         <ul>
           <li><strong>Early Decision-Making:</strong> Determine core production philosophy during pre-production rather than mixing. Recording decisions significantly impact which options remain available during later stages. For example, capturing multiple microphone positions provides flexibility for spatial approaches, while careful performance editing during tracking facilitates meta-instrument implementation.</li>
-          <li><strong>Reference Selection:</strong> Choose reference tracks that align with your intended production approach. Analyzing productions by Exeter or Nordström provides guidance for naturalistic approaches, while Odeholm, Middleton, or Getgood references inform hyperreal implementations. Using multiple references can help identify which elements benefit from each philosophy.</li>
-          <li><strong>Contextual Evaluation:</strong> Always evaluate processing decisions in the context of the full mix rather than in isolation. As Jens Bogren emphasized, ‘If you start to isolate things too much, it’s not going to work’. Processing that sounds extreme or, conversely, unspectacular in solo may function perfectly within the overall balance.</li>
+          <li><strong>Reference Selection:</strong> Choose reference tracks that align with your intended production approach. Analysing productions by Exeter or Nordström provides guidance for naturalistic approaches, while Odeholm, Middleton, or Getgood references inform hyperreal implementations. Using multiple references can help identify which elements benefit from each philosophy.</li>
+          <li><strong>Contextual Evaluation:</strong> Always evaluate processing decisions in the context of the full mix rather than in isolation. As Jens Bogren emphasised, ‘If you start to isolate things too much, it’s not going to work’. Processing that sounds extreme or, conversely, unspectacular in solo may function perfectly within the overall balance.</li>
         </ul>
 
-        <h2 id="future-proofing-your-approach">Future-Proofing Your Approach</h2>
+        <h2 id="future-proofing-your-approach">Future-proofing your approach</h2>
         <p>As metal production continues to develop, developing a sustainable approach requires balancing innovation with fundamental principles:</p>
         <ul>
-          <li><strong>Evolving Standards:</strong> What constitutes “heavy” continues to shift with audience expectations and technological capabilities. Maintaining awareness of current production trends helps inform when to embrace new techniques and when to prioritize timeless qualities.</li>
+          <li><strong>Evolving Standards:</strong> What constitutes “heavy” continues to shift with audience expectations and technological capabilities. Maintaining awareness of current production trends helps inform when to embrace new techniques and when to prioritise timeless qualities.</li>
           <li><strong>Technical Foundation:</strong> Regardless of the philosophical approach, developing solid technical skills remains essential. Understanding phase relationships, frequency management, and dynamic control provides the foundation for implementing any production philosophy effectively.</li>
-          <li><strong>Artistic Identity:</strong> Perhaps most importantly, the production approach should serve artistic identity rather than technical perfection. Both naturalistic and hyperreal schools have produced landmark metal albums, demonstrating that philosophical consistency matters more than specific techniques.</li>
+          <li><strong>Artistic Identity:</strong> Perhaps most importantly, the production approach should serve artistic identity rather than technical perfection. Both naturalistic and hyperreal approaches have produced landmark metal albums, demonstrating that philosophical consistency matters more than specific techniques.</li>
         </ul>
 
         <p>The ultimate measure of successful metal production is emotional resonance, not just technical implementation. Whether through the organic power of naturalistic production or the engineered precision of hyperreal approaches, effective production serves the music's fundamental goal: creating an experience of heaviness that resonates with listeners.</p>
 
         <aside className="sidebar-box">
-          <strong>Sidebar 2: Selecting Your Philosophy</strong>
+          <strong>Sidebar 2: Selecting your philosophy</strong>
           <p>The naturalistic approach excels when working with exceptional musicians whose performances already embody the desired heaviness, allowing their natural energy and expression to shine through with minimal intervention. The hyperreal approach proves effective when facing technical challenges (extremely fast performances, complex arrangements) or when seeking to create an intentionally larger-than-life sound. Many successful productions use a hybrid approach: naturalistic for emotional sections and hyperreal for technical passages.</p>
         </aside>
 
@@ -169,15 +169,15 @@ export function FindingsChapter12() {
         </blockquote>
 
         <aside className="sidebar-box">
-          <strong>Call to Action</strong>
-          <p><a href="../audio.html">Download the full 'In Solitude' multi-tracks</a> and create three distinct versions: one prioritizing emotional impact through performance preservation, another emphasizing technical precision through modern editing techniques, and a third balancing both approaches based on song sections. This exercise will help you develop instincts about when each approach serves the music best.</p>
+          <strong>Call to action</strong>
+          <p><a href="../audio.html">Download the full 'In Solitude' multitracks</a> and create three distinct versions: one prioritising emotional impact through performance preservation, another emphasising technical precision through modern editing techniques, and a third balancing both approaches based on song sections. This exercise will help you develop instincts about when each approach serves the music best.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <h3>Key Heuristics</h3>
+          <h3>Key heuristics</h3>
           <ul>
             <li>Start with musical context and artist identity, not with plug-ins: let genre, performance level, and aesthetic goals drive technical choices.</li>
-            <li>Place each project deliberately on the Naturalistic–Hyperreal spectrum, and refer back to that placement when making editing and processing decisions.</li>
+            <li>Place each project deliberately on the naturalistic–hyperreal spectrum, and refer back to that placement when making editing and processing decisions.</li>
             <li>Align production decisions with what the band can credibly reproduce live, or consciously decide to exceed live capability as part of the aesthetic.</li>
             <li>Focus on a small number of core priorities (e.g. intelligible riffs, vocal impact, drum power) and prevent secondary tweaks from undermining these.</li>
             <li>Reassess your approach if you find yourself fighting the material: persistent friction often signals a mismatch between production philosophy and musical content.</li>
@@ -193,20 +193,20 @@ export function FindingsChapter12() {
 
         <div className="chapter-resources">
           <div className="container">
-            <h3>Explore the Research</h3>
+            <h3>Explore the research</h3>
             <div className="resource-buttons">
-              <a href="../audio.html" className="resource-button">Listen to Audio Examples</a>
-              <a href="../videos.html" className="resource-button">Watch Producer Videos</a>
-              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download Full Dataset</a>
-              <a href="../findings.html" className="resource-button">All Chapters</a>
+              <a href="../audio.html" className="resource-button">Listen to audio examples</a>
+              <a href="../videos.html" className="resource-button">Watch producer videos</a>
+              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download full dataset</a>
+              <a href="../findings.html" className="resource-button">All chapters</a>
             </div>
           </div>
         </div>
 
         <nav className="chapter-nav">
-          <a className="prev-chapter" href="./11-subjective.html">&larr; Prev: Ch. 11 Subjective Dimensions</a>
+          <a className="prev-chapter" href="./11-subjective.html">&larr; Prev: Ch. 11 Subjective dimensions</a>
           <a className="all-chapters" href="../findings.html">Return to All Findings</a>
-          <a className="next-chapter" href="./13-future.html">Next: Ch. 13 Future Directions &rarr;</a>
+          <a className="next-chapter" href="./13-future.html">Next: Ch. 13 Future directions &rarr;</a>
         </nav>
       </div>
     </section>

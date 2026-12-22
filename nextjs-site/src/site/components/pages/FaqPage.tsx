@@ -30,7 +30,7 @@ export function FaqPage() {
         <div className="hero-overlay"></div>
         <div className="container">
           <div className="hero-content">
-            <h1 className="hero-title">Frequently Asked Questions</h1>
+            <h1 className="hero-title">Frequently asked questions</h1>
             <p className="hero-text">Quick answers about the project, dataset access, licensing, and citation.</p>
           </div>
         </div>
@@ -38,24 +38,24 @@ export function FaqPage() {
 
       <section className="content-section">
         <div className="container">
-          <h2>1. General Project Questions</h2>
+          <h2>1. General project questions</h2>
           <p><strong>Q: What is the HiMMP project?</strong><br />
-            The Heaviness in Metal Music Production (HiMMP) project is an AHRC‑funded academic study at the University of Huddersfield. It investigated metal's defining sonic quality—"heaviness"—through practice‑based and analytical research with world‑leading producers.</p>
+            The Heaviness in Metal Music Production (HiMMP) project is an AHRC‑funded academic study at the University of Huddersfield. It investigated metal's defining sonic quality—"heaviness"—through practice‑based and analytical research with leading metal producers.</p>
 
           <p><strong>Q: What was the main goal of the research?</strong><br />
-            The project set out to examine how “heaviness” is created, shaped, and understood in professional production. Using a controlled comparative design, it explored how top producers approach recording and mixing to achieve heaviness across subgenres.</p>
+            The project set out to examine how “heaviness” is created, shaped, and understood in professional production. Using a controlled comparative design, it explored how the participating producers approach recording and mixing to achieve heaviness across subgenres.</p>
 
           <p><strong>Q: Is the HiMMP project still active?</strong><br />
-            The research phase (2020–2024) is complete. This website is now a permanent public archive of the project’s data, findings, and resources.</p>
+            The research phase (2020 to 2024) is complete. This website is now a permanent public archive of the project’s data, findings, and resources.</p>
 
           <p><strong>Q: Who were the principal researchers?</strong><br />
-            The project was led by Prof. Dr. Dr. Jan Herbst (Principal Investigator) and Dr. Mark Mynett (Co‑Investigator).</p>
+            The project was led by Prof. Dr. Dr. Jan-Peter Herbst (Principal Investigator) and Dr. Mark Mynett (Co‑Investigator).</p>
 
-          <h2>2. Research Findings</h2>
+          <h2>2. Research findings</h2>
           <p><strong>Q: Where can I find a summary of the project’s key research findings?</strong><br />
-            We have prepared a detailed, accessible summary of our main findings—including the “Spectrum of Production Ideologies” and the “meta‑instrument” concept—on our <a href="./findings.html">Key Findings page</a>. For the full, in‑depth academic papers and books, please see our <a href="./publications.html">Publications page</a>.</p>
+            We have prepared a detailed, accessible summary of our main findings—including the “Spectrum of Production Ideologies” and the “meta‑instrument” concept—in <a href="./findings.html"><em>Heaviness in Metal Music Production: A Practical Guide</em></a>. For the full, in‑depth academic papers and books, please see our <a href="./publications.html">Publications page</a>.</p>
 
-          <h2>3. The 'In Solitude' Dataset & Resources</h2>
+          <h2>3. The 'In Solitude' dataset & resources</h2>
           <p><strong>Q: What is the 'In Solitude' song?</strong><br />
             'In Solitude' is a specially composed track designed for controlled comparison: one recording, multiple subgenre elements, and eight commissioned mixes. It allowed us to isolate producers' decisions and study how heaviness is created across styles.</p>
 
@@ -79,7 +79,7 @@ export function FaqPage() {
             <em>For the dataset:</em> Herbst, Jan and Mark Mynett. (2024). <em>Heaviness in Metal Music Production (HiMMP) Project Dataset</em>. University of Huddersfield. URL: <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur</a><br />
             <em>For the main book:</em> Herbst, Jan and Mark Mynett. (2025). <em>Heaviness in Metal Music Production, Volume 1: How and Why It Works</em>. London: Routledge. DOI: <a href="https://doi.org/10.4324/9781003325727" target="_blank" rel="noopener noreferrer">https://doi.org/10.4324/9781003325727</a></p>
 
-          <h2>4. Publications & Further Information</h2>
+          <h2>4. Publications & further information</h2>
           <p><strong>Q: Where can I read the full, detailed research findings?</strong><br />
             All academic outputs are listed on our <a href="./publications.html">Publications page</a>. The primary findings are published in two open‑access books: <em>Heaviness in Metal Music Production, Volume 1: How and Why It Works</em>, and <em>Volume 2: Learn from the Masters</em>.</p>
 

@@ -12,7 +12,8 @@
  *     dark-OS system preference.
  */
 
-import { test, expect } from "@playwright/test";
+import { expect } from "@playwright/test";
+import { test } from "./site-test";
 
 test.describe("D-9-d theme toggle", () => {
   test("click cycles light → dark → system and persists across reload", async ({ page, context }) => {
@@ -24,10 +25,7 @@ test.describe("D-9-d theme toggle", () => {
         sessionStorage.setItem("theme-test-seeded", "1");
       }
     });
-    // The theme attribute is set by the synchronous early-init script in
-    // app/layout.tsx, so DOMContentLoaded is sufficient; waiting for the
-    // full load event also waits on the third-party Matomo script and
-    // times out under parallel-worker load.
+    // The synchronous early-init script sets the theme before DOMContentLoaded.
     await page.goto("/", { waitUntil: "domcontentloaded" });
 
     const toggle = page.locator("button.theme-toggle");
@@ -54,9 +52,8 @@ test.describe("D-9-d theme toggle", () => {
     await page.evaluate(() => localStorage.removeItem("himmp-theme"));
   });
 
-  test("no explicit choice activates dark default before first paint", async ({ browser }) => {
-    const ctx = await browser.newContext({ colorScheme: "dark" });
-    const page = await ctx.newPage();
+  test("no explicit choice activates dark default before first paint", async ({ page }) => {
+    await page.emulateMedia({ colorScheme: "dark" });
     await page.goto("/");
     // Confirm no localStorage value — the early-init script should
     // set the site's intended dark default when no explicit user
@@ -68,16 +65,14 @@ test.describe("D-9-d theme toggle", () => {
     // Body bg should resolve to graphite via data-theme="dark".
     const bodyBg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
     expect(bodyBg).toBe("rgb(17, 20, 24)");
-    await ctx.close();
   });
 
-  test("explicit 'light' choice overrides dark-OS preference", async ({ browser }) => {
-    const ctx = await browser.newContext({ colorScheme: "dark" });
-    const page = await ctx.newPage();
+  test("explicit 'light' choice overrides dark-OS preference", async ({ page }) => {
+    await page.emulateMedia({ colorScheme: "dark" });
     // Set localStorage before navigating so the early-init script
     // reads it. Use page.addInitScript to inject before any page
     // script runs.
-    await ctx.addInitScript(() => {
+    await page.addInitScript(() => {
       try {
         window.localStorage.setItem("himmp-theme", "light");
       } catch {
@@ -89,7 +84,6 @@ test.describe("D-9-d theme toggle", () => {
     // Body bg should resolve to bone.
     const bodyBg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
     expect(bodyBg).toBe("rgb(242, 239, 232)");
-    await ctx.close();
   });
 
   test("the Team university logo has a light backing only in dark mode", async ({ page }) => {

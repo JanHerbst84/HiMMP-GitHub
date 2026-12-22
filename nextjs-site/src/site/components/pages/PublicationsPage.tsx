@@ -42,40 +42,40 @@ export function PublicationsPage() {
         <div className="hero-overlay"></div>
         <div className="container">
           <div className="hero-content">
-            <h1 className="hero-title">Publications, Articles &amp; Resources</h1>
+            <h1 className="hero-title">Publications, articles &amp; resources</h1>
             <p className="hero-text">
               Below you will find an extensive list of project outputs alongside previously
-              published works and articles from the lead HiMMP researchers. For academic inquiries about a specific publication, please <a href="contact.html" style={{ color: "white", textDecoration: "underline" }}><b>get in touch</b></a>.
+              published works and articles from the lead HiMMP researchers. For academic enquiries about a specific publication, please <a href="contact.html" style={{ color: "white", textDecoration: "underline" }}><b>get in touch</b></a>.
             </p>
           </div>
         </div>
       </section>
 <div className="publication-section-nav">
             <div className="container">
-                <h3>Navigate to Section</h3>
+                <h3>Navigate to section</h3>
                 <div className="section-nav-buttons">
-                    <button className="section-nav-button" data-target="himmp-outputs">HiMMP Project Outputs</button>
-                    <button className="section-nav-button" data-target="herbst-publications">Jan Herbst Publications</button>
-                    <button className="section-nav-button" data-target="mynett-publications">Mark Mynett Publications</button>
-                    <button className="section-nav-button" data-target="other-research">Additional Research</button>
-                    <button className="section-nav-button" data-target="professional-resources">Professional Resources</button>
+                    <button className="section-nav-button" data-target="himmp-outputs">HiMMP project outputs</button>
+                    <button className="section-nav-button" data-target="herbst-publications">Jan-Peter Herbst publications</button>
+                    <button className="section-nav-button" data-target="mynett-publications">Mark Mynett publications</button>
+                    <button className="section-nav-button" data-target="other-research">Additional research</button>
+                    <button className="section-nav-button" data-target="professional-resources">Professional resources</button>
                 </div>
             </div>
         </div>
 
         <section className="content-section publications-section" id="himmp-outputs">
             <div className="container">
-                <h3>HiMMP Project Outputs</h3>
+                <h3>HiMMP project outputs</h3>
                 <p><em>Although the research and data collection for the HiMMP project were completed in 2024, several academic publications arising from the research are still in the process of being published. This section will be updated as they become available.</em></p>
 
                 <div style={{ backgroundColor: "#f0f8f5", borderLeft: "5px solid #5DC69F", padding: "30px", margin: "30px 0", borderRadius: "4px" }}>
-                    <h3 style={{ marginTop: "0" }}>📖 Practical Findings Guide</h3>
-                    <p>Looking for a more accessible entry point? Our <strong>HTML-based eBook</strong> presents the research findings in a practical, producer-friendly format with direct links to audio examples throughout.</p>
-                    <a href="findings.html" className="read-more">Read the Interactive Guide &rarr;</a>
+                    <h3 style={{ marginTop: "0" }}>📖 <em>Heaviness in Metal Music Production: A Practical Guide</em></h3>
+                    <p>Looking for a more accessible entry point? The practical guide, available as an HTML eBook, presents the research findings in a practical, producer-friendly format with direct links to audio examples throughout.</p>
+                    <a href="findings.html" className="read-more">Read the practical guide &rarr;</a>
                     <p style={{ marginTop: "15px", fontSize: "0.95em", color: "#666" }}>For scholarly citations and in-depth analysis, see the academic publications below.</p>
                 </div>
 
-                <h4 className="section-heading">Audio and Video</h4>
+                <h4 className="section-heading">Audio and video</h4>
                 <div className="publication-grid">
                     <div className="publication-card">
                         <div className="publication-type">Media</div>
@@ -146,8 +146,8 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Abingdon: Routledge</div>
                             <div className="publication-links">
-                                <a href="https://doi.org/10.4324/9781003325727" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
-                                <a href="https://www.routledge.com/Heaviness-in-Metal-Music-Production-Volume-I-How-and-Why-it-Works/Herbst-Mynett/p/book/9781032346212" className="publication-link" target="_blank" rel="noopener noreferrer">Learn More</a>
+                                <a href="https://doi.org/10.4324/9781003325727" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
+                                <a href="https://www.routledge.com/Heaviness-in-Metal-Music-Production-Volume-I-How-and-Why-it-Works/Herbst-Mynett/p/book/9781032346212" className="publication-link" target="_blank" rel="noopener noreferrer">View Volume 1 on Routledge</a>
                             </div>
                         </div>
                     </div>
@@ -163,8 +163,8 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Abingdon: Routledge</div>
                             <div className="publication-links">
-                                <a href="https://doi.org/10.4324/9781003564089" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
-                                <a href="https://www.routledge.com/Heaviness-in-Metal-Music-Production-Volume-II-Learn-from-the-Masters/Herbst-Mynett/p/book/9781032915586" className="publication-link" target="_blank" rel="noopener noreferrer">Learn More</a>
+                                <a href="https://doi.org/10.4324/9781003564089" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
+                                <a href="https://www.routledge.com/Heaviness-in-Metal-Music-Production-Volume-II-Learn-from-the-Masters/Herbst-Mynett/p/book/9781032915586" className="publication-link" target="_blank" rel="noopener noreferrer">View Volume 2 on Routledge</a>
                             </div>
                         </div>
                     </div>
@@ -180,7 +180,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Huddersfield: HiMMP (Self-Published)</div>
                             <div className="publication-links">
-                                <a href="./findings.html" className="publication-link">Read Online</a>
+                                <a href="./findings.html" className="publication-link">Read online</a>
                                 <a href="https://doi.org/10.5281/zenodo.17608064" className="publication-link" target="_blank" rel="noopener noreferrer">DOI</a>
                             </div>
                         </div>
@@ -201,7 +201,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta"><em>Rock Music Studies</em></div>
                             <div className="publication-links">
-                                <a href="https://doi.org/10.1080/19401159.2025.2535100" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://doi.org/10.1080/19401159.2025.2535100" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -217,7 +217,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta"><em>Popular Music & Society</em> 49(1)</div>
                             <div className="publication-links">
-                                <a href="https://doi.org/10.1080/03007766.2025.2530807" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://doi.org/10.1080/03007766.2025.2530807" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -233,7 +233,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta"><em>Zeitschrift der Gesellschaft für Musiktheorie</em> (Journal of the German-Speaking Society for Music Theory), 22/1</div>
                             <div className="publication-links">
-                                <a href="https://doi.org/10.31751/1222" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://doi.org/10.31751/1222" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
 
 
@@ -252,7 +252,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">In Lori Burns & Ciro Scotto (eds.). The Routledge Handbook of Metal Music Composition. Abingdon: Routledge, pp. 469–481</div>
                             <div className="publication-links">
-                                <a href="https://doi.org/10.4324/9781003354451-34" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://doi.org/10.4324/9781003354451-34" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -268,7 +268,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Sound on Sound, 9/2024, pp. 52–61</div>
                             <div className="publication-links">
-                                <a href="https://www.soundonsound.com/techniques/masters-art-mixing" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://www.soundonsound.com/techniques/masters-art-mixing" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -300,7 +300,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Metal Music Studies, 9(2), pp. 189–213</div>
                             <div className="publication-links">
-                                <a href="https://intellectdiscover.com/content/journals/10.1386/mms_00105_1" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://intellectdiscover.com/content/journals/10.1386/mms_00105_1" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -316,7 +316,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">El Oido Pensante, 11(1), pp. 4–31</div>
                             <div className="publication-links">
-                                <a href="https://doi.org/10.34096/oidopensante.v11n1.10704" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://doi.org/10.34096/oidopensante.v11n1.10704" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -332,7 +332,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Futurum, 9/2022</div>
                             <div className="publication-links">
-                                <a href="https://doi.org/10.33424/FUTURUM297" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://doi.org/10.33424/FUTURUM297" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -348,7 +348,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Popular Music and Society, 45(5), pp. 633–653</div>
                             <div className="publication-links">
-                                <a href="https://doi.org/10.1080/03007766.2022.2114155" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://doi.org/10.1080/03007766.2022.2114155" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -364,7 +364,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Rock Music Studies, 10(1), pp. 16–37</div>
                             <div className="publication-links">
-                                <a href="https://doi.org/10.1080/19401159.2022.2109358" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://doi.org/10.1080/19401159.2022.2109358" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -380,7 +380,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Popular Music and Society, 44(5), pp. 628–649</div>
                             <div className="publication-links">
-                                <a href="https://doi.org/10.1080/03007766.2021.1957544" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://doi.org/10.1080/03007766.2021.1957544" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -396,7 +396,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Rock Music Studies, 9(2), pp. 137–156</div>
                             <div className="publication-links">
-                                <a href="https://doi.org/10.1080/19401159.2021.1936410" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://doi.org/10.1080/19401159.2021.1936410" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -405,7 +405,7 @@ export function PublicationsPage() {
         </section>
 
         <details id="herbst-publications" className="publications-accordion" name="publications-accordion">
-        <summary className="accordion">Prof. Dr. Dr. Jan Herbst // HiMMP Principal Investigator</summary>
+        <summary className="accordion">Prof. Dr. Dr. Jan-Peter Herbst // HiMMP Principal Investigator</summary>
         <div className="panel">
             <section className="content-section researcher-publications" style={{ paddingTop: "20px" }}>
                 <div className="container">
@@ -473,7 +473,7 @@ export function PublicationsPage() {
                     </div>
                 </div>
 
-                <h4 className="section-heading">Academic Articles (selection)</h4>
+                <h4 className="section-heading">Academic articles (selection)</h4>
                 <ul className="publication-list">
                     <li className="publication-item">
                         <div className="publication-year">2023</div>
@@ -641,7 +641,7 @@ export function PublicationsPage() {
                     </li>
                 </ul>
 
-                <h4 className="section-heading">Book Chapters</h4>
+                <h4 className="section-heading">Book chapters</h4>
                 <ul className="publication-list">
                     <li className="publication-item">
                         <div className="publication-year">2020</div>
@@ -682,7 +682,7 @@ export function PublicationsPage() {
                             <a href="https://orcid.org/0000-0001-7453-0141" className="publication-author" target="_blank" rel="noopener noreferrer">Herbst, Jan</a>
                         </div>
                         <div className="publication-meta">Higher Doctorate by Publication, Leuphana University of Lüneburg</div>
-                        <a href="https://doi.org/10.48548/pubdata-1664" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://doi.org/10.48548/pubdata-1664" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
 
                     <li className="publication-item">
@@ -692,11 +692,11 @@ export function PublicationsPage() {
                             <a href="https://orcid.org/0000-0001-7453-0141" className="publication-author" target="_blank" rel="noopener noreferrer">Herbst, Jan</a>
                         </div>
                         <div className="publication-meta">PhD by Publication, University of Huddersfield</div>
-                        <a href="https://pure.hud.ac.uk/en/studentTheses/metal-music-in-the-federal-republic-of-germany-in-the-1980s-and-1" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://pure.hud.ac.uk/en/studentTheses/metal-music-in-the-federal-republic-of-germany-in-the-1980s-and-1" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
                 </ul>
 
-                    <p className="see-more-link">The complete list of Jan's published work is available <a href="https://pure.hud.ac.uk/en/persons/jan-herbst" className="external-link">here</a>.</p>
+                    <p className="see-more-link">The complete list of Jan-Peter Herbst's published work is available <a href="https://pure.hud.ac.uk/en/persons/jan-herbst" className="external-link">on the University of Huddersfield research portal</a>.</p>
                 </div>
             </section>
         </div>
@@ -716,7 +716,7 @@ export function PublicationsPage() {
                             <a href="https://orcid.org/0000-0001-5145-4668" className="publication-author" target="_blank" rel="noopener noreferrer">Mynett, Mark</a>
                         </div>
                         <div className="publication-meta">PhD thesis, University of Huddersfield</div>
-                        <a href="http://eprints.hud.ac.uk/id/eprint/19314/" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="http://eprints.hud.ac.uk/id/eprint/19314/" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
                 </ul>
 
@@ -739,7 +739,7 @@ export function PublicationsPage() {
                     </div>
                 </div>
 
-                <h4 className="section-heading">Academic Articles</h4>
+                <h4 className="section-heading">Academic articles</h4>
                 <ul className="publication-list">
                     <li className="publication-item">
                         <div className="publication-year">2019</div>
@@ -748,7 +748,7 @@ export function PublicationsPage() {
                             <a href="https://orcid.org/0000-0001-5145-4668" className="publication-author" target="_blank" rel="noopener noreferrer">Mynett, Mark</a>
                         </div>
                         <div className="publication-meta">Metal Music Studies, 5(3), pp. 297–313</div>
-                        <a href="https://www.ingentaconnect.com/contentone/intellect/mms/2019/00000005/00000003/art00002" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://www.ingentaconnect.com/contentone/intellect/mms/2019/00000005/00000003/art00002" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
 
                     <li className="publication-item">
@@ -758,7 +758,7 @@ export function PublicationsPage() {
                             <a href="https://orcid.org/0000-0001-5145-4668" className="publication-author" target="_blank" rel="noopener noreferrer">Mynett, Mark</a>
                         </div>
                         <div className="publication-meta">Journal on the Art of Record Production, 6</div>
-                        <a href="https://www.arpjournal.com/asarpwp/achieving-intelligibility-whilst-maintaining-heaviness-when-producing-contemporary-metal-music" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://www.arpjournal.com/asarpwp/achieving-intelligibility-whilst-maintaining-heaviness-when-producing-contemporary-metal-music" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
 
                     <li className="publication-item">
@@ -768,11 +768,11 @@ export function PublicationsPage() {
                             <a href="https://orcid.org/0000-0001-5145-4668" className="publication-author" target="_blank" rel="noopener noreferrer">Mynett, Mark</a>
                         </div>
                         <div className="publication-meta">Journal on the Art of Record Production, 5</div>
-                        <a href="https://www.arpjournal.com/asarpwp/sound-at-source-the-creative-practice-of-re-heading-dampening-and-drum-tuning-for-the-contemporary-metal-genre" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://www.arpjournal.com/asarpwp/sound-at-source-the-creative-practice-of-re-heading-dampening-and-drum-tuning-for-the-contemporary-metal-genre" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
                 </ul>
 
-                <h4 className="section-heading">Book Chapters</h4>
+                <h4 className="section-heading">Book chapters</h4>
                 <ul className="publication-list">
                     <li className="publication-item">
                         <div className="publication-year">2020</div>
@@ -813,11 +813,11 @@ export function PublicationsPage() {
                             <span className="publication-author">Till, Rupert</span>
                         </div>
                         <div className="publication-meta">In Rosemary Hill & Karl Spracklen (eds). Heavy Fundamentalisms: Music, Metal and Politics. Oxford: Inter-Disciplinary Press, pp. 141–146</div>
-                        <a href="https://core.ac.uk/download/pdf/51866.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://core.ac.uk/download/pdf/51866.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
                 </ul>
 
-                <h4 className="section-heading">Magazine Articles</h4>
+                <h4 className="section-heading">Magazine articles</h4>
                 <div className="publication-grid">
                     <div className="publication-card">
                         <div className="publication-type">Article</div>
@@ -829,7 +829,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Sound on Sound, 3/2018</div>
                             <div className="publication-links">
-                                <a href="https://www.soundonsound.com/techniques/making-modern-metal-part-3" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://www.soundonsound.com/techniques/making-modern-metal-part-3" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -844,7 +844,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Sound on Sound, 2/2018</div>
                             <div className="publication-links">
-                                <a href="https://www.soundonsound.com/techniques/making-modern-metal-part-2" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://www.soundonsound.com/techniques/making-modern-metal-part-2" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -859,7 +859,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Sound on Sound, 1/2018</div>
                             <div className="publication-links">
-                                <a href="https://www.soundonsound.com/techniques/making-modern-metal-part-1" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://www.soundonsound.com/techniques/making-modern-metal-part-1" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -886,7 +886,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Guitar World, 5/2010, pp. 72–86</div>
                             <div className="publication-links">
-                                <a href="http://eprints.hud.ac.uk/id/eprint/9917" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="http://eprints.hud.ac.uk/id/eprint/9917" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -901,7 +901,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Guitar World, 4/2010, pp. 71–80</div>
                             <div className="publication-links">
-                                <a href="http://eprints.hud.ac.uk/id/eprint/9916" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="http://eprints.hud.ac.uk/id/eprint/9916" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -916,7 +916,7 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Sound on Sound, 12/2009, pp. 118–126</div>
                             <div className="publication-links">
-                                <a href="https://www.soundonsound.com/techniques/mixing-metal" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://www.soundonsound.com/techniques/mixing-metal" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
@@ -931,24 +931,24 @@ export function PublicationsPage() {
                             </div>
                             <div className="publication-meta">Sound on Sound, 11/2009, pp. 120–133</div>
                             <div className="publication-links">
-                                <a href="https://www.soundonsound.com/techniques/extreme-metal" className="publication-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                                <a href="https://www.soundonsound.com/techniques/extreme-metal" className="publication-link" target="_blank" rel="noopener noreferrer">Open access</a>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                    <p className="see-more-link">The complete list of Mark's published work is available <a href="https://pure.hud.ac.uk/en/persons/mark-mynett" className="external-link" target="_blank" rel="noopener noreferrer">here</a>.</p>
+                    <p className="see-more-link">The complete list of Mark's published work is available <a href="https://pure.hud.ac.uk/en/persons/mark-mynett" className="external-link" target="_blank" rel="noopener noreferrer">on the University of Huddersfield research portal</a>.</p>
                 </div>
             </section>
         </div>
         </details>
 
         <details id="other-research" className="publications-accordion" name="publications-accordion">
-        <summary className="accordion">Additional Research // Bibliography</summary>
+        <summary className="accordion">Additional research // bibliography</summary>
         <div className="panel">
             <section className="content-section bibliography-section" style={{ paddingTop: "20px" }}>
                 <div className="container">
-                    <h4 className="section-heading">Academic Texts</h4>
+                    <h4 className="section-heading">Academic texts</h4>
                 <ul className="publication-list">
                     <li className="publication-item">
                         <div className="publication-title">Heaviness in the Perception of Heavy Metal Guitar Timbres: The Match of Perceptual and Acoustic Features over Time</div>
@@ -968,7 +968,7 @@ export function PublicationsPage() {
                             <span className="publication-author">Reuter, Christoph</span> (2017)
                         </div>
                         <div className="publication-meta">Fortschritte der Akustik. DAGA 2017, 43th German Annual Conference for Acoustics, Kiel, 3–5 March, pp. 186–89</div>
-                        <a href="https://homepage.univie.ac.at/christoph.reuter/unterwegs/DAGA2017_Paper_Czedik-Eysenberg_Knauf_Reuter.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://homepage.univie.ac.at/christoph.reuter/unterwegs/DAGA2017_Paper_Czedik-Eysenberg_Knauf_Reuter.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
 
                     <li className="publication-item">
@@ -979,7 +979,7 @@ export function PublicationsPage() {
                             <span className="publication-author">Reuter, Christoph</span> (2017)
                         </div>
                         <div className="publication-meta">Informatik 2017, Chemnitz</div>
-                        <a href="https://www.researchgate.net/publication/320373714_Hardness_as_a_semantic_audio_descriptor_for_music_using_automatic_feature_extraction" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://www.researchgate.net/publication/320373714_Hardness_as_a_semantic_audio_descriptor_for_music_using_automatic_feature_extraction" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
 
                     <li className="publication-item">
@@ -988,7 +988,7 @@ export function PublicationsPage() {
                             <span className="publication-author">Gil, Victor</span> (2014)
                         </div>
                         <div className="publication-meta">MA thesis, California State University</div>
-                        <a href="https://www.academia.edu/11771703/Extended_Range_Guitars_Cultural_Impact_Specifications_and_the_Context_of_a_Mix" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://www.academia.edu/11771703/Extended_Range_Guitars_Cultural_Impact_Specifications_and_the_Context_of_a_Mix" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
 
                     <li className="publication-item">
@@ -1015,7 +1015,7 @@ export function PublicationsPage() {
                             <span className="publication-author">Hannan, Calder</span> (2017)
                         </div>
                         <div className="publication-meta">Major thesis, University of Virginia</div>
-                        <a href="https://libraetd.lib.virginia.edu/public_view/f7623c97q" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://libraetd.lib.virginia.edu/public_view/f7623c97q" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
 
                     <li className="publication-item">
@@ -1024,7 +1024,7 @@ export function PublicationsPage() {
                             <span className="publication-author">Lilja, Esa</span> (2015)
                         </div>
                         <div className="publication-meta">In Toni-Matti Karjalainen & Kimi Kärki (eds). Modern Heavy Metal. Markets, Practices and Cultures. Helsinki, Finland: Aalto University, pp. 393–403</div>
-                        <a href="https://pdfs.semanticscholar.org/b2e2/c20f8fe3ad45d39bc8f5623b50100338e35c.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://pdfs.semanticscholar.org/b2e2/c20f8fe3ad45d39bc8f5623b50100338e35c.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
 
                     <li className="publication-item">
@@ -1042,7 +1042,7 @@ export function PublicationsPage() {
                             <span className="publication-author">Reyes, Ian</span> (2013)
                         </div>
                         <div className="publication-meta">Journal of Popular Music Studies, 25, pp. 240–257</div>
-                        <a href="https://digitalcommons.uri.edu/cgi/viewcontent.cgi?article=1034&context=com_facpubs" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://digitalcommons.uri.edu/cgi/viewcontent.cgi?article=1034&context=com_facpubs" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
 
                     <li className="publication-item">
@@ -1051,7 +1051,7 @@ export function PublicationsPage() {
                             <span className="publication-author">Reyes, Ian</span> (2008)
                         </div>
                         <div className="publication-meta">PhD thesis, Pittsburgh University</div>
-                        <a href="https://core.ac.uk/download/pdf/12207017.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://core.ac.uk/download/pdf/12207017.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
 
                     <li className="publication-item">
@@ -1060,7 +1060,7 @@ export function PublicationsPage() {
                             <span className="publication-author">Smialek, Eric</span> (2015)
                         </div>
                         <div className="publication-meta">PhD thesis, McGill University</div>
-                        <a href="https://www.academia.edu/24562305/Genre_and_Expression_in_Extreme_Metal_Music_ca_1990_2015" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://www.academia.edu/24562305/Genre_and_Expression_in_Extreme_Metal_Music_ca_1990_2015" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
 
                     <li className="publication-item">
@@ -1069,7 +1069,7 @@ export function PublicationsPage() {
                             <span className="publication-author">St-Laurent, Méi-Ra</span> (2019)
                         </div>
                         <div className="publication-meta">In Gullö, J.O., Rambarran, S., & Isakoff, K., (Eds.), Proceedings of the 12th Art of Record Production Conference Mono: Stereo: Multi. Stockholm: Royal College of Music, pp. 267–286</div>
-                        <a href="https://www.arpjournal.com/asarpwp/wp-content/uploads/2021/12/Mei-Ra-St-Laurent_ARP2019.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://www.arpjournal.com/asarpwp/wp-content/uploads/2021/12/Mei-Ra-St-Laurent_ARP2019.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
 
                     <li className="publication-item">
@@ -1078,7 +1078,7 @@ export function PublicationsPage() {
                             <span className="publication-author">Thomas, Niall</span> (2019)
                         </div>
                         <div className="publication-meta">Popular Music, 38(3), pp. 498–517</div>
-                        <a href="https://cris.winchester.ac.uk/ws/portalfiles/portal/2648727/271019_Thomas_ProductionHeavyMetal_withstatement.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://cris.winchester.ac.uk/ws/portalfiles/portal/2648727/271019_Thomas_ProductionHeavyMetal_withstatement.pdf" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
 
                     <li className="publication-item">
@@ -1087,7 +1087,7 @@ export function PublicationsPage() {
                             <span className="publication-author">Thomas, Niall</span> (2015)
                         </div>
                         <div className="publication-meta">PhD thesis, University of Hull</div>
-                        <a href="https://www.academia.edu/25049600/The_Development_of_Technology_and_its_Influence_on_Recorded_Heavy_Metal_Music_1969_2015" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://www.academia.edu/25049600/The_Development_of_Technology_and_its_Influence_on_Recorded_Heavy_Metal_Music_1969_2015" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
 
                     <li className="publication-item">
@@ -1096,7 +1096,7 @@ export function PublicationsPage() {
                             <span className="publication-author">Turner, Dan</span> (2009)
                         </div>
                         <div className="publication-meta">The Art of Record Production Conference, Cardiff</div>
-                        <a href="https://www.artofrecordproduction.com/aorpjoom/arp-conferences/arp-archive-conference-papers/21-arp-2009/117-turner-2009" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://www.artofrecordproduction.com/aorpjoom/arp-conferences/arp-archive-conference-papers/21-arp-2009/117-turner-2009" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
 
                     <li className="publication-item">
@@ -1123,7 +1123,7 @@ export function PublicationsPage() {
                             <span className="publication-author">Zagorski-Thomas, Simon</span> (2010)
                         </div>
                         <div className="publication-meta">In Anne Danielsen (ed). Musical Rhythm in the Age of Digital Reproduction. Farnham: Ashgate, pp. 195–212</div>
-                        <a href="https://www.academia.edu/1554745/_Real_and_Unreal_Performances_Chapter_in_Rhythm_In_The_Age_of_Digital_Reproduction_edited_by_Anne_Danielsen" className="external-link" target="_blank" rel="noopener noreferrer">Open Access</a>
+                        <a href="https://www.academia.edu/1554745/_Real_and_Unreal_Performances_Chapter_in_Rhythm_In_The_Age_of_Digital_Reproduction_edited_by_Anne_Danielsen" className="external-link" target="_blank" rel="noopener noreferrer">Open access</a>
                     </li>
                 </ul>
                 </div>
@@ -1132,11 +1132,11 @@ export function PublicationsPage() {
         </details>
 
         <details id="professional-resources" className="publications-accordion" name="publications-accordion">
-        <summary className="accordion">Professional Resources</summary>
+        <summary className="accordion">Professional resources</summary>
         <div className="panel">
             <section className="content-section bibliography-section" style={{ paddingTop: "20px" }}>
                 <div className="container">
-                <h4 className="section-heading">Professional Resources</h4>
+                <h4 className="section-heading">Professional resources</h4>
                 <ul className="publication-list">
                     <li className="publication-item">
                         <div className="publication-title"><a href="https://www.youtube.com/channel/UCsP-jKD7lKkfBZZ-wfzTocQ" target="_blank">Mark Mynett's YouTube channel with tutorials and video interviews with renowned metal producers</a></div>

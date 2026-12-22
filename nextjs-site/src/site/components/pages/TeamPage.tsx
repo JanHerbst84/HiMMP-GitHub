@@ -18,14 +18,6 @@
  *
  * Legacy oddities preserved:
  *
- * - The artist "Aaron Stainsthorpe" is spelt with an extra `s` in the
- *   legacy in four places on his card: the WebP filename in `srcSet`,
- *   the JPG filename in `src`, the `alt` text on the `<img>`, and the
- *   `<h4>` display name. The Discogs link `href` (and matching
- *   `aria-label`) on the same card uses the correct spelling
- *   `Aaron-Stainthorpe`. All six forms are preserved exactly as the
- *   legacy has them.
- *
  * - The "Visit the department" link for the Department of Music and
  *   Design Arts (`/media-humanities-arts/`) lacks the `target="_blank"`
  *   that the other two department links use. Preserved.
@@ -64,10 +56,10 @@ export function TeamPage() {
         <div className="hero-overlay"></div>
         <div className="container">
           <div className="hero-content">
-            <h1 className="hero-title">Meet the Team</h1>
+            <h1 className="hero-title">Meet the team</h1>
             <p className="hero-text">
               The project drew on the complementary research expertise of the team:{" "}
-              <span className="highlight-text">Prof. Dr. Dr. Jan Herbst</span>
+              <span className="highlight-text">Prof. Dr. Dr. Jan-Peter Herbst</span>
               , a musicologist and accomplished metal music
               scholar (editor of the <em>Cambridge Companion to Metal Music</em>) and{" "}
               <span className="highlight-text">
@@ -83,27 +75,27 @@ export function TeamPage() {
 
       <section className="content-section researchers-section">
         <div className="container">
-          <h3>Project Researchers</h3>
+          <h3>Project researchers</h3>
           <div className="team-grid researchers-grid">
             <div className="team-member researcher">
               <picture>
                 <source srcSet="assets/images/people/Herbst.webp" type="image/webp" />
                 <img
                   src="assets/images/people/Herbst.jpg"
-                  alt="Professor Jan Herbst"
+                  alt="Professor Jan-Peter Herbst"
                   className="team-photo"
                   loading="lazy"
                   decoding="async"
                 />
               </picture>
-              <h4>Principal Investigator Prof. Dr. Dr. Jan Herbst</h4>
+              <h4>Principal Investigator Prof. Dr. Dr. Jan-Peter Herbst</h4>
               <p>
                 Jan is a popular music scholar, musicologist, music
                 producer, and guitar player. At the University of
                 Huddersfield, he is Professor of Music. His
                 background in popular music performance brought
                 about an increased interest in music technology
-                and production. Rock and metal production in
+                and production. Rock and metal music production in
                 professional practice and research are his
                 speciality. He has published more than eighty
                 {" "}
@@ -180,9 +172,9 @@ export function TeamPage() {
 
       <section className="content-section producers-section">
         <div className="container">
-          <h3>The HiMMP Producers</h3>
-          <p>Learn how these producers approach heaviness in our <a
-            href="findings.html">practical findings guide</a>.</p>
+          <h3>The HiMMP producers</h3>
+          <p>Learn how these producers approach heaviness in <a
+            href="findings.html"><em>Heaviness in Metal Music Production: A Practical Guide</em></a>.</p>
           <div className="team-grid producers-grid">
             <div className="team-member producer">
               <a href="https://www.discogs.com/artist/305233-Jens-Bogren" target="_blank" className="card-link" aria-label="See Jens Bogren's credits"></a>
@@ -261,7 +253,7 @@ export function TeamPage() {
 
       <section className="content-section artists-section">
         <div className="container">
-          <h3>The HiMMP Artists</h3>
+          <h3>The HiMMP artists</h3>
           <div className="team-grid artists-grid">
             <div className="team-member artist">
               <a href="https://www.discogs.com/artist/3249535-Luke-Appleton" target="_blank" className="card-link" aria-label="See Luke Appleton's credits"></a>
@@ -312,9 +304,9 @@ export function TeamPage() {
               <a href="https://www.discogs.com/artist/428189-Aaron-Stainthorpe" target="_blank" className="card-link" aria-label="See Aaron Stainthorpe's credits"></a>
               <picture>
                 <source srcSet="assets/images/people/Stainsthorpe.webp" type="image/webp" />
-                <img src="assets/images/people/Stainsthorpe.jpg" alt="Aaron Stainsthorpe" className="team-photo" loading="lazy" decoding="async" />
+                <img src="assets/images/people/Stainsthorpe.jpg" alt="Aaron Stainthorpe" className="team-photo" loading="lazy" decoding="async" />
               </picture>
-              <h4>Aaron Stainsthorpe</h4>
+              <h4>Aaron Stainthorpe</h4>
               <p className="artist-role"><b>Vocals</b></p>
             </div>
           </div>
@@ -323,7 +315,7 @@ export function TeamPage() {
 
       <section className="content-section advisory-board-section">
         <div className="container">
-          <h3>The HiMMP International Advisory Board</h3>
+          <h3>The HiMMP international advisory board</h3>
           <p><b>Our International Advisory Board consists of world-leading experts in music technology, production, and metal music:</b></p>
 
           <div className="advisory-grid">
@@ -368,7 +360,7 @@ export function TeamPage() {
             <p>The HiMMP research approach is based around collaboration, a meeting of minds and, above all, a profound love of music in all its forms.</p>
           </div>
 
-          <h3>Institutional Support</h3>
+          <h3>Institutional support</h3>
           <p><b>Conducted with the support of the following departments at The University of Huddersfield:</b></p>
 
           <div className="university-logo-container">

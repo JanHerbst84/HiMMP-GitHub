@@ -2519,6 +2519,10 @@ html .publication-item {
   position: relative;
 }
 
+[data-page="publications"] .publication-title {
+  overflow-wrap: anywhere;
+}
+
 html .publication-meta {
   margin-bottom: var(--spacing-sm);
 }
@@ -2588,6 +2592,11 @@ html .section-nav-button.active {
 }
 
 @media screen and (max-width: 767px) {
+  [data-page="publications"] :is(.publications-section a[href], .publications-accordion summary, .publications-accordion .panel a[href]) {
+    /* Offset content focus without moving the page when tabbing within the bar. */
+    scroll-margin-top: calc(var(--site-header-height) + var(--publications-nav-height, min(300px, 52vh)) + 16px);
+  }
+
   html .publication-section-nav {
     /* D-9-m: track the phone header (93px) instead of the legacy
        80px; the token is re-derived at this breakpoint. */
@@ -4029,6 +4038,11 @@ html a.findings-promo-banner__cta:hover {
 [data-page="publications"] .publications-accordion[open]::details-content {
   grid-template-rows: 1fr;
   transition: grid-template-rows 0.3s ease-out, content-visibility 0.3s allow-discrete;
+}
+
+/* Keyboard users can Tab into the newly opened panel immediately. */
+[data-page="publications"] .publications-accordion[open]:has(> .accordion:focus-visible)::details-content {
+  transition: none;
 }
 
 /* While a panel slides shut its links are still visible, so make it inert as

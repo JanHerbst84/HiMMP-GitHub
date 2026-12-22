@@ -20,31 +20,31 @@ export function HomeMain() {
     <>
 <section className="content-section content-section--archive" style={{ padding: "50px 0" }}>
             <div className="container">
-                <h2 style={{ textAlign: "center", fontSize: "2rem", marginBottom: "40px", fontWeight: "bold", textTransform: "uppercase", letterSpacing: "1px" }}>Project Archive &amp; Key Outputs</h2>
+                <h2 style={{ textAlign: "center", fontSize: "2rem", marginBottom: "40px", fontWeight: "bold", letterSpacing: "1px" }}>Project archive &amp; key outputs</h2>
                 <div className="section-grid output-grid">
                     
                     <div className="output-card" style={{ padding: "30px", borderRadius: "8px", textAlign: "center" }}>
-                        <h3 style={{ marginTop: "0" }}>The Complete Dataset</h3>
+                        <h3 style={{ marginTop: "0" }}>The complete dataset</h3>
                         <p>Access the full multitrack of 'In Solitude', all producer mixes, stems, and video interviews.</p>
                         <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="read-more" style={{ fontSize: "1.1em" }}>Access data &rarr;</a>
                     </div>
                     
                     <div className="output-card" style={{ padding: "30px", borderRadius: "8px", textAlign: "center" }}>
-                        <h3 style={{ marginTop: "0" }}>Project Publications</h3>
+                        <h3 style={{ marginTop: "0" }}>Project publications</h3>
                         <p>Explore academic articles, book chapters, and other scholarly resources from the project.</p>
                         <a href="publications.html" className="read-more" style={{ fontSize: "1.1em" }}>View publications &rarr;</a>
                     </div>
                     
                     <div className="output-card" style={{ padding: "30px", borderRadius: "8px", textAlign: "center" }}>
-                        <h3 style={{ marginTop: "0" }}>Producer Videos &amp; Mixes</h3>
+                        <h3 style={{ marginTop: "0" }}>Producer videos &amp; mixes</h3>
                         <p>Watch in-depth interviews and compare the final audio mixes from our producers.</p>
                         <a href="videos.html" className="read-more" style={{ fontSize: "1.1em" }}>Watch &amp; listen &rarr;</a>
                     </div>
 
                     <div className="output-card" style={{ padding: "30px", borderRadius: "8px", textAlign: "center" }}>
                         <h3 style={{ marginTop: "0" }}>Key Findings: A Practical Guide</h3>
-                        <p>An interactive HTML eBook breaking down our research with practical examples and audio.</p>
-                        <a href="findings.html" className="read-more" style={{ fontSize: "1.1em" }}>Read guide &rarr;</a>
+                        <p><em>Heaviness in Metal Music Production: A Practical Guide</em> is an interactive HTML eBook that breaks down our research with practical examples and audio.</p>
+                        <a href="findings.html" className="read-more" style={{ fontSize: "1.1em" }}>Read the practical guide &rarr;</a>
                     </div>
 
                 </div>
@@ -62,9 +62,9 @@ export function HomeMain() {
         <section className="content-section">
             <div className="container">
                 <div className="project-completed-card" style={{ margin: "40px auto", textAlign: "center" }}>
-                    <h3 style={{ marginTop: "0", fontSize: "1.5em" }}>Project Completed</h3>
+                    <h3 style={{ marginTop: "0", fontSize: "1.5em" }}>Project completed</h3>
                     <p style={{ fontSize: "1.2em", marginBottom: "0" }}>
-                        The HiMMP research project has now concluded. Several outputs are still forthcoming and will be made available on this website as they are finalized. This website will be regularly updated and remain online as a resource for metal music (production) scholars, producers, artists, and anybody else who may be interested in the topic of heaviness in metal music production.
+                        The HiMMP research project has now concluded. Several outputs are still forthcoming and will be made available on this website as they are finalised. This website will be regularly updated and remain online as a resource for metal music (production) scholars, producers, artists, and anybody else who may be interested in the topic of heaviness in metal music production.
                     </p>
                     <dl className="project-stats" aria-label="Project at a glance">
                         <div className="project-stats__item"><dt className="project-stats__value">4</dt><dd className="project-stats__label">years</dd></div>
@@ -96,7 +96,7 @@ export function HomeMain() {
                         <a href="about.html" className="read-more read-more--ghost">Learn about HiMMP &rarr;</a>
                     </div>
                     <div className="section-content">
-                        <h3>Our Approach</h3>
+                        <h3>Our approach</h3>
                         <p>
                             Heaviness in metal music results from a complex interplay of genre,
                             composition, performance, and mixing techniques. We explored this
@@ -114,11 +114,11 @@ export function HomeMain() {
 
         <section className="content-section findings-promo-banner" style={{ background: "linear-gradient(135deg, #5DC69F 0%, #4BA87E 100%)", padding: "40px 0" }}>
             <div className="container" style={{ textAlign: "center" }}>
-                <h2>Interactive Findings Guide</h2>
+                <h2>The practical guide</h2>
                 <p style={{ fontSize: "1.2em", maxWidth: "700px", margin: "0 auto 20px" }}>
-                    Want a practical, accessible companion to the academic books? Our HTML-based guide translates the research into actionable insights with embedded audio examples.
+                    Want a practical, accessible companion to the academic books? The practical guide translates the research into actionable insights with embedded audio examples.
                 </p>
-                <a href="findings.html" className="read-more findings-promo-banner__cta" style={{ padding: "12px 30px", fontSize: "1.1em" }}>Explore the guide &rarr;</a>
+                <a href="findings.html" className="read-more findings-promo-banner__cta" style={{ padding: "12px 30px", fontSize: "1.1em" }}>Explore the practical guide &rarr;</a>
             </div>
         </section>
 
@@ -150,16 +150,16 @@ export function HomeMain() {
             <div className="container">
                 <div className="section-grid">
                     <div className="section-content">
-                        <h3>Access the Dataset</h3>
+                        <h3>Access the dataset</h3>
                         <p>
-                            The dataset comprises the raw multi-track recording for own
+                            The dataset comprises the raw multitrack recording for own
                             mixing experiments, the mixes and mixing stems of the producers, the
                             video interviews, and many other things.
                         </p>
                         <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="read-more read-more--ghost">Access the dataset &rarr;</a>
                     </div>
                     <div className="section-content">
-                        <h3>The Researchers</h3>
+                        <h3>The researchers</h3>
                         <p>
                             Our <a href="team.html">research team</a> comprises two experts in popular music and
                             music technology, both with extensive experience in
@@ -167,7 +167,7 @@ export function HomeMain() {
                             engineering. They are joined by an international advisory board of
                             music and music production specialists from Australia to
                             Germany. More importantly, the project relied on the collaboration
-                            of eight world-renowned <a href="team.html">metal music producers</a>, whose
+                            of eight <a href="team.html">producers</a>, whose
                             involvement is key to broadening our understanding of 'heaviness'.
                         </p>
                         <a href="team.html" className="read-more read-more--ghost">Meet the researchers &rarr;</a>

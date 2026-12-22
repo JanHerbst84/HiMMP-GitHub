@@ -96,7 +96,7 @@ export function AudioComparison({ waveformHeights }: AudioComparisonProps) {
   return (
     <section className="content-section" id="mix-comparison-tool">
       <div className="container">
-        <h3>Interactive Mix Comparison Tool</h3>
+        <h3>Interactive mix comparison tool</h3>
         <p>
           Click any producer&apos;s name to instantly switch between mixes. The player will maintain the current playback
           position for seamless A/B comparison.

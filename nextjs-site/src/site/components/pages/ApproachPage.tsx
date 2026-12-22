@@ -25,11 +25,6 @@
  *   "Research & impact statement". `parity:text` passes (visible text
  *   after tag-stripping matches).
  *
- * - Performer name spelled "Aaron Stainsthorpe" in the body prose
- *   (line 394 of approach.html) vs "Aaron Stainthorpe" everywhere else
- *   (JSON-LD, About page references). The legacy typo is preserved —
- *   the content-preservation contract bans silent corrections.
- *
  * - The Box.com multitrack URL on this page is
  *   `https://huddersfield.box.com/...` (no `app.` subdomain), unlike
  *   the About page which uses `https://huddersfield.app.box.com/...`.
@@ -50,7 +45,7 @@ export function ApproachPage() {
         <div className="hero-overlay"></div>
         <div className="container">
           <div className="hero-content">
-            <h1 className="hero-title">Research Approach &amp; Methodology</h1>
+            <h1 className="hero-title">Research approach &amp; methodology</h1>
             <p className="hero-text">
               <strong>
                 <span className="highlight-text">Research &amp; impact statement</span> //
@@ -59,8 +54,7 @@ export function ApproachPage() {
               <span className="highlight-text">song 'In Solitude'</span>
               , composed, recorded, mixed, and mastered by our{" "}
               <a href="team.html">research team</a>
-              . Not only have we documented every step along the way of creating the song and made the media files publicly available, but we also took the recording (multitrack) to world-leading{" "}
-              <a href="team.html">metal music producers</a> to mix and produce their own versions of the song.
+              . Not only have we documented every step along the way of creating the song and made the media files publicly available, but we also took the recording (multitrack) to <a href="team.html">leading metal producers</a> to mix and produce their own versions of the song.
             </p>
             <p className="hero-text">
               <span className="highlight-text">
@@ -108,11 +102,11 @@ export function ApproachPage() {
               </a>
               , which was arranged and recorded by
               the HiMMP team with the help of well-known artists in the metal scene: <b>Ralf Scheepers</b>
-              {" "}(vocals; Primal Fear, Avantasia, Gamma Ray); <b>Aaron Stainsthorpe</b> (vocals; My Dying Bride);
+              {" "}(vocals; Primal Fear, Avantasia, Gamma Ray); <b>Aaron Stainthorpe</b> (vocals; My Dying Bride);
               {" "}<b>Rich Shaw</b> (guitar; ex Cradle of Filth); <b>Luke Appleton</b> (bass; ex-Iced Earth, Blaze Bayley);
               {" "}<b>Dan Mullins</b> (drums; My Dying Bride); <b>Mark Deeks</b> (orchestration; Winterfylleth). The
               HiMMP researchers created their own production of the song as a version that can be
-              compared with those of world-leading metal producers participating in the project.
+              compared with those of the producers participating in the project.
             </p>
             <p>
               The{" "}
@@ -158,8 +152,7 @@ export function ApproachPage() {
             <div className="timeline-item">
               <h4>Phase 2 // Producer sessions (completed)</h4>
               <p>
-                We took 'In Solitude' to eight leading metal music
-                producers and asked them to produce their own
+                We took 'In Solitude' to eight producers and asked them to produce their own
                 version of the multitrack and to give insights into
                 their mixing approach and decision-making process,
                 all documented on video.
