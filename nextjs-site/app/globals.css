@@ -2206,15 +2206,15 @@ html a.read-more.read-more--ghost:hover {
   border-color: var(--color-mint);
 }
 
-[data-theme="dark"] html a.read-more.read-more--ghost,
-[data-theme="dark"] html a.read-more.read-more--ghost:hover {
+[data-theme="dark"] a.read-more.read-more--ghost,
+[data-theme="dark"] a.read-more.read-more--ghost:hover {
   color: var(--color-mint) !important;
   border-color: var(--color-mint);
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) html a.read-more.read-more--ghost,
-  :root:not([data-theme="light"]) html a.read-more.read-more--ghost:hover {
+  :root:not([data-theme="light"]) a.read-more.read-more--ghost,
+  :root:not([data-theme="light"]) a.read-more.read-more--ghost:hover {
     color: var(--color-mint) !important;
     border-color: var(--color-mint);
   }
@@ -3977,6 +3977,12 @@ html a.findings-promo-banner__cta:hover {
   color: var(--color-fg) !important;
 }
 
+/* The page's own <style> block sets `outline: none` on the buttons. */
+[data-page="publications"] .accordion:focus-visible {
+  outline: 2px solid var(--color-fg);
+  outline-offset: 2px;
+}
+
 /* Keep the panel's slide and let its open height follow its content.
    Visibility hides the collapsed layout after the slide. React applies
    inert as soon as closing begins, so links cannot receive focus during it. */
@@ -4114,9 +4120,6 @@ html [data-page="team"] .collaboration-note p {
   :root:not([data-theme="light"]) [data-page="contact"] label {
     color: var(--color-fg) !important;
   }
-  :root:not([data-theme="light"]) [data-page="publications"] a.read-more {
-    color: var(--color-graphite) !important;
-  }
 }
 
 /* /audio.html .download-link in light mode missing background
@@ -4173,6 +4176,10 @@ html a.download-link {
   :root:not([data-theme="light"]) [data-page="publications"] div[style*="f0f8f5"] *,
   :root:not([data-theme="light"]) [data-page="publications"] div[style*="#f0f8f5"] * {
     color: var(--color-fg) !important;
+  }
+  /* Same specificity as the rule above, so this one must come later. */
+  :root:not([data-theme="light"]) [data-page="publications"] a.read-more {
+    color: var(--color-graphite) !important;
   }
   :root:not([data-theme="light"]) .accordion {
     border: 1px solid var(--color-rule);

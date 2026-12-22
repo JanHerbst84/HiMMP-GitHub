@@ -160,7 +160,7 @@
   },
   {
     "file": "app/publications/page.tsx",
-    "line": 28,
+    "line": 34,
     "expr": "{ display: \"contents\" }",
     "entries": [
       {

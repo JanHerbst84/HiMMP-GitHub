@@ -1,4 +1,5 @@
 import AxeBuilder from "@axe-core/playwright";
+import type { Result } from "axe-core";
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import config from "../../site-harness.json";
 
@@ -33,12 +34,51 @@ async function visit(page: Page, path: string, theme: Theme, width = 1280) {
   await expect(page.locator("html")).toHaveAttribute("data-theme", theme);
 }
 
-async function scanWithAxe(page: Page, label: string, selector?: string) {
+// Chrome serialises color-mix() results with `none` channels, which axe cannot
+// parse: it then drops the node, or the whole color-contrast rule. CSS renders a
+// missing channel as 0, so give axe the same colour with 0 in its place.
+async function makeColoursReadable(page: Page) {
+  await page.evaluate(() => {
+    const original = window.getComputedStyle;
+    const readable = (value: unknown) => typeof value === "string"
+      ? value.replace(/\b(?:oklch|oklab|lch|lab|color)\([^()]*\)/g, (colour) => colour.replace(/\bnone\b/g, "0"))
+      : value;
+    window.getComputedStyle = (element, pseudo) => new Proxy(original.call(window, element, pseudo), {
+      get(style, property) {
+        const value = Reflect.get(style, property, style);
+        return typeof value === "function"
+          ? (...args: unknown[]) => readable(value.apply(style, args))
+          : readable(value);
+      }
+    });
+  });
+}
+
+async function runAxe(page: Page, selector?: string) {
+  await makeColoursReadable(page);
   const scan = new AxeBuilder({ page }).withTags(wcagTags);
   if (selector) scan.include(selector);
-  const { violations, incomplete } = await scan.analyze();
+  return scan.analyze();
+}
+
+// An aborted rule or an unread colour means the check did not run. Axe also files
+// text in exactly its background colour, and single characters below the required
+// ratio, under incomplete.
+function hiddenFailures(incomplete: Result[]) {
+  return incomplete.flatMap(({ id, nodes }) => nodes.flatMap(({ target, any, all, none }) =>
+    [...any, ...all, ...none]
+      .filter(({ id: check, data }) => check === "error-occurred" || data?.colorParse
+        || ["equalRatio", "shortTextContent"].includes(data?.messageKey))
+      .map(({ data }) => ({ id, target, data }))
+  ));
+}
+
+async function scanWithAxe(page: Page, label: string, selector?: string) {
+  const { violations, incomplete, passes } = await runAxe(page, selector);
   const counts = incomplete.map(({ id, nodes }) => `${id}=${nodes.length}`);
   console.log(`[axe] ${label}: ${incomplete.length} incomplete rules (${counts.join(", ") || "none"})`);
+  expect.soft(hiddenFailures(incomplete), `${label}: failures axe files as incomplete`).toEqual([]);
+  expect.soft([...passes, ...violations].map(({ id }) => id), `${label}: contrast evaluated`).toContain("color-contrast");
   expect.soft(violations.map(({ id, nodes }) => ({
     id,
     nodes: nodes.map(({ target, failureSummary }) => ({ target, failureSummary }))
@@ -57,6 +97,8 @@ for (const width of [1280, 390]) {
         await scanWithAxe(page, label);
         if (path === "/publications.html") {
           await page.emulateMedia({ reducedMotion: "reduce" });
+          // The state appears once the accordion has hydrated and can respond.
+          await expect(page.locator("button.accordion[aria-expanded]")).toHaveCount(4);
           for (const button of await page.locator("button.accordion").all()) {
             await button.click();
             await expect(button).toHaveAttribute("aria-expanded", "true");
@@ -67,6 +109,70 @@ for (const width of [1280, 390]) {
       });
     }
   }
+}
+
+// The toggle's "system" choice removes data-theme and leaves the media query in charge.
+for (const { path, wait } of config.routes) {
+  test(`axe ${path} with the system theme on a dark OS`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme: "dark", reducedMotion: "reduce" });
+    await visit(page, path, "dark");
+    await page.locator(wait).waitFor();
+    await page.getByRole("button", { name: "Switch theme (currently dark)" }).click();
+    await expect(page.locator("html")).not.toHaveAttribute("data-theme");
+    await scanWithAxe(page, `${path} system dark`);
+  });
+}
+
+for (const theme of themes) {
+  for (const { path, wait } of config.routes) {
+    test(`axe reports low-contrast text on ${path} in ${theme}`, async ({ page }) => {
+      await visit(page, path, theme);
+      await page.locator(wait).evaluate((main, color) => {
+        const probe = document.createElement("p");
+        probe.id = "contrast-probe";
+        probe.textContent = "Low contrast probe";
+        probe.style.setProperty("color", color, "important");
+        main.append(probe);
+      }, theme === "light" ? "#ddd" : "#444");
+      const { violations } = await runAxe(page);
+      const targets = violations.filter(({ id }) => id === "color-contrast")
+        .flatMap(({ nodes }) => nodes.map(({ target }) => target.join(" ")));
+      expect(targets).toContain("#contrast-probe");
+    });
+  }
+}
+
+for (const [messageKey, color, text] of [["equalRatio", "#111418", "Same colour"], ["shortTextContent", "#333", "1"]]) {
+  test(`axe ${messageKey} results count as contrast failures`, async ({ page }) => {
+    await visit(page, "/", "light");
+    await page.locator(".footer-info p").first().evaluate((element, probe) => {
+      element.textContent = probe.text;
+      element.style.setProperty("color", probe.color, "important");
+      element.style.setProperty("background", "#111418", "important");
+    }, { color, text });
+    const { incomplete } = await runAxe(page);
+    expect(hiddenFailures(incomplete)).toContainEqual(expect.objectContaining({
+      id: "color-contrast",
+      data: expect.objectContaining({ messageKey })
+    }));
+  });
+}
+
+for (const theme of [...themes, "system dark"] as const) {
+  test(`Home outlined links meet 4.5:1 on hover in ${theme}`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme: theme === "system dark" ? "dark" : "light", reducedMotion: "reduce" });
+    await visit(page, "/", theme === "light" ? "light" : "dark");
+    if (theme === "system dark") {
+      await page.getByRole("button", { name: "Switch theme (currently dark)" }).click();
+      await expect(page.locator("html")).not.toHaveAttribute("data-theme");
+    }
+    const links = page.locator("a.read-more--ghost");
+    await expect(links).toHaveCount(4);
+    for (const link of await links.all()) {
+      await link.hover();
+      await expect.poll(() => contrast(link, "color")).toBeGreaterThanOrEqual(4.5);
+    }
+  });
 }
 
 test("closed Publications accordion panels keep their links out of keyboard focus", async ({ page }) => {
@@ -119,6 +225,44 @@ test("Publications accordion buttons expose and toggle their expanded state", as
   await expect(second).toHaveAttribute("aria-expanded", "false");
   await second.locator("+ .panel a[href]").first().evaluate((link) => (link as HTMLElement).focus());
   await expect(second).toBeFocused();
+});
+
+for (const theme of themes) {
+  test(`Publications accordion keyboard focus meets 3:1 in ${theme}`, async ({ page }) => {
+    await visit(page, "/publications.html", theme);
+    const buttons = page.locator("button.accordion");
+    await expect(buttons).toHaveCount(4);
+    const outlines: number[] = [];
+    for (const button of await buttons.all()) {
+      await button.press("Tab");
+      await page.keyboard.press("Shift+Tab");
+      await expect(button).toBeFocused();
+      await expect(button).toHaveCSS("outline-style", "solid");
+      await expect(button).toHaveCSS("outline-width", "2px");
+      await expect(button).toHaveCSS("outline-offset", "2px");
+      outlines.push(await contrast(button, "outline-color"));
+    }
+    console.log(`[contrast] Publications ${theme} minimum accordion focus outline: ${Math.min(...outlines).toFixed(2)}:1`);
+    expect(Math.min(...outlines), "keyboard focus outline").toBeGreaterThanOrEqual(3);
+  });
+}
+
+test.describe("without JavaScript", () => {
+  test.use({ javaScriptEnabled: false });
+
+  test("Publications panels are open and their links take keyboard focus", async ({ page }) => {
+    await page.goto("/publications.html");
+    const panels = page.locator(".accordion + .panel");
+    await expect(panels).toHaveCount(4);
+    await expect(page.locator("button.accordion[aria-expanded]")).toHaveCount(0);
+    for (const panel of await panels.all()) {
+      await expect(panel).not.toHaveAttribute("inert");
+      const link = panel.locator("a[href]").first();
+      await expect(link).toBeVisible();
+      await link.focus();
+      await expect(link).toBeFocused();
+    }
+  });
 });
 
 type Paint = "color" | "border-top-color" | "outline-color" | "bullet";
