@@ -187,6 +187,8 @@ Checked live over HTTPS on 2026-09-28 after release `/var/www/himmp-site/release
 
 Checked live over HTTPS on 2026-11-26 after release `/var/www/himmp-site/releases/20261126-110416-c5033d0` (rollback target `releases/20260928-072225-f289408`; no Nginx change), synced with `rsync --link-dest` against the previous release and switched atomically: `https://himmp.net/videos.html` embeds Fernando Javier Peralta's 'In Solitude' mix and master `MQLqlNyEcWc` in Practitioner Reuse (source commit `c5033d0`). Home, videos, about, chapter 8 and `HiMMP.mp3` returned 200 (45 MP3 files); `audit:seo:live` 27 routes, no failures or warnings; `audit:csp:live` 4 embed pages, 4 embeds activated, no problems.
 
+Checked live over HTTPS on 2026-12-22 after release `/var/www/himmp-site/releases/20261222-215218-057a8a2` (rollback target `releases/20261126-110416-c5033d0`; no Nginx or PHP change; `nginx -t` passed), built with `npm run build:audio` from `057a8a2`, synced with `rsync --link-dest` against the previous release and switched atomically. The release carries PRs #8 to #11 (CI and QA, dependency updates, accessibility fixes), #19 (brand and voice guide) and #20 (voice-guide copy pass). Deployment preflight passed for 27 routes with 45 MP3 files (499 MB). Home, about, publications, chapters 8 and 14 and `HiMMP.mp3` returned 200 (`audio/mpeg`); `/index.html` 301; an unknown URL 404. Publications serves four native disclosures. `audit:seo:live`: 27 routes, 73 JSON-LD blocks, no failures or warnings; `audit:csp:live`: no problems; the vendored `site_live_check.py`: 0 findings.
+
 ## Remaining Before Production Cutover
 
 - Keep `/var/www/himmp-site/php/config.local.php` out of git and preserve `root:www-data` / `640` permissions when rotating credentials.
