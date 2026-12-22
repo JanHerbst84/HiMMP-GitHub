@@ -18,19 +18,17 @@
  *
  * - section-nav-button scrolling (5 buttons + scroll-to-target +
  *   active-section-highlight) — same pattern as the videos page.
- * - accordion toggle behaviour for the 4 `<button class="accordion">`
- *   sections.
  * - publication-section-nav highlight on scroll.
  *
- * All three scripts come through the standard
- * <LegacyScripts scripts={content.bodyScripts}> path in the route
- * file. They only ADD event listeners; they do not write to React-
- * managed DOM, so no hydration race is expected.
+ * The route retains the legacy section navigation scripts.
+ * PublicationsAccordionGroup owns the accordion expansion state.
  *
  * `parity:text` byte-compares visible <main> text against the
  * legacy file and confirms zero content drift — this is the
  * primary safety net for a port of this size.
  */
+import { PublicationsAccordion, PublicationsAccordionGroup } from "./PublicationsAccordion";
+
 export function PublicationsPage() {
   return (
     <main id="main-content">
@@ -408,8 +406,8 @@ export function PublicationsPage() {
             </div>
         </section>
 
-        <button className="accordion">Prof. Dr. Dr. Jan Herbst // HiMMP Principal Investigator</button>
-        <div className="panel">
+        <PublicationsAccordionGroup>
+        <PublicationsAccordion id="herbst-publications-panel" label="Prof. Dr. Dr. Jan Herbst // HiMMP Principal Investigator">
             <section className="content-section researcher-publications" id="herbst-publications" style={{ paddingTop: "20px" }}>
                 <div className="container">
                     <h4 className="section-heading">Books (selection)</h4>
@@ -702,10 +700,9 @@ export function PublicationsPage() {
                     <p className="see-more-link">The complete list of Jan's published work is available <a href="https://pure.hud.ac.uk/en/persons/jan-herbst" className="external-link">here</a>.</p>
                 </div>
             </section>
-        </div>
+        </PublicationsAccordion>
 
-        <button className="accordion">Dr. Mark Mynett // HiMMP Co-Investigator</button>
-        <div className="panel">
+        <PublicationsAccordion id="mynett-publications-panel" label="Dr. Mark Mynett // HiMMP Co-Investigator">
             <section className="content-section researcher-publications" id="mynett-publications" style={{ paddingTop: "20px" }}>
                 <div className="container">
                     <h4 className="section-heading">Thesis</h4>
@@ -941,10 +938,9 @@ export function PublicationsPage() {
                     <p className="see-more-link">The complete list of Mark's published work is available <a href="https://pure.hud.ac.uk/en/persons/mark-mynett" className="external-link" target="_blank" rel="noopener noreferrer">here</a>.</p>
                 </div>
             </section>
-        </div>
+        </PublicationsAccordion>
 
-        <button className="accordion">Additional Research // Bibliography</button>
-        <div className="panel">
+        <PublicationsAccordion id="other-research-panel" label="Additional Research // Bibliography">
             <section className="content-section bibliography-section" id="other-research" style={{ paddingTop: "20px" }}>
                 <div className="container">
                     <h4 className="section-heading">Academic Texts</h4>
@@ -1127,10 +1123,9 @@ export function PublicationsPage() {
                 </ul>
                 </div>
             </section>
-        </div>
+        </PublicationsAccordion>
 
-        <button className="accordion">Professional Resources</button>
-        <div className="panel">
+        <PublicationsAccordion id="professional-resources-panel" label="Professional Resources">
             <section className="content-section bibliography-section" id="professional-resources" style={{ paddingTop: "20px" }}>
                 <div className="container">
                 <h4 className="section-heading">Professional Resources</h4>
@@ -1161,7 +1156,8 @@ export function PublicationsPage() {
                 </ul>
                 </div>
             </section>
-        </div>
+        </PublicationsAccordion>
+        </PublicationsAccordionGroup>
     </main>
   );
 }

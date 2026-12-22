@@ -16,6 +16,10 @@ export async function generateMetadata() {
 
 export default function PublicationsRoute() {
   const content = getLegacyPageContent(SOURCE_FILE);
+  // The React accordion owns expansion and focusability on this route.
+  const bodyScripts = content.bodyScripts.filter((script) =>
+    !script.content.includes("var accordions = document.querySelectorAll('.accordion');")
+  );
 
   return (
     <>
@@ -28,7 +32,7 @@ export default function PublicationsRoute() {
         </div>
       </SiteShell>
       <script src="/assets/js/main.js" />
-      <LegacyScripts scripts={content.bodyScripts} />
+      <LegacyScripts scripts={bodyScripts} />
     </>
   );
 }

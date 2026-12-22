@@ -493,17 +493,21 @@ test.describe("static export legacy route smoke", () => {
 
     await firstAccordion.click();
     await expect(firstAccordion).toHaveClass(/active/);
-    await expect
-      .poll(() => firstPanel.evaluate((panel) => (panel as HTMLElement).style.maxHeight))
-      .toMatch(/px$/);
+    await expect(firstPanel).toBeVisible();
 
     await secondAccordion.click();
     await expect(firstAccordion).not.toHaveClass(/active/);
-    await expect.poll(() => firstPanel.evaluate((panel) => (panel as HTMLElement).style.maxHeight)).toBe("");
+    await expect(firstPanel).toBeHidden();
     await expect(secondAccordion).toHaveClass(/active/);
-    await expect
-      .poll(() => secondPanel.evaluate((panel) => (panel as HTMLElement).style.maxHeight))
-      .toMatch(/px$/);
+    await expect(secondPanel).toBeVisible();
+
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await mynettNavButton.click();
+    await expect.poll(async () => page.locator("#mynett-publications").evaluate((section) => {
+      const nav = document.querySelector(".publication-section-nav")!;
+      const gap = section.getBoundingClientRect().top - nav.getBoundingClientRect().bottom;
+      return gap >= 0 && gap <= 40;
+    })).toBe(true);
 
     await waitForLocalResponses();
     expect(unexpectedFailures).toEqual([]);

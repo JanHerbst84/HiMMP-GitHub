@@ -36,12 +36,7 @@
     {
       "path": "/publications.html",
       "template": "publications",
-      "wait": "main#main-content",
-      "selectors": {
-        "clip_allowlist": [
-          ".accordion:not(.active) + .panel"
-        ]
-      }
+      "wait": "main#main-content"
     },
     {
       "path": "/findings.html",

@@ -160,7 +160,7 @@
   },
   {
     "file": "app/publications/page.tsx",
-    "line": 24,
+    "line": 28,
     "expr": "{ display: \"contents\" }",
     "entries": [
       {
@@ -1129,7 +1129,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 39,
+    "line": 37,
     "expr": "{ backgroundImage: \"url('assets/images/background/HiMMP-bg-publications.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
@@ -1156,7 +1156,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 52,
+    "line": 50,
     "expr": "{ color: \"white\", textDecoration: \"underline\" }",
     "entries": [
       {
@@ -1173,7 +1173,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 75,
+    "line": 73,
     "expr": "{ backgroundColor: \"#f0f8f5\", borderLeft: \"5px solid #5DC69F\", padding: \"30px\", margin: \"30px 0\", borderRadius: \"4px\" }",
     "entries": [
       {
@@ -1205,7 +1205,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 76,
+    "line": 74,
     "expr": "{ marginTop: \"0\" }",
     "entries": [
       {
@@ -1217,7 +1217,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 79,
+    "line": 77,
     "expr": "{ marginTop: \"15px\", fontSize: \"0.95em\", color: \"#666\" }",
     "entries": [
       {
@@ -1239,7 +1239,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 413,
+    "line": 411,
     "expr": "{ paddingTop: \"20px\" }",
     "entries": [
       {
@@ -1251,7 +1251,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 709,
+    "line": 706,
     "expr": "{ paddingTop: \"20px\" }",
     "entries": [
       {
@@ -1263,7 +1263,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 948,
+    "line": 944,
     "expr": "{ paddingTop: \"20px\" }",
     "entries": [
       {
@@ -1275,7 +1275,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 1134,
+    "line": 1129,
     "expr": "{ paddingTop: \"20px\" }",
     "entries": [
       {

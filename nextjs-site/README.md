@@ -72,8 +72,10 @@ Run the ledger validator before pushing a UI change. It compares the branch and
 working tree with the merge base of `origin/main` and requires a changed,
 valid review ledger for paths covered by the harness.
 
-The browser suite audits all 27 public pages at six viewport widths. It uses
-the lightweight export and a contact-token fixture. For the standalone audit
+The browser suite audits all 27 public pages at six viewport widths. Its axe
+checks also scan every page at 1280 and 390 px in both stored themes. The
+axe checks fail on violations and print incomplete counts for manual follow-up.
+The tests use the lightweight export and a contact-token fixture. For the standalone audit
 and screenshot packet, build with audio and start the loopback server in one
 terminal. Stop the server when finished:
 

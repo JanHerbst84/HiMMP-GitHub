@@ -355,6 +355,10 @@ html .advisor-item {
   text-align: center;
 }
 
+html .advisor-name {
+  color: var(--color-mint-deep);
+}
+
 /* The /team.html `.departments-grid` and `.advisory-grid` legacy CSS
    uses `grid-template-columns: repeat(auto-fill, minmax(300px, 1fr))`
    which at wide viewports (1920+) produces 4 columns. With 3 dept
@@ -2009,6 +2013,17 @@ html .contact-form {
   margin: 0 auto;
 }
 
+html .contact-form :where(input, textarea, select) {
+  background-color: var(--color-surface);
+  color: var(--color-fg);
+  border: 1px solid var(--color-fg-muted);
+}
+
+html .contact-form :where(input, textarea, select):focus-visible {
+  outline: 2px solid var(--color-fg);
+  outline-offset: 2px;
+}
+
 html .form-group {
   margin-bottom: var(--spacing-md);
 }
@@ -2101,6 +2116,10 @@ html .content-section .contact-list {
 html .content-section .contact-list li {
   padding: 8px 0 8px 25px;
   position: relative;
+}
+
+html .content-section .contact-list li::before {
+  color: var(--color-fg-muted);
 }
 
 /*
@@ -2371,7 +2390,8 @@ html .footer-info {
   margin: 0;
   padding: var(--space-4) 0 var(--space-6);
   border-top: 1px solid var(--color-rule);
-  color: var(--color-fg-muted);
+  color: var(--color-chrome-fg);
+  color: color-mix(in srgb, var(--color-chrome-fg) 65%, transparent);
   font-size: 0.85rem;
   line-height: 1.55;
 }
@@ -2382,13 +2402,11 @@ html .footer-info {
  * caught the bug. Drop the `html` descendant and use the documented
  * dark-mode pattern. */
 [data-theme="dark"] .footer-info {
-  color: rgba(242, 239, 232, 0.65);
   border-top-color: rgba(242, 239, 232, 0.12);
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .footer-info {
-    color: rgba(242, 239, 232, 0.65);
     border-top-color: rgba(242, 239, 232, 0.12);
   }
 }
@@ -3959,6 +3977,34 @@ html a.findings-promo-banner__cta:hover {
   color: var(--color-fg) !important;
 }
 
+/* Keep the panel's slide and let its open height follow its content.
+   Visibility hides the collapsed layout after the slide. React applies
+   inert as soon as closing begins, so links cannot receive focus during it. */
+[data-page="publications"] .accordion + .panel {
+  display: grid;
+  max-height: none;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  transition: grid-template-rows 0.3s ease-out, visibility 0s 0.3s;
+}
+
+[data-page="publications"] .accordion[aria-expanded="true"] + .panel {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+[data-page="publications"] .publications-panel-content {
+  min-height: 0;
+  overflow: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-page="publications"] .accordion + .panel {
+    transition: none;
+  }
+}
+
 [data-theme="dark"] .accordion {
   border: 1px solid var(--color-rule);
 }
@@ -4054,13 +4100,6 @@ html [data-page="team"] .collaboration-note p {
 [data-theme="dark"] [data-page="contact"] label {
   color: var(--color-fg) !important;
 }
-[data-theme="dark"] [data-page="contact"] input,
-[data-theme="dark"] [data-page="contact"] textarea {
-  background-color: var(--color-surface) !important;
-  color: var(--color-fg) !important;
-  border: 1px solid var(--color-rule) !important;
-}
-
 /* /publications.html — the page's legacy inline <style> block
    defines `.read-more` separately from globals.css with a mint
    bg. In dark mode the read-more text inherits bone (legacy
@@ -4074,12 +4113,6 @@ html [data-page="team"] .collaboration-note p {
   :root:not([data-theme="light"]) [data-page="contact"] h3,
   :root:not([data-theme="light"]) [data-page="contact"] label {
     color: var(--color-fg) !important;
-  }
-  :root:not([data-theme="light"]) [data-page="contact"] input,
-  :root:not([data-theme="light"]) [data-page="contact"] textarea {
-    background-color: var(--color-surface) !important;
-    color: var(--color-fg) !important;
-    border: 1px solid var(--color-rule) !important;
   }
   :root:not([data-theme="light"]) [data-page="publications"] a.read-more {
     color: var(--color-graphite) !important;
@@ -4712,7 +4745,7 @@ html .contact-form button[type="submit"]:hover {
 }
 
 html .contact-form button[type="submit"]:focus-visible {
-  outline: 2px solid var(--color-mint);
+  outline: 2px solid var(--color-fg);
   outline-offset: 3px;
 }
 
