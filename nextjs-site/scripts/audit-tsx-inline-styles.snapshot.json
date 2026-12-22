@@ -25,7 +25,7 @@
   },
   {
     "file": "app/approach/page.tsx",
-    "line": 24,
+    "line": 25,
     "expr": "{ display: \"contents\" }",
     "entries": [
       {
@@ -37,7 +37,7 @@
   },
   {
     "file": "app/audio/page.tsx",
-    "line": 44,
+    "line": 45,
     "expr": "{ display: \"contents\" }",
     "entries": [
       {
@@ -96,8 +96,47 @@
     ]
   },
   {
+    "file": "app/not-found.tsx",
+    "line": 19,
+    "expr": "{ display: \"contents\" }",
+    "entries": [
+      {
+        "kind": "kv",
+        "key": "display",
+        "value": "\"contents\""
+      }
+    ]
+  },
+  {
+    "file": "app/not-found.tsx",
+    "line": 23,
+    "expr": "{ backgroundImage: \"url('/assets/images/background/HiMMP-bg-welcome.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "entries": [
+      {
+        "kind": "kv",
+        "key": "backgroundImage",
+        "value": "\"url('/assets/images/background/HiMMP-bg-welcome.jpg')\""
+      },
+      {
+        "kind": "kv",
+        "key": "backgroundSize",
+        "value": "\"cover\""
+      },
+      {
+        "kind": "kv",
+        "key": "backgroundPosition",
+        "value": "\"center\""
+      },
+      {
+        "kind": "kv",
+        "key": "position",
+        "value": "\"relative\""
+      }
+    ]
+  },
+  {
     "file": "app/page.tsx",
-    "line": 25,
+    "line": 26,
     "expr": "{ display: \"contents\" }",
     "entries": [
       {
@@ -387,13 +426,13 @@
   },
   {
     "file": "src/site/components/pages/FindingsIndexPage.tsx",
-    "line": 32,
-    "expr": "{ backgroundImage: \"url('findings/Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "line": 33,
+    "expr": "{ backgroundImage: \"url('findings/Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('findings/Figures/0_Cover.jpg')\""
+        "value": "\"url('findings/Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",
@@ -414,7 +453,7 @@
   },
   {
     "file": "src/site/components/pages/FindingsIndexPage.tsx",
-    "line": 53,
+    "line": 54,
     "expr": "{ marginTop: \"1rem\" }",
     "entries": [
       {
@@ -426,7 +465,7 @@
   },
   {
     "file": "src/site/components/pages/FindingsIndexPage.tsx",
-    "line": 212,
+    "line": 213,
     "expr": "{ textAlign: \"center\" }",
     "entries": [
       {
@@ -509,23 +548,6 @@
         "kind": "kv",
         "key": "letterSpacing",
         "value": "\"1px\""
-      }
-    ]
-  },
-  {
-    "file": "src/site/components/pages/HomeMain.tsx",
-    "line": 24,
-    "expr": "{ gridTemplateColumns: \"repeat(auto-fit, minmax(280px, 1fr))\", gap: \"30px\" }",
-    "entries": [
-      {
-        "kind": "kv",
-        "key": "gridTemplateColumns",
-        "value": "\"repeat(auto-fit, minmax(280px, 1fr))\""
-      },
-      {
-        "kind": "kv",
-        "key": "gap",
-        "value": "\"30px\""
       }
     ]
   },
@@ -1292,7 +1314,7 @@
   },
   {
     "file": "src/site/components/pages/VideosPage.tsx",
-    "line": 113,
+    "line": 137,
     "expr": "{ backgroundImage: \"url('assets/images/background/HiMMP-bg-welcome.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
@@ -1319,13 +1341,13 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter01.tsx",
-    "line": 32,
-    "expr": "{ backgroundImage: \"url('Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "line": 34,
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('Figures/0_Cover.jpg')\""
+        "value": "\"url('Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",
@@ -1346,7 +1368,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter01.tsx",
-    "line": 63,
+    "line": 65,
     "expr": "{ \"--chapter\": \"'1'\" } as Record<string, string>",
     "entries": [
       {
@@ -1357,13 +1379,13 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter02.tsx",
-    "line": 40,
-    "expr": "{ backgroundImage: \"url('Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "line": 42,
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('Figures/0_Cover.jpg')\""
+        "value": "\"url('Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",
@@ -1384,7 +1406,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter02.tsx",
-    "line": 71,
+    "line": 73,
     "expr": "{ \"--chapter\": \"'2'\" } as Record<string, string>",
     "entries": [
       {
@@ -1395,13 +1417,13 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter03.tsx",
-    "line": 32,
-    "expr": "{ backgroundImage: \"url('Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "line": 34,
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('Figures/0_Cover.jpg')\""
+        "value": "\"url('Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",
@@ -1422,7 +1444,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter03.tsx",
-    "line": 63,
+    "line": 65,
     "expr": "{ \"--chapter\": \"'3'\" } as Record<string, string>",
     "entries": [
       {
@@ -1433,13 +1455,13 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter04.tsx",
-    "line": 33,
-    "expr": "{ backgroundImage: \"url('Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "line": 35,
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('Figures/0_Cover.jpg')\""
+        "value": "\"url('Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",
@@ -1460,7 +1482,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter04.tsx",
-    "line": 64,
+    "line": 66,
     "expr": "{ \"--chapter\": \"'4'\" } as Record<string, string>",
     "entries": [
       {
@@ -1472,12 +1494,12 @@
   {
     "file": "src/site/components/pages/findings/FindingsChapter05.tsx",
     "line": 33,
-    "expr": "{ backgroundImage: \"url('Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('Figures/0_Cover.jpg')\""
+        "value": "\"url('Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",
@@ -1510,12 +1532,12 @@
   {
     "file": "src/site/components/pages/findings/FindingsChapter06.tsx",
     "line": 34,
-    "expr": "{ backgroundImage: \"url('Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('Figures/0_Cover.jpg')\""
+        "value": "\"url('Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",
@@ -1547,13 +1569,13 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter07.tsx",
-    "line": 37,
-    "expr": "{ backgroundImage: \"url('Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "line": 38,
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('Figures/0_Cover.jpg')\""
+        "value": "\"url('Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",
@@ -1574,7 +1596,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter07.tsx",
-    "line": 68,
+    "line": 69,
     "expr": "{ \"--chapter\": \"'7'\" } as Record<string, string>",
     "entries": [
       {
@@ -1586,12 +1608,12 @@
   {
     "file": "src/site/components/pages/findings/FindingsChapter08.tsx",
     "line": 37,
-    "expr": "{ backgroundImage: \"url('Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('Figures/0_Cover.jpg')\""
+        "value": "\"url('Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",
@@ -1623,13 +1645,13 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter09.tsx",
-    "line": 34,
-    "expr": "{ backgroundImage: \"url('Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "line": 35,
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('Figures/0_Cover.jpg')\""
+        "value": "\"url('Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",
@@ -1650,7 +1672,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter09.tsx",
-    "line": 65,
+    "line": 66,
     "expr": "{ \"--chapter\": \"'9'\" } as Record<string, string>",
     "entries": [
       {
@@ -1661,13 +1683,13 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter10.tsx",
-    "line": 33,
-    "expr": "{ backgroundImage: \"url('Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "line": 34,
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('Figures/0_Cover.jpg')\""
+        "value": "\"url('Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",
@@ -1688,7 +1710,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter10.tsx",
-    "line": 64,
+    "line": 65,
     "expr": "{ \"--chapter\": \"'10'\" } as Record<string, string>",
     "entries": [
       {
@@ -1700,12 +1722,12 @@
   {
     "file": "src/site/components/pages/findings/FindingsChapter11.tsx",
     "line": 34,
-    "expr": "{ backgroundImage: \"url('Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('Figures/0_Cover.jpg')\""
+        "value": "\"url('Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",
@@ -1738,12 +1760,12 @@
   {
     "file": "src/site/components/pages/findings/FindingsChapter12.tsx",
     "line": 34,
-    "expr": "{ backgroundImage: \"url('Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('Figures/0_Cover.jpg')\""
+        "value": "\"url('Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",
@@ -1776,12 +1798,12 @@
   {
     "file": "src/site/components/pages/findings/FindingsChapter13.tsx",
     "line": 32,
-    "expr": "{ backgroundImage: \"url('Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('Figures/0_Cover.jpg')\""
+        "value": "\"url('Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",
@@ -1814,12 +1836,12 @@
   {
     "file": "src/site/components/pages/findings/FindingsChapter14.tsx",
     "line": 33,
-    "expr": "{ backgroundImage: \"url('Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('Figures/0_Cover.jpg')\""
+        "value": "\"url('Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",
@@ -1864,12 +1886,12 @@
   {
     "file": "src/site/components/pages/findings/FindingsGlossary.tsx",
     "line": 28,
-    "expr": "{ backgroundImage: \"url('Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('Figures/0_Cover.jpg')\""
+        "value": "\"url('Figures/web/0_Cover.webp')\""
       },
       {
         "kind": "kv",

@@ -1,0 +1,335 @@
+{
+  "$schema": "./tools/docs/site-harness.schema.json",
+  "name": "HiMMP",
+  "base_url": "http://127.0.0.1:4173",
+  "live_url": "https://himmp.net",
+  "widths": [
+    390,
+    768,
+    1024,
+    1280,
+    1440,
+    1920
+  ],
+  "height": 900,
+  "routes": [
+    {
+      "path": "/",
+      "template": "home",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/about.html",
+      "template": "project",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/approach.html",
+      "template": "methodology",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/team.html",
+      "template": "team",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/publications.html",
+      "template": "publications",
+      "wait": "main#main-content",
+      "selectors": {
+        "clip_allowlist": [
+          ".accordion:not(.active) + .panel"
+        ]
+      }
+    },
+    {
+      "path": "/findings.html",
+      "template": "guide-index",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/videos.html",
+      "template": "video-library",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/audio.html",
+      "template": "audio-library",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/faq.html",
+      "template": "faq",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/contact.html",
+      "template": "contact",
+      "wait": "main#main-content",
+      "selectors": {
+        "intro_aside": [
+          {
+            "scope": ".contact-grid",
+            "intro": "[data-harness=\"intro\"]",
+            "aside": "[data-harness=\"aside\"]",
+            "required": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "/privacy.html",
+      "template": "policy",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/acknowledgements.html",
+      "template": "acknowledgements",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/findings/01-introduction.html",
+      "template": "guide-chapter",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/findings/02-producers.html",
+      "template": "guide-chapter",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/findings/03-methodology.html",
+      "template": "guide-chapter",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/findings/04-foundations.html",
+      "template": "guide-chapter",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/findings/05-naturalistic.html",
+      "template": "guide-chapter",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/findings/06-hyperreal.html",
+      "template": "guide-chapter",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/findings/07-meta-instrument.html",
+      "template": "guide-audio-chapter",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/findings/08-drums.html",
+      "template": "guide-audio-chapter",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/findings/09-guitars-bass.html",
+      "template": "guide-audio-chapter",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/findings/10-spatial.html",
+      "template": "guide-audio-chapter",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/findings/11-subjective.html",
+      "template": "guide-chapter",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/findings/12-application.html",
+      "template": "guide-chapter",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/findings/13-future.html",
+      "template": "guide-chapter",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/findings/14-recommended-reading.html",
+      "template": "guide-chapter",
+      "wait": "main#main-content"
+    },
+    {
+      "path": "/findings/glossary.html",
+      "template": "guide-glossary",
+      "wait": "main#main-content"
+    }
+  ],
+  "selectors": {
+    "running_text": "main p",
+    "metadata": "main .publication-meta, main .figure-caption",
+    "header": "header.site-header .logo a",
+    "clip_allowlist": []
+  },
+  "fonts": {
+    "main h1": "Fraunces",
+    "footer .footer-info p": "Inter Tight"
+  },
+  "dialogs": {},
+  "measure_max": 80,
+  "ui_globs": [
+    "nextjs-site/app/**",
+    "nextjs-site/app/findings/[slug]/**",
+    "nextjs-site/src/site/**",
+    "nextjs-site/public/**",
+    "assets/images/**",
+    "assets/js/**",
+    "findings/Figures/**"
+  ],
+  "ledger_dir": "docs/reviews",
+  "route_map": {
+    "nextjs-site/app/findings/[slug]/**": [
+      "/findings/01-introduction.html",
+      "/findings/02-producers.html",
+      "/findings/03-methodology.html",
+      "/findings/04-foundations.html",
+      "/findings/05-naturalistic.html",
+      "/findings/06-hyperreal.html",
+      "/findings/07-meta-instrument.html",
+      "/findings/08-drums.html",
+      "/findings/09-guitars-bass.html",
+      "/findings/10-spatial.html",
+      "/findings/11-subjective.html",
+      "/findings/12-application.html",
+      "/findings/13-future.html",
+      "/findings/14-recommended-reading.html",
+      "/findings/glossary.html"
+    ],
+    "nextjs-site/src/site/components/pages/findings/**": [
+      "/findings/01-introduction.html",
+      "/findings/02-producers.html",
+      "/findings/03-methodology.html",
+      "/findings/04-foundations.html",
+      "/findings/05-naturalistic.html",
+      "/findings/06-hyperreal.html",
+      "/findings/07-meta-instrument.html",
+      "/findings/08-drums.html",
+      "/findings/09-guitars-bass.html",
+      "/findings/10-spatial.html",
+      "/findings/11-subjective.html",
+      "/findings/12-application.html",
+      "/findings/13-future.html",
+      "/findings/14-recommended-reading.html",
+      "/findings/glossary.html"
+    ],
+    "nextjs-site/app/*.css": [
+      "/",
+      "/about.html",
+      "/approach.html",
+      "/team.html",
+      "/publications.html",
+      "/findings.html",
+      "/videos.html",
+      "/audio.html",
+      "/faq.html",
+      "/contact.html",
+      "/privacy.html",
+      "/acknowledgements.html",
+      "/findings/01-introduction.html",
+      "/findings/02-producers.html",
+      "/findings/03-methodology.html",
+      "/findings/04-foundations.html",
+      "/findings/05-naturalistic.html",
+      "/findings/06-hyperreal.html",
+      "/findings/07-meta-instrument.html",
+      "/findings/08-drums.html",
+      "/findings/09-guitars-bass.html",
+      "/findings/10-spatial.html",
+      "/findings/11-subjective.html",
+      "/findings/12-application.html",
+      "/findings/13-future.html",
+      "/findings/14-recommended-reading.html",
+      "/findings/glossary.html"
+    ],
+    "nextjs-site/src/site/components/EnhancedFindingsShell.tsx": [
+      "/findings/01-introduction.html",
+      "/findings/02-producers.html",
+      "/findings/03-methodology.html",
+      "/findings/04-foundations.html",
+      "/findings/05-naturalistic.html",
+      "/findings/06-hyperreal.html",
+      "/findings/07-meta-instrument.html",
+      "/findings/08-drums.html",
+      "/findings/09-guitars-bass.html",
+      "/findings/10-spatial.html",
+      "/findings/11-subjective.html",
+      "/findings/12-application.html",
+      "/findings/13-future.html",
+      "/findings/14-recommended-reading.html",
+      "/findings/glossary.html"
+    ],
+    "nextjs-site/src/site/components/FindingsReaderPanel.tsx": [
+      "/findings/01-introduction.html",
+      "/findings/02-producers.html",
+      "/findings/03-methodology.html",
+      "/findings/04-foundations.html",
+      "/findings/05-naturalistic.html",
+      "/findings/06-hyperreal.html",
+      "/findings/07-meta-instrument.html",
+      "/findings/08-drums.html",
+      "/findings/09-guitars-bass.html",
+      "/findings/10-spatial.html",
+      "/findings/11-subjective.html",
+      "/findings/12-application.html",
+      "/findings/13-future.html",
+      "/findings/14-recommended-reading.html",
+      "/findings/glossary.html"
+    ]
+  },
+  "freshness": [],
+  "live_checks": {
+    "pages": [
+      {
+        "path": "/",
+        "status": 200,
+        "text": [
+          "Heaviness in Metal Music Production",
+          "Project Archive & Key Outputs"
+        ]
+      },
+      {
+        "path": "/findings.html",
+        "status": 200,
+        "text": [
+          "A Practical Guide"
+        ]
+      },
+      {
+        "path": "/findings/08-drums.html",
+        "status": 200,
+        "text": [
+          "Drum Production"
+        ]
+      },
+      {
+        "path": "/audio.html",
+        "status": 200,
+        "text": [
+          "HiMMP Downloads & Resources"
+        ]
+      },
+      {
+        "path": "/contact.html",
+        "status": 200,
+        "text": [
+          "Get in Touch"
+        ]
+      }
+    ]
+  },
+  "analytics_hosts": [
+    "analytics.himmp.net"
+  ],
+  "screenshot_image_hosts": [
+    "img.youtube.com"
+  ]
+}

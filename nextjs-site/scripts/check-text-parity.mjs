@@ -134,6 +134,10 @@ const TEXT_PARITY_EXEMPT = new Map([
 ]);
 const exempted = [];
 
+// The archived chapters preserve the original bytes. Expect the corrected
+// copyright line in the export and still compare the rest of each page.
+const COPYRIGHT_CORRECTIONS = new Set(["findings/11-subjective.html", "findings/13-future.html"]);
+
 for (const page of inventory.pages) {
   if (TEXT_PARITY_EXEMPT.has(page.path)) {
     exempted.push(page.path);
@@ -147,7 +151,10 @@ for (const page of inventory.pages) {
     continue;
   }
 
-  const legacyText = visibleText(extractLegacyMain(readFileSync(legacyPath, "utf8"), page.path));
+  let legacyText = visibleText(extractLegacyMain(readFileSync(legacyPath, "utf8"), page.path));
+  if (COPYRIGHT_CORRECTIONS.has(page.path)) {
+    legacyText = legacyText.replace("Â© 2025 Jan-Peter Herbst and Mark Mynett.", "© 2025 Jan-Peter Herbst and Mark Mynett.");
+  }
   const generatedText = visibleText(extractGeneratedMain(readFileSync(generatedPath, "utf8"), page.path));
 
   if (legacyText !== generatedText) {

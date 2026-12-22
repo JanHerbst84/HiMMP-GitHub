@@ -1,0 +1,100 @@
+{
+  "entries": {
+    "design-tools": {
+      "files": {
+        "nextjs-site/playbooks/website-visual-review-prompt.md": {
+          "sha256": "411d78239de92859230c72f081e43d509441d2648ab2e6c07d26143f802e3d71",
+          "source": "playbooks/website-visual-review-prompt.md",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        },
+        "nextjs-site/tools/docs/site-harness.schema.json": {
+          "sha256": "b71566dfbb51a24314c7111ed50aab7630a1535b7516bec858fcca14a11158e1",
+          "source": "docs/site-harness.schema.json",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        },
+        "nextjs-site/tools/vendor/_cdp_browser.py": {
+          "sha256": "ef50b942ee95c0c625c405c309ef94082ac2139f0d142eda4b64adf6fdf227c1",
+          "source": "tools/_cdp_browser.py",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        },
+        "nextjs-site/tools/vendor/_site_harness.py": {
+          "sha256": "a41f35c4667b3aaa033ebdb14a312dc69e067bd96a2bb0b93a7c10bb4235102f",
+          "source": "tools/_site_harness.py",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        },
+        "nextjs-site/tools/vendor/_site_png.py": {
+          "sha256": "8631457fc78062580f15bbdf81733b74bf46eaaabe9a35709d3db63ed6f26ede",
+          "source": "tools/_site_png.py",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        },
+        "nextjs-site/tools/vendor/chrome_profile.py": {
+          "sha256": "aea0281ef8c4ad989b03274cb5a9634d5d98237a4214fbb85d521c0fa48a41f6",
+          "source": "tools/chrome_profile.py",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        },
+        "nextjs-site/tools/vendor/site_audit.d.mts": {
+          "sha256": "6e1785a48c5d127d8d1f2cd547648ca284bcceee518e3b3d780d95cd4a0c62e7",
+          "source": "tools/site_audit.d.mts",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        },
+        "nextjs-site/tools/vendor/site_audit.js": {
+          "sha256": "d3a55aad4b090dc1442092328270cfdce206d95ec6a260d862dfc58efe69af32",
+          "source": "tools/site_audit.js",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        },
+        "nextjs-site/tools/vendor/site_audit.mjs": {
+          "sha256": "a6ea1223374324b627a41b37c3deeace20a1847ce183cc5c86ce43b1bfba8c13",
+          "source": "tools/site_audit.mjs",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        },
+        "nextjs-site/tools/vendor/site_audit.py": {
+          "sha256": "9c2a0e3827a5b953ecac3cf10eeee1acec74789987f98b6248f5131d1ce51eea",
+          "source": "tools/site_audit.py",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        },
+        "nextjs-site/tools/vendor/site_audit_source.cjs": {
+          "sha256": "032a3df3f207aced0da61d6709e363e6d95a6175350d11c4469c29c7d135332a",
+          "source": "tools/site_audit_source.cjs",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        },
+        "nextjs-site/tools/vendor/site_freshness.py": {
+          "sha256": "291634cddb175a7a8c1d72f9acdbd4ae1c79874137e8bac5cdeb866395db6829",
+          "source": "tools/site_freshness.py",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        },
+        "nextjs-site/tools/vendor/site_freshness_reminder.py": {
+          "sha256": "88786b0ec16ed734edf6f9fc3e5db8833c62a631c894cbd37f909fa068ee925f",
+          "source": "tools/site_freshness_reminder.py",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        },
+        "nextjs-site/tools/vendor/site_live_check.py": {
+          "sha256": "6811fc85ce4563b5eeace433c2cf76e8cd06d6b1d9f3c94537c68c195af34b5a",
+          "source": "tools/site_live_check.py",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        },
+        "nextjs-site/tools/vendor/site_review_shots.py": {
+          "sha256": "1a96b00dcee381872002ab76d86c0ba8d23fd297d68a593cbfd2d9e6290e2d83",
+          "source": "tools/site_review_shots.py",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        },
+        "nextjs-site/tools/vendor/visual_review_ledger.py": {
+          "sha256": "87f622ff8361754a1798e142c2867b69f8994d350763e40c0790634565b4418b",
+          "source": "tools/visual_review_ledger.py",
+          "source_commit": "8102db2cedeb10be436385d8f746bc28e117a81a"
+        }
+      },
+      "source_repo": "~/github/design-tools"
+    },
+    "general-tools": {
+      "files": {
+        "nextjs-site/tools/vendor/vendor_sync.py": {
+          "sha256": "e2ca86bc49d93198bd7c41b47f4dd874807fe876b6242ab00126c1c9c5048ae7",
+          "source": "tools/vendor_sync.py",
+          "source_commit": "265588e4900e21f11a028ac0e20715a9ea8871ae"
+        }
+      },
+      "source_repo": "~/github/general-tools"
+    }
+  },
+  "schema_version": 1
+}

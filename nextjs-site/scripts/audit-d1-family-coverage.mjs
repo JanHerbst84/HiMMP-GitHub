@@ -326,6 +326,13 @@ function findRetainedEntry(legacyRoute, sourceBlockIndex, selector, atRule, prop
   );
 }
 
+// The live header uses its compact layout through tablet widths. The
+// archived mobile rules still have to be covered by the widened rules.
+const compactHeaderSelectors = new Set([
+  '.site-header .container', '.logo', '.menu-toggle', '.nav-links',
+  '.nav-links.active', '.nav-links li', '.nav-links a'
+]);
+
 const componentRules = collectComponentCssRules();
 const legacyStyleRules = collectLegacyStyleBlocks();
 const failures = [];
@@ -334,9 +341,14 @@ let checkedSelectorCount = 0;
 for (const mRule of targetRules) {
   checkedSelectorCount++;
   const legacyAt = normaliseAtRule(mRule.atRule);
+  const componentAt = mRule.family === 'B'
+    && legacyAt === '@media screen and (max-width: 767px)'
+    && compactHeaderSelectors.has(mRule.selector)
+      ? '@media screen and (max-width: 1023px)'
+      : legacyAt;
   const matchingComponent = componentRules.filter(
     (cr) =>
-      normaliseAtRule(cr.atRule) === legacyAt && selectorMatches(mRule.selector, cr.selectorRaw)
+      normaliseAtRule(cr.atRule) === componentAt && selectorMatches(mRule.selector, cr.selectorRaw)
   );
   if (matchingComponent.length === 0) {
     failures.push({

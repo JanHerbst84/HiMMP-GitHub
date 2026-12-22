@@ -1,0 +1,85 @@
+{
+    "schema_version": 1,
+    "entries": [
+        {
+            "name": "design-tools",
+            "source_repo": "~/github/design-tools",
+            "files": [
+                {
+                    "source": "tools/site_audit.js",
+                    "dest": "nextjs-site/tools/vendor/site_audit.js"
+                },
+                {
+                    "source": "tools/site_audit.mjs",
+                    "dest": "nextjs-site/tools/vendor/site_audit.mjs"
+                },
+                {
+                    "source": "tools/site_audit.d.mts",
+                    "dest": "nextjs-site/tools/vendor/site_audit.d.mts"
+                },
+                {
+                    "source": "tools/site_audit_source.cjs",
+                    "dest": "nextjs-site/tools/vendor/site_audit_source.cjs"
+                },
+                {
+                    "source": "tools/site_audit.py",
+                    "dest": "nextjs-site/tools/vendor/site_audit.py"
+                },
+                {
+                    "source": "tools/_cdp_browser.py",
+                    "dest": "nextjs-site/tools/vendor/_cdp_browser.py"
+                },
+                {
+                    "source": "tools/chrome_profile.py",
+                    "dest": "nextjs-site/tools/vendor/chrome_profile.py"
+                },
+                {
+                    "source": "tools/_site_harness.py",
+                    "dest": "nextjs-site/tools/vendor/_site_harness.py"
+                },
+                {
+                    "source": "tools/_site_png.py",
+                    "dest": "nextjs-site/tools/vendor/_site_png.py"
+                },
+                {
+                    "source": "tools/site_review_shots.py",
+                    "dest": "nextjs-site/tools/vendor/site_review_shots.py"
+                },
+                {
+                    "source": "tools/site_live_check.py",
+                    "dest": "nextjs-site/tools/vendor/site_live_check.py"
+                },
+                {
+                    "source": "tools/visual_review_ledger.py",
+                    "dest": "nextjs-site/tools/vendor/visual_review_ledger.py"
+                },
+                {
+                    "source": "tools/site_freshness.py",
+                    "dest": "nextjs-site/tools/vendor/site_freshness.py"
+                },
+                {
+                    "source": "tools/site_freshness_reminder.py",
+                    "dest": "nextjs-site/tools/vendor/site_freshness_reminder.py"
+                },
+                {
+                    "source": "docs/site-harness.schema.json",
+                    "dest": "nextjs-site/tools/docs/site-harness.schema.json"
+                },
+                {
+                    "source": "playbooks/website-visual-review-prompt.md",
+                    "dest": "nextjs-site/playbooks/website-visual-review-prompt.md"
+                }
+            ]
+        },
+        {
+            "name": "general-tools",
+            "source_repo": "~/github/general-tools",
+            "files": [
+                {
+                    "source": "tools/vendor_sync.py",
+                    "dest": "nextjs-site/tools/vendor/vendor_sync.py"
+                }
+            ]
+        }
+    ]
+}

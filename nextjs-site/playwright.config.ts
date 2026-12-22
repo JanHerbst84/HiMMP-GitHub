@@ -1,17 +1,21 @@
 import { defineConfig, devices } from "@playwright/test";
+import siteHarness from "./site-harness.json";
+
+const { base_url: baseURL } = siteHarness;
+const { hostname, port } = new URL(baseURL);
 
 export default defineConfig({
   testDir: "./tests",
   reporter: "list",
   use: {
-    baseURL: "http://127.0.0.1:4173",
+    baseURL,
     trace: "on-first-retry",
     ...devices["Desktop Chrome"],
     channel: "chrome"
   },
   webServer: {
-    command: "python3 -m http.server 4173 -d out",
-    url: "http://127.0.0.1:4173",
+    command: `python3 -m http.server ${port} --bind ${hostname} -d out`,
+    url: baseURL,
     reuseExistingServer: !process.env.CI,
     stdout: "pipe",
     stderr: "pipe"

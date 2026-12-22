@@ -1,0 +1,38 @@
+"use client";
+
+import { useEffect, useRef, type ReactNode } from "react";
+
+export function FindingsReaderPanel({ children }: { children: ReactNode }) {
+  const panelRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const panel = panelRef.current;
+    const current = panel?.querySelector('[aria-current="page"]');
+    if (!panel || !current) return;
+
+    // Scroll the sidebar alone, keeping the chapter hero and any deep link
+    // at the page's existing scroll position.
+    const revealCurrent = () => {
+      if (!panel.clientHeight) return;
+      const bounds = panel.getBoundingClientRect();
+      const link = current.getBoundingClientRect();
+      const edgePadding = 8;
+      if (link.bottom > bounds.bottom - edgePadding) {
+        panel.scrollTop += Math.ceil(link.bottom - bounds.bottom + edgePadding);
+      } else if (link.top < bounds.top + edgePadding) {
+        panel.scrollTop += Math.floor(link.top - bounds.top - edgePadding);
+      }
+    };
+
+    revealCurrent();
+    const observer = new ResizeObserver(revealCurrent);
+    observer.observe(panel);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <aside ref={panelRef} className="findings-reader-panel" aria-label="Findings guide navigation">
+      {children}
+    </aside>
+  );
+}

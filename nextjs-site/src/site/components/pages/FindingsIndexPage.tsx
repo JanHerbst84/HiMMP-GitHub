@@ -170,7 +170,7 @@ export function FindingsIndexPage() {
                     <div className="figure portrait">
                         <picture>
                             <source srcSet="assets/images/people/Herbst.webp" type="image/webp" />
-                            <img src="assets/images/people/Herbst.jpg" alt="Portrait of Jan-Peter Herbst" loading="lazy" />
+                            <img src="assets/images/people/Herbst.jpg" alt="Portrait of Jan-Peter Herbst" width={2500} height={1875} loading="lazy" />
                         </picture>
                         <div className="figure-caption">Jan-Peter Herbst</div>
                     </div>
@@ -181,7 +181,7 @@ export function FindingsIndexPage() {
                     <div className="figure portrait">
                         <picture>
                             <source srcSet="assets/images/people/Mynett.webp" type="image/webp" />
-                            <img src="assets/images/people/Mynett.jpg" alt="Portrait of Mark Mynett" loading="lazy" />
+                            <img src="assets/images/people/Mynett.jpg" alt="Portrait of Mark Mynett" width={533} height={400} loading="lazy" />
                         </picture>
                         <div className="figure-caption">Mark Mynett</div>
                     </div>

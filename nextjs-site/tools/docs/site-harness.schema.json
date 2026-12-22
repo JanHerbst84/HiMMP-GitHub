@@ -1,0 +1,185 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Website harness config",
+  "type": "object",
+  "properties": {
+    "$schema": {"type": "string", "minLength": 1},
+    "name": {"type": "string", "minLength": 1},
+    "base_url": {"type": "string", "minLength": 1},
+    "live_url": {"type": "string", "minLength": 1},
+    "routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {"type": "string", "minLength": 1, "pattern": "^/(?!/)[^#\\\\\\s]*$"},
+          "template": {"type": "string", "minLength": 1},
+          "wait": {"type": "string", "minLength": 1},
+          "selectors": {
+            "type": "object",
+            "properties": {
+              "running_text": {"type": "string", "minLength": 1},
+              "metadata": {"type": "string", "minLength": 1},
+              "intro_aside": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "scope": {"type": "string", "minLength": 1},
+                    "intro": {"type": "string", "minLength": 1},
+                    "aside": {"type": "string", "minLength": 1},
+                    "required": {"type": "boolean"}
+                  },
+                  "required": ["intro", "aside"],
+                  "additionalProperties": false
+                }
+              },
+              "header": {"type": "string", "minLength": 1},
+              "clip_allowlist": {"type": "array", "items": {"type": "string", "minLength": 1}}
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "fonts": {"type": "object", "additionalProperties": {"type": "string", "minLength": 1}}
+        },
+        "required": ["path", "template"],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "widths": {
+      "type": "array",
+      "items": {"type": "integer", "minimum": 1},
+      "minItems": 1,
+      "uniqueItems": true,
+      "default": [390, 768, 1024, 1280, 1440, 1920]
+    },
+    "height": {"type": "integer", "minimum": 1, "default": 900},
+    "selectors": {
+      "type": "object",
+      "properties": {
+        "running_text": {"type": "string", "minLength": 1},
+        "metadata": {"type": "string", "minLength": 1},
+        "intro_aside": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "scope": {"type": "string", "minLength": 1},
+              "intro": {"type": "string", "minLength": 1},
+              "aside": {"type": "string", "minLength": 1},
+              "required": {"type": "boolean"}
+            },
+            "required": ["intro", "aside"],
+            "additionalProperties": false
+          }
+        },
+        "header": {"type": "string", "minLength": 1},
+        "clip_allowlist": {"type": "array", "items": {"type": "string", "minLength": 1}}
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "dialogs": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "route": {"type": "string", "minLength": 1, "pattern": "^/(?!/)[^#\\\\\\s]*$"},
+          "opener": {"type": "string", "minLength": 1},
+          "dialog": {"type": "string", "minLength": 1},
+          "close": {"type": "string", "minLength": 1}
+        },
+        "required": ["route", "opener"],
+        "additionalProperties": false
+      }
+    },
+    "fonts": {"type": "object", "additionalProperties": {"type": "string", "minLength": 1}},
+    "measure_max": {"type": "integer", "minimum": 1, "default": 80},
+    "ui_globs": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "ledger_dir": {"type": "string", "minLength": 1, "default": "docs/reviews"},
+    "route_map": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {"type": "string", "minLength": 1, "pattern": "^/(?!/)[^#\\\\\\s]*$"},
+        "minItems": 1
+      }
+    },
+    "freshness": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {"type": "string", "minLength": 1},
+          "source": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {"file": {"type": "string", "minLength": 1}, "regex": {"type": "string", "minLength": 1}, "date_format": {"type": "string", "minLength": 1}},
+                "required": ["file", "regex"],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "file": {"type": "string", "minLength": 1},
+                  "key": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1}
+                },
+                "required": ["file", "key"],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "file": {"type": "string", "minLength": 1},
+                  "metrics": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1}
+                },
+                "required": ["file", "metrics"],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "max_age_days": {"type": "integer", "minimum": 1},
+          "refresh": {"type": "string", "minLength": 1},
+          "owner": {"enum": ["agent", "JPH"]}
+        },
+        "required": ["name", "source", "max_age_days", "refresh", "owner"],
+        "additionalProperties": false
+      }
+    },
+    "live_checks": {
+      "type": "object",
+      "properties": {
+        "pages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {"type": "string", "minLength": 1, "pattern": "^/(?!/)[^#\\\\\\s]*$"},
+              "status": {"type": "integer", "minimum": 200, "maximum": 599, "default": 200,
+                         "not": {"anyOf": [{"enum": [204, 205]}, {"minimum": 300, "maximum": 399}]}},
+              "text": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1},
+              "freshness": {"type": "array", "items": {"type": "string", "minLength": 1}}
+            },
+            "required": ["path"],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "release_header": {"type": "string", "minLength": 1, "pattern": "^[A-Za-z0-9!#$%&'*+.^_`|~-]+$"},
+        "dialog": {"type": "string", "minLength": 1}
+      },
+      "required": ["pages"],
+      "additionalProperties": false
+    },
+    "analytics_hosts": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "screenshot_image_hosts": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^[a-zA-Z0-9]+(?:[a-zA-Z0-9.-]*[a-zA-Z0-9])?$"},
+      "uniqueItems": true
+    }
+  },
+  "required": ["name", "base_url", "routes"],
+  "additionalProperties": false
+}
