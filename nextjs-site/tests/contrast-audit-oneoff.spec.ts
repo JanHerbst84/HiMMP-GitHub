@@ -1,7 +1,8 @@
 /*
- * One-off rendered-DOM contrast audit. Not part of the standard
- * suite — invoked manually for the D-9-e baseline:
+ * Rendered-DOM contrast audit created for the D-9-e baseline.
+ * Generate the route inventory before running this spec on its own:
  *
+ *   npm run inventory
  *   npx playwright test contrast-audit-oneoff.spec.ts --reporter=list
  *
  * Walks every visible text element on every route in both schemes
@@ -10,12 +11,14 @@
  */
 
 import { test, expect } from "@playwright/test";
-import inventory from "../.migration/current-site-inventory.json";
 import { writeFileSync, readFileSync, existsSync } from "node:fs";
+import path from "node:path";
 
-const routes = (inventory as { pages: { path: string }[] }).pages.map(
-  (p) => "/" + p.path
-);
+const inventoryPath = path.resolve(__dirname, "../.migration/current-site-inventory.json");
+const inventory = JSON.parse(readFileSync(inventoryPath, "utf8")) as {
+  pages: { path: string }[];
+};
+const routes = inventory.pages.map((page) => "/" + page.path);
 
 const auditScript = `(() => {
   function parseRgb(s){const m=s.match(/rgba?\\(([^)]+)\\)/);if(!m)return null;const p=m[1].split(',').map(x=>Number(x.trim()));return [p[0],p[1],p[2],p[3]!==undefined?p[3]:1];}

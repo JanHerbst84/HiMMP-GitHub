@@ -11,7 +11,7 @@ export default defineConfig({
     baseURL,
     trace: "on-first-retry",
     ...devices["Desktop Chrome"],
-    channel: "chrome"
+    channel: process.env.HIMMP_PLAYWRIGHT_CHANNEL ?? "chrome"
   },
   webServer: {
     command: `python3 -m http.server ${port} --bind ${hostname} -d out`,
