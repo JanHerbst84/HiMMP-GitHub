@@ -13,13 +13,14 @@ const storageHardeningScript = path.join(repoRoot, "deploy/hostinger/harden-cont
 const rateLimitCleanupScript = path.join(repoRoot, "deploy/hostinger/cleanup-contact-rate-limits.php");
 const rateLimitCleanupCron = path.join(repoRoot, "deploy/hostinger/himmp-rate-limit-cleanup.cron");
 const tempRoot = mkdtempSync(path.join(tmpdir(), "himmp-hardening-"));
+const sessionArgs = ["-d", `session.save_path=${tempRoot}`];
 
 function phpLiteral(value) {
   return `'${value.replaceAll("\\", "\\\\").replaceAll("'", "\\'")}'`;
 }
 
 function runPhp(source) {
-  const result = spawnSync("php", ["-d", "display_errors=1", "-r", source], {
+  const result = spawnSync("php", [...sessionArgs, "-d", "display_errors=1", "-r", source], {
     encoding: "utf8"
   });
   if (result.status !== 0) {
@@ -96,7 +97,7 @@ async function concurrentRateLimitTest() {
   const worker = `${phpBootstrap(directory)} echo consumeRateLimitAttempt() ? '1' : '0';`;
   const results = await Promise.all(
     Array.from({ length: 12 }, () => new Promise((resolve, reject) => {
-      const child = spawn("php", ["-r", worker]);
+      const child = spawn("php", [...sessionArgs, "-r", worker]);
       let stdout = "";
       let stderr = "";
       child.stdout.on("data", (chunk) => { stdout += chunk; });
