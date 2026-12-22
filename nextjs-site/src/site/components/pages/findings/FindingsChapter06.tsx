@@ -84,12 +84,12 @@ export function FindingsChapter06() {
         <p>The defining characteristic of hyperreal production culminates in what we will explore in <a href="./07-meta-instrument.html">Chapter 7</a> as the meta-instrument concept, where guitars, bass, and drums blend into a single unified force. Getgood describes the resulting sound as one cohesive entity that creates a singular sonic impact beyond what is possible in acoustic reality.</p>
 
                 <aside className="sidebar-box">
-          <strong>Sidebar 1: The Machine as Metaphor</strong>
+          <strong>Sidebar 1: The machine as metaphor</strong>
           <p>Hyperreal producers frequently reference mechanical imagery: tanks, Terminators, and industrial machinery. This reflects how this approach reimagines the band as a precision-engineered sonic apparatus rather than a collection of individual performers.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <strong>Sidebar 2: The Editing Paradox</strong>
+          <strong>Sidebar 2: The editing paradox</strong>
           <p>While sample-perfect editing might seem at odds with musical feel, hyperreal producers argue that listeners actually perceive ultra-tight performances as more powerful than natural playing: the apparent contradiction between mechanical precision and emotional impact.</p>
         </aside>
 
@@ -140,12 +140,12 @@ export function FindingsChapter06() {
         </blockquote>
 
         <aside className="sidebar-box">
-          <strong>Call to Action 1</strong>
+          <strong>Call to action 1</strong>
           <p>Experience hyperreal production techniques firsthand by <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">downloading Odeholm's and Getgood's stems for 'In Solitude' from our research archive</a>. Listen closely to how phase-aligned transients create enhanced power and impact. Notice how layered samples construct impossibly consistent drum sounds, and also see how precise dynamic control shapes every element into a unified sonic force.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <strong>Call to Action 2</strong>
+          <strong>Call to action 2</strong>
           <p>Try implementing just one hyperreal technique in your next mix: for example, whether it is multiband compression on palm-muted guitars, phase alignment between kick and bass, or parallel processing for enhanced attack. Even selectively applied, these approaches can considerably transform your production's impact and clarity without requiring a complete workflow overhaul.</p>
         </aside>
 

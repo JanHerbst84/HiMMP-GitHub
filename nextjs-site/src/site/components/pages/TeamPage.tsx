@@ -173,7 +173,7 @@ export function TeamPage() {
       <section className="content-section producers-section">
         <div className="container">
           <h3>The HiMMP producers</h3>
-          <p>Learn how these producers approach heaviness in our <a
+          <p>Learn how these producers approach heaviness in <a
             href="findings.html"><em>Heaviness in Metal Music Production: A Practical Guide</em></a>.</p>
           <div className="team-grid producers-grid">
             <div className="team-member producer">

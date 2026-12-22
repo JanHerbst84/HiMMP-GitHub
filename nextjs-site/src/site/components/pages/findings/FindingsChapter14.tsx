@@ -96,7 +96,7 @@ export function FindingsChapter14() {
         </ul>
 
         <aside className="sidebar-box">
-          <strong>Open Access Commitment</strong>
+          <strong>Open access commitment</strong>
           <p>The HiMMP project is committed to making research accessible to both academic and professional communities. All core publications, including both Routledge volumes, are published under Creative Commons licences and are freely available for download. Visit our <a href="../publications.html">Publications page</a> for direct access to all project outputs.</p>
         </aside>
 

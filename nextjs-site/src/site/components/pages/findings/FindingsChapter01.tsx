@@ -121,7 +121,7 @@ export function FindingsChapter01() {
         </blockquote>
 
         <aside className="sidebar-box">
-          <strong>Call to Action</strong>
+          <strong>Call to action</strong>
           <p>As you explore the practical guide, consider your own relationship with heaviness in metal. Which productions do you find most effective, and why? The techniques and philosophies shared here are less intended as prescriptive rules but pathways to understanding how professional producers approach this fundamental quality. Apply these insights to your next listening session or production to deepen your appreciation of metal's defining characteristic.</p>
         </aside>
 

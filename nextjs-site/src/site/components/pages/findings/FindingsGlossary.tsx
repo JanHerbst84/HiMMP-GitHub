@@ -58,7 +58,7 @@ export function FindingsGlossary() {
     <section className="content-section">
       <div className="container">
         <dl className="glossary">
-          <dt><strong>Glossary of Technical Terms</strong></dt>
+          <dt><strong>Glossary of technical terms</strong></dt>
           <dd>This glossary provides a comprehensive reference of technical terms used throughout the practical guide. While many terms are defined in context where they first appear, this section offers a convenient reference for quick consultation.</dd>
 
           <dt><strong>Amplifier Simulation</strong></dt>
@@ -136,7 +136,7 @@ export function FindingsGlossary() {
           <dt><strong>Masking</strong></dt>
           <dd>Refers to a Multitrack recording in which sound sources overlap in certain frequency areas. Masking occurs when some signals dominate others and impair the clarity and intelligibility of the mix.</dd>
 
-          <dt><strong>Match Equalizer</strong></dt>
+          <dt><strong>Match Equalisation</strong></dt>
           <dd>A match EQ captures the frequency response of a signal that can be transferred in full or in part to another sound source.</dd>
 
           <dt><strong>MIDI</strong></dt>

@@ -70,13 +70,13 @@ export function FindingsChapter12() {
 
         <h3>Subgenre considerations</h3>
         <p>Different metal subgenres carry distinct production expectations.</p>
-        <h4>Table 12.1: tendential genre aesthetics</h4>
+        <h4>Table 12.1: Tendential genre aesthetics</h4>
         <table>
           <thead>
             <tr>
               <th scope="col">Subgenre</th>
-              <th scope="col">Typical Approach</th>
-              <th scope="col">Key Characteristics</th>
+              <th scope="col">Typical approach</th>
+              <th scope="col">Key characteristics</th>
             </tr>
           </thead>
           <tbody>
@@ -114,7 +114,7 @@ export function FindingsChapter12() {
         </ul>
 
         <aside className="sidebar-box">
-          <strong>Sidebar 1: Production Approach Decision Factors</strong>
+          <strong>Sidebar 1: Production approach decision factors</strong>
           <p>Consider these key factors when choosing your production philosophy:</p>
           <ul>
             <li>Musical Style: Traditional metal often benefits from naturalistic approaches, while technical/extreme subgenres may require hyperreal techniques</li>
@@ -152,7 +152,7 @@ export function FindingsChapter12() {
         <p>The ultimate measure of successful metal production is emotional resonance, not just technical implementation. Whether through the organic power of naturalistic production or the engineered precision of hyperreal approaches, effective production serves the music's fundamental goal: creating an experience of heaviness that resonates with listeners.</p>
 
         <aside className="sidebar-box">
-          <strong>Sidebar 2: Selecting Your Philosophy</strong>
+          <strong>Sidebar 2: Selecting your philosophy</strong>
           <p>The naturalistic approach excels when working with exceptional musicians whose performances already embody the desired heaviness, allowing their natural energy and expression to shine through with minimal intervention. The hyperreal approach proves effective when facing technical challenges (extremely fast performances, complex arrangements) or when seeking to create an intentionally larger-than-life sound. Many successful productions use a hybrid approach: naturalistic for emotional sections and hyperreal for technical passages.</p>
         </aside>
 
@@ -169,7 +169,7 @@ export function FindingsChapter12() {
         </blockquote>
 
         <aside className="sidebar-box">
-          <strong>Call to Action</strong>
+          <strong>Call to action</strong>
           <p><a href="../audio.html">Download the full 'In Solitude' multitracks</a> and create three distinct versions: one prioritising emotional impact through performance preservation, another emphasising technical precision through modern editing techniques, and a third balancing both approaches based on song sections. This exercise will help you develop instincts about when each approach serves the music best.</p>
         </aside>
 

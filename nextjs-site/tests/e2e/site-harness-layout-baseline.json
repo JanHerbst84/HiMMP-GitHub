@@ -10,7 +10,7 @@
   },
   "/team.html": {
     "blank-band": {"390": {"count": 2, "max": 306}, "768": {"count": 2, "max": 309}, "1024": {"count": 2, "max": 310}, "1280": {"count": 2, "max": 310}, "1440": {"count": 2, "max": 310}, "1920": {"count": 2, "max": 310}},
-    "measure": {"768": {"count": 2, "max": 90}, "1024": {"count": 1, "max": 112}}
+    "measure": {"768": {"count": 2, "max": 96}, "1024": {"count": 1, "max": 112}}
   },
   "/publications.html": {
     "measure": {"768": {"count": 2, "max": 97}, "1024": {"count": 2, "max": 134}, "1280": {"count": 2, "max": 161}, "1440": {"count": 2, "max": 161}, "1920": {"count": 2, "max": 161}}

@@ -102,7 +102,7 @@ export function FindingsChapter10() {
           <li><strong>Controlled Ambient Space</strong>: Jens Bogren and Mike Exeter created depth through selective reverb application, using multiple ambient layers. Bogren used up to four different reverbs on drums alone, each tailored to specific elements but sharing complementary characteristics. This creates the impression of a cohesive space while maintaining separation between elements. Significantly, even these ambient-aware producers kept reverb times relatively short (typically under 1.5 seconds) to maintain impact and clarity.
 
         <aside className="sidebar-box">
-          <strong>Sidebar: Reverb as a Strategic Tool</strong>
+          <strong>Sidebar: Reverb as a strategic tool</strong>
           <p>Unlike many genres where reverb primarily creates space, metal producers use it as a strategic effect. The research found that even "dry" metal productions typically employ multiple short reverbs (under 1.5s), often frequency-specific and heavily controlled. Bogren used up to four different reverbs on drums alone, each serving a specific purpose, from attack enhancement to sustain extension, while always avoiding mud in the critical low-mid range.</p>
         </aside>
           </li>
@@ -122,12 +122,12 @@ export function FindingsChapter10() {
         <p>The analysis suggested that depth perception influences how listeners experience the characteristics of the mix, including the perception of heaviness. Three-dimensional mixes create heaviness through immersion and scale, while flattened presentations ("in your face") achieve it through directness and confrontation. Both approaches prove effective but engage listeners in different ways.</p>
 
         <aside className="sidebar-box">
-          <strong>Call to Action 1</strong>
+          <strong>Call to action 1</strong>
           <p>Compare the spatial characteristics of each producer's mix by listening with headphones, then on speakers. Notice how different approaches to width, depth, and ambience affect your perception of heaviness. Try implementing these spatial techniques in your own productions to achieve the balance of power and immersion that best serves your musical vision.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <strong>Call to Action 2</strong>
+          <strong>Call to action 2</strong>
           <p><a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">Download the multitrack of 'In Solitude' from our archive</a> and apply different spatial processing to enhance or reduce depth. Create three versions: one with traditional stereo width only, another with enhanced psychoacoustic width, and a third with additional depth through carefully crafted reverb. Listen to all three in different environments (headphones, speakers, car) to understand how spatial characteristics translate across listening scenarios.</p>
         </aside>
 

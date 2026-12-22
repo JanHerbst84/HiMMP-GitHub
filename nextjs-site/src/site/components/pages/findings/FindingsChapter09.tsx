@@ -83,7 +83,7 @@ export function FindingsChapter09() {
         <p>'I would compress the bass frequencies of the guitar whenever the guitarist palm-mutes and causes a low-end build-up', Nordström explained. 'In practice, I set a multiband compressor on guitars that kicks in around &lt;200 Hz whenever needed to reduce ~2-3 dB on chugging parts'. This selective compression maintains guitar heaviness while creating space for other elements to cut through.</p>
 
         <aside className="sidebar-box">
-          <strong>Sidebar: Understanding the Chugging Problem</strong>
+          <strong>Sidebar: Understanding the chugging problem</strong>
           <p>Palm‑muted passages create substantial low‑frequency energy that can mask bass and kick. Solutions range from frequency‑specific dynamic EQ to sidechain networks. Controlling this interaction is essential for clarity and power in modern metal production.</p>
         </aside>
         <blockquote className="pull-quote">
@@ -203,12 +203,12 @@ export function FindingsChapter09() {
         </blockquote>
 
         <aside className="sidebar-box">
-          <strong>Call to Action 1</strong>
+          <strong>Call to action 1</strong>
           <p>Explore the development of guitar and bass production techniques by comparing the isolated stems from different producers' mixes. Pay particular attention to how each producer balances low-end frequencies between kick, bass, and guitar, and how they manage midrange to prevent masking of other instruments.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <strong>Call to Action 2</strong>
+          <strong>Call to action 2</strong>
           <p>Download the guitar and bass DIs from our research archive and experiment with different approaches to frequency allocation and dynamic management. Create one mix using traditional separation techniques and another using meta-instrument concepts, then compare the resulting heaviness and clarity.</p>
         </aside>
 

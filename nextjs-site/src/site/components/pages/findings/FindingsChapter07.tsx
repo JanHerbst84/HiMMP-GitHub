@@ -158,7 +158,7 @@ export function FindingsChapter07() {
         <p>The meta-instrument concept raises questions about the nature of instrumental identity in modern production. While traditional approaches preserve the distinct character of each instrument, meta-instrument mixing deliberately blurs these boundaries in service of a greater sonic impact. This represents a fundamental shift from documenting a performance to engineering an experience. It is a development that continues to reshape how heaviness is conceived and created in contemporary metal.</p>
 
         <aside className="sidebar-box">
-          <strong>Sidebar: From Record to Performance</strong>
+          <strong>Sidebar: From record to performance</strong>
           <p>The meta-instrument approach presents unique challenges for live performance. Bands employing these production techniques, including Odeholm-led Humanity's Last Breath, often use backing tracks, sample triggers, and synchronised lighting to recreate the unified impact of their recorded sound on stage.</p>
         </aside>
 
@@ -193,7 +193,7 @@ export function FindingsChapter07() {
         </blockquote>
 
         <aside className="sidebar-box">
-          <strong>Call to Action</strong>
+          <strong>Call to action</strong>
           <p>Create three versions of the 'In Solitude' mix implementing different degrees of meta-instrument integration: one using traditional separation-focused techniques, another employing moderate meta-instrument concepts (primarily through frequency relationships), and a third fully embracing the hyperreal meta-instrument approach with complete transient alignment and unified processing.</p>
         </aside>
 

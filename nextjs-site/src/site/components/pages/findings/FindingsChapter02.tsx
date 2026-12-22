@@ -91,9 +91,9 @@ export function FindingsChapter02() {
         <h2 id="geographic-production-schools">Geographic production schools</h2>
         <p>These producers also represent distinct regional traditions, characteristics that subtly influence their approaches despite increasing global standardisation:</p>
         <ul>
-          <li><strong>The British school (Exeter, Getgood, Middleton):</strong> Roots in traditional heavy metal and hard rock.</li>
-          <li><strong>The Swedish approach (Bogren, Nordström, Odeholm):</strong> Shaped by the Gothenburg sound and melodic death metal innovations.</li>
-          <li><strong>The American perspective (Otero, Scheps):</strong> Influenced by thrash metal and more commercial production values.</li>
+          <li><strong>The British School (Exeter, Getgood, Middleton):</strong> Roots in traditional heavy metal and hard rock.</li>
+          <li><strong>The Swedish Approach (Bogren, Nordström, Odeholm):</strong> Shaped by the Gothenburg sound and melodic death metal innovations.</li>
+          <li><strong>The American Perspective (Otero, Scheps):</strong> Influenced by thrash metal and more commercial production values.</li>
         </ul>
 
         <h2 id="jens-bogren-b-1979">Jens Bogren (b. 1979)</h2>
@@ -177,8 +177,8 @@ export function FindingsChapter02() {
           <thead>
             <tr>
               <th>Producer</th>
-              <th>Official Website</th>
-              <th>Full Discography</th>
+              <th>Official website</th>
+              <th>Full discography</th>
             </tr>
           </thead>
           <tbody>
@@ -226,7 +226,7 @@ export function FindingsChapter02() {
         </table>
 
         <aside className="sidebar-box">
-          <strong>Call to Action</strong>
+          <strong>Call to action</strong>
           <p>Study the discographies of these eight producers to identify how their approaches have developed over time. Notice how each has adapted to technological changes while maintaining core philosophies about what creates effective heaviness. These production discographies represent a living history of metal's sonic development and offer valuable lessons for understanding how the genre continues to push boundaries while honouring its foundations.</p>
         </aside>
 

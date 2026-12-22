@@ -81,7 +81,7 @@ export function FindingsChapter08() {
       ]} waveformHeights={[69, 40, 59, 50, 46, 67, 62, 84, 62, 85, 76, 72, 90, 78, 73, 92, 78, 65, 92, 80, 92, 70, 92, 66, 88, 69, 81, 73, 69, 86, 68, 92, 83, 77, 89, 76, 62, 60, 74, 92, 51, 79, 59, 46, 79, 53, 78, 72]} />
         </div>
 
-        <h4>Table 8.1: overview of drum sample use per producer</h4>
+        <h4>Table 8.1: Overview of drum sample use per producer</h4>
         <table>
           <thead>
             <tr>
@@ -105,7 +105,7 @@ export function FindingsChapter08() {
         <p><em>Note: Some producers, especially Middleton, have pre-mixed and bounced samples so that their number is understated.</em></p>
 
         <aside className="sidebar-box">
-          <strong>Sidebar 1: Sample Integration Strategies</strong>
+          <strong>Sidebar 1: Sample integration strategies</strong>
           <p>The research documented three distinct approaches to sample integration: replacement, reinforcement, and contextual blending. While replacement provides maximum control, reinforcement maintains the original character while enhancing impact. The most sophisticated approach, contextual blending, involves automated sample amounts across different song sections that creates a balance between natural feel and consistent power.</p>
         </aside>
 
@@ -124,7 +124,7 @@ export function FindingsChapter08() {
         <p>Each producer balanced these elements differently, but all ensured the kick maintained presence across the frequency spectrum while interacting appropriately with the bass guitar and palm-muted guitars.</p>
 
         <aside className="sidebar-box">
-          <strong>Sidebar 2: The Phase Alignment Paradigm</strong>
+          <strong>Sidebar 2: The phase alignment paradigm</strong>
           <p>Modern drum production increasingly focuses on phase relationships between microphones and instruments. While naturalistic producers typically align drum mics at recording for a cohesive kit sound, this ensure that individual hits reinforce one another rather than partially cancelling each other out, which creates a more solid and punchy foundation even before further processing. Hyperreal producers like Odeholm take this further by aligning the kick drum’s transient with bass and guitar at the sample level. In practice, this extends what was once an internal drum-kit concern to the entire low-end meta-instrument: kick, bass, and guitars are engineered to ‘fire’ as a single composite hit rather than as three loosely related events. This microscopic attention to timing creates the “wall of impact” characteristic of modern extreme metal.</p>
         </aside>
 
@@ -211,11 +211,11 @@ export function FindingsChapter08() {
         </blockquote>
 
         <aside className="sidebar-box">
-          <strong>Call to Action 1</strong>
+          <strong>Call to action 1</strong>
           <p>Experiment with our featured producers' drum techniques by <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">downloading the isolated drum stems from their 'In Solitude' mixes</a>. Compare how each producer balances natural tone with sample reinforcement and create your own hybrid approach that serves your music's specific needs.</p>
         </aside>
         <aside className="sidebar-box">
-          <strong>Call to Action 2</strong>
+          <strong>Call to action 2</strong>
           <p><a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">Download the isolated drum multitracks from our research archive</a> and experiment with different degrees of sample reinforcement. Start with minimal augmentation, then gradually increase sample presence until you find the optimal balance for your taste. After that, add the remaining instruments to experience how the entire arrangement influences the drum production and vice versa.</p>
         </aside>
 

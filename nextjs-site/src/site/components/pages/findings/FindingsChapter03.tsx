@@ -107,12 +107,12 @@ export function FindingsChapter03() {
         <p>The full video documentation, including producer interviews and mixing session recordings, is available on the project's YouTube channel: <a href="https://www.youtube.com/@HiMMP-Research" target="_blank" rel="noopener noreferrer">https://www.youtube.com/@HiMMP-Research</a></p>
 
         <aside className="sidebar-box">
-          <strong>Sidebar: The Controlled Variable Approach</strong>
+          <strong>Sidebar: The controlled variable approach</strong>
           <p>While most music production research examines completed commercial releases, this study's original approach of having multiple producers mix identical material allowed for a direct comparison of production approaches. By controlling the "what" (the recorded material), the study isolated the "how" (production techniques) and "why" (conceptual understanding) to offer insights impossible to obtain through traditional methods.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <strong>Call to Action</strong>
+          <strong>Call to action</strong>
           <p>Experience the methodology firsthand by downloading the multitrack session of 'In Solitude' and by watching the interview videos. Compare how different producers approached identical material and conduct your own mixing experiments to better understand the techniques discussed in <em>Heaviness in Metal Music Production: A Practical Guide</em>. The complete multitrack recording, final mixes, and stems are available for download here: <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">HiMMP Research Dataset</a>.</p>
         </aside>
 

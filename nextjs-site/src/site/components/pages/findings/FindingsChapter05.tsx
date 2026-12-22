@@ -114,17 +114,17 @@ export function FindingsChapter05() {
         </blockquote>
 
         <aside className="sidebar-box">
-          <strong>Sidebar: The Evolution of Natural</strong>
+          <strong>Sidebar: The evolution of natural</strong>
           <p>Even the most traditional producers in the study employed modern tools and techniques. The difference lies in application philosophy: using technology to enhance rather than replace the human elements that create heaviness at the source.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <strong>Call to Action 1</strong>
+          <strong>Call to action 1</strong>
           <p>Want to hear naturalistic production in action? Compare isolated stems from Exeter's, Nordström's, and Scheps's mixes that demonstrate how minimal processing preserves dynamic character while achieving maximum impact.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <strong>Call to Action 2</strong>
+          <strong>Call to action 2</strong>
           <p>Try applying these principles to your own mixing projects. Start by focusing on capturing strong performances, use automation rather than heavy compression to control dynamics, and process instruments contextually rather than in solo. This approach often reveals that less truly can be more when working with quality source material.</p>
         </aside>
 

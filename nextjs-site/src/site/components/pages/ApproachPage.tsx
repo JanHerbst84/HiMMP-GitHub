@@ -143,14 +143,14 @@ export function ApproachPage() {
           <h3>Research timeline</h3>
           <div className="timeline-grid">
             <div className="timeline-item">
-              <h4>Phase 1 // song creation (completed)</h4>
+              <h4>Phase 1 // Song creation (completed)</h4>
               <p>
                 We wrote, arranged, recorded, and prepared 'In Solitude' for production, all
                 with the help of known artists in the metal scene.
               </p>
             </div>
             <div className="timeline-item">
-              <h4>Phase 2 // producer sessions (completed)</h4>
+              <h4>Phase 2 // Producer sessions (completed)</h4>
               <p>
                 We took 'In Solitude' to eight producers and asked them to produce their own
                 version of the multitrack and to give insights into
@@ -159,7 +159,7 @@ export function ApproachPage() {
               </p>
             </div>
             <div className="timeline-item">
-              <h4>Phase 3 // data analysis and dissemination (completed)</h4>
+              <h4>Phase 3 // Data analysis and dissemination (completed)</h4>
               <p>
                 We analysed the video interviews and producer
                 mixes, wrote our findings up for the academic

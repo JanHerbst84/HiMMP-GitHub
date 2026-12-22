@@ -2,20 +2,20 @@
 
 Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the implementation brief. Each row records a distinct before/after pair on a route. Repeated markup for parity, generated output and parallel metadata counts once per pair.
 
+The approach page’s JSON-LD retains the published composer and lyricist name “Jan Herbst” for ‘In Solitude’ as an exemption to rule 2. The publication entry and its Book JSON-LD retain the citation label “(Findings eBook)”.
+
+At 768 px, removing “our” changes the line wrapping in the Team page’s producer introduction. The measured maximum is now 96 characters, up from 90, with two flagged paragraphs in both versions.
+
 | Page | Before | After | Rule |
 | --- | --- | --- | --- |
 | `/about.html` | About HiMMP &#124; Academic Research on Metal Music Production | About HiMMP &#124; Academic research on metal music production | 1 |
 | `/about.html` | HiMMP Project Aims | HiMMP project aims | 1 |
 | `/about.html` | Project / Research Overview | Project / research overview | 1 |
 | `/about.html` | top metal producers | the producers | 4 |
-| `/about.html` | top producers | leading metal producers | 4 |
+| `/about.html` | top producers | metal producers | 4 |
 | `/about.html` | the entire metal production process | the entire metal music production process | 8 |
-| `/about.html` | held by leading metal music producers | held by the producers | 4 |
 | `/acknowledgements.html` | Back to Findings → | Back to findings → | 1 |
 | `/acknowledgements.html` | This guide was supported | Heaviness in Metal Music Production: A Practical Guide was supported | 3 |
-| `/approach.html` | Phase 1 // Song creation (completed) | Phase 1 // song creation (completed) | 1 |
-| `/approach.html` | Phase 2 // Producer sessions (completed) | Phase 2 // producer sessions (completed) | 1 |
-| `/approach.html` | Phase 3 // Data analysis and dissemination (completed) | Phase 3 // data analysis and dissemination (completed) | 1 |
 | `/approach.html` | Research Approach & Methodology | Research approach & methodology | 1 |
 | `/approach.html` | Research Methodology &#124; HiMMP Metal Music Production Study | Research methodology &#124; HiMMP metal music production study | 1 |
 | `/approach.html` | world-leading metal music producers | leading metal producers | 4 |
@@ -56,7 +56,7 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/faq.html` | Frequently Asked Questions | Frequently asked questions | 1 |
 | `/faq.html` | Jan Herbst | Jan-Peter Herbst | 2 |
 | `/faq.html` | on our Key Findings page | in Heaviness in Metal Music Production: A Practical Guide | 3 |
-| `/faq.html` | top producers | these producers | 4 |
+| `/faq.html` | top producers | the participating producers | 4 |
 | `/faq.html` | world-leading producers | leading metal producers | 4 |
 | `/faq.html` | world‑leading producers | leading metal producers | 4 |
 | `/faq.html` | 2020–2024 | 2020 to 2024 | 7 |
@@ -143,6 +143,7 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/01-introduction.html` | prioritizing | prioritising | 8 |
 | `/findings/01-introduction.html` | realization | realisation | 8 |
 | `/findings/01-introduction.html` | synchronized | synchronised | 8 |
+| `/findings/01-introduction.html` | Call to Action | Call to action | 1 |
 | `/findings/02-producers.html` | All Chapters | All chapters | 1 |
 | `/findings/02-producers.html` | Chapter 2 — The Masters of Metal &#124; HiMMP Findings | Chapter 2 — The masters of metal &#124; HiMMP findings | 1 |
 | `/findings/02-producers.html` | Chapter 2: The Masters of Metal | Chapter 2: The masters of metal | 1 |
@@ -162,7 +163,6 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/02-producers.html` | world‑class producers | leading metal producers | 4 |
 | `/findings/02-producers.html` | Geographic Production Schools | Geographic production schools | 1 |
 | `/findings/02-producers.html` | Naturalistic/Hyperreal spectrum | naturalistic/hyperreal spectrum | 5 |
-| `/findings/02-producers.html` | The British School | The British school | 1 |
 | `/findings/02-producers.html` | naturalistic school | naturalistic approach | 5 |
 | `/findings/02-producers.html` | Getgood's approach to heaviness often builds on the meta-instrument | Getgood's approach to heaviness often builds on the "meta-instrument" | 8 |
 | `/findings/02-producers.html` | Timeline of metal production expertise | Timeline of metal music production expertise | 8 |
@@ -174,8 +174,9 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/02-producers.html` | specializing | specialising | 8 |
 | `/findings/02-producers.html` | the "meta-instrument" concept | the meta-instrument concept | 8 |
 | `/findings/02-producers.html` | traditional approach to metal music production | traditional approach to metal production | 8 |
-| `/findings/02-producers.html` | The Swedish Approach | The Swedish approach | 1 |
-| `/findings/02-producers.html` | The American Perspective | The American perspective | 1 |
+| `/findings/02-producers.html` | Call to Action | Call to action | 1 |
+| `/findings/02-producers.html` | Full Discography | Full discography | 1 |
+| `/findings/02-producers.html` | Official Website | Official website | 1 |
 | `/findings/03-methodology.html` | All Chapters | All chapters | 1 |
 | `/findings/03-methodology.html` | Chapter 3 — The Controlled Experiment &#124; HiMMP Findings | Chapter 3 — The controlled experiment &#124; HiMMP findings | 1 |
 | `/findings/03-methodology.html` | Chapter 3: The Controlled Experiment | Chapter 3: The controlled experiment | 1 |
@@ -197,6 +198,8 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/03-methodology.html` | conceptualization | conceptualisation | 8 |
 | `/findings/03-methodology.html` | multi-track | multitrack | 8 |
 | `/findings/03-methodology.html` | drive metal production today | drive metal music production today | 8 |
+| `/findings/03-methodology.html` | Call to Action | Call to action | 1 |
+| `/findings/03-methodology.html` | Sidebar: The Controlled Variable Approach | Sidebar: The controlled variable approach | 1 |
 | `/findings/04-foundations.html` | A Simple Formula: Slow, Low, and Dense | A simple formula: slow, low, and dense | 1 |
 | `/findings/04-foundations.html` | All Chapters | All chapters | 1 |
 | `/findings/04-foundations.html` | Chapter 4 — Shared Foundations of Heaviness &#124; HiMMP Findings | Chapter 4 — Shared foundations of heaviness &#124; HiMMP findings | 1 |
@@ -218,6 +221,11 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/04-foundations.html` | analyze | analyse | 8 |
 | `/findings/04-foundations.html` | emphasized | emphasised | 8 |
 | `/findings/04-foundations.html` | maximizing | maximising | 8 |
+| `/findings/04-foundations.html` | Call to Action | Call to action | 1 |
+| `/findings/04-foundations.html` | Emphasize | Emphasise | 8 |
+| `/findings/04-foundations.html` | Maximize | Maximise | 8 |
+| `/findings/04-foundations.html` | maximize | maximise | 8 |
+| `/findings/04-foundations.html` | Optimize | Optimise | 8 |
 | `/findings/05-naturalistic.html` | >← Prev: Ch. 4 Shared Foundations< | >← Prev: Ch. 4 Shared foundations< | 1 |
 | `/findings/05-naturalistic.html` | All Chapters | All chapters | 1 |
 | `/findings/05-naturalistic.html` | Challenges and Limitations | Challenges and limitations | 1 |
@@ -244,6 +252,11 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/05-naturalistic.html` | naturalistic approach to metal production | naturalistic approach to metal music production | 8 |
 | `/findings/05-naturalistic.html` | prioritizes | prioritises | 8 |
 | `/findings/05-naturalistic.html` | reconceptualization | reconceptualisation | 8 |
+| `/findings/05-naturalistic.html` | Call to Action 1 | Call to action 1 | 1 |
+| `/findings/05-naturalistic.html` | Call to Action 2 | Call to action 2 | 1 |
+| `/findings/05-naturalistic.html` | Sidebar: The Evolution of Natural | Sidebar: The evolution of natural | 1 |
+| `/findings/05-naturalistic.html` | Minimize | Minimise | 8 |
+| `/findings/05-naturalistic.html` | quantization | quantisation | 8 |
 | `/findings/06-hyperreal.html` | All Chapters | All chapters | 1 |
 | `/findings/06-hyperreal.html` | Challenges and Limitations | Challenges and limitations | 1 |
 | `/findings/06-hyperreal.html` | Chapter 6 — The hyperreal approach &#124; HiMMP Findings | Chapter 6 — The hyperreal approach &#124; HiMMP findings | 1 |
@@ -276,6 +289,14 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/06-hyperreal.html` | specialized | specialised | 8 |
 | `/findings/06-hyperreal.html` | the "meta-instrument" concept | the meta-instrument concept | 8 |
 | `/findings/06-hyperreal.html` | utilizes | utilises | 8 |
+| `/findings/06-hyperreal.html` | Call to Action 1 | Call to action 1 | 1 |
+| `/findings/06-hyperreal.html` | Call to Action 2 | Call to action 2 | 1 |
+| `/findings/06-hyperreal.html` | Sidebar 1: The Machine as Metaphor | Sidebar 1: The machine as metaphor | 1 |
+| `/findings/06-hyperreal.html` | Sidebar 2: The Editing Paradox | Sidebar 2: The editing paradox | 1 |
+| `/findings/06-hyperreal.html` | idealized | idealised | 8 |
+| `/findings/06-hyperreal.html` | Maximize | Maximise | 8 |
+| `/findings/06-hyperreal.html` | Quantization | Quantisation | 8 |
+| `/findings/06-hyperreal.html` | quantization | quantisation | 8 |
 | `/findings/07-meta-instrument.html` | >Next: Ch. 8 Drum Production →< | >Next: Ch. 8 Drum production →< | 1 |
 | `/findings/07-meta-instrument.html` | All Chapters | All chapters | 1 |
 | `/findings/07-meta-instrument.html` | Chapter 7 — The "meta-instrument" Concept &#124; HiMMP Findings | Chapter 7 — The "meta-instrument" concept &#124; HiMMP findings | 1 |
@@ -305,6 +326,9 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/07-meta-instrument.html` | emphasize | emphasise | 8 |
 | `/findings/07-meta-instrument.html` | meta-instrument Approach: | Meta-instrument approach: | 8 |
 | `/findings/07-meta-instrument.html` | synchronized | synchronised | 8 |
+| `/findings/07-meta-instrument.html` | Call to Action | Call to action | 1 |
+| `/findings/07-meta-instrument.html` | Sidebar: From Record to Performance | Sidebar: From record to performance | 1 |
+| `/findings/07-meta-instrument.html` | optimizing | optimising | 8 |
 | `/findings/08-drums.html` | >Next: Ch. 9 Guitar & Bass Engineering →< | >Next: Ch. 9 Guitar & bass engineering →< | 1 |
 | `/findings/08-drums.html` | All Chapters | All chapters | 1 |
 | `/findings/08-drums.html` | Chapter 8 — Drum Production Techniques &#124; HiMMP Findings | Chapter 8 — Drum production techniques &#124; HiMMP findings | 1 |
@@ -322,7 +346,6 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/08-drums.html` | Sample Implementation | Sample implementation | 1 |
 | `/findings/08-drums.html` | Snare Drum: The Aggressive Edge | Snare drum: the aggressive edge | 1 |
 | `/findings/08-drums.html` | Spatial Treatment and Cohesion | Spatial treatment and cohesion | 1 |
-| `/findings/08-drums.html` | Table 8.1: Overview of drum sample use per producer | Table 8.1: overview of drum sample use per producer | 1 |
 | `/findings/08-drums.html` | Toms and Cymbals: Detail and Dimension | Toms and cymbals: detail and dimension | 1 |
 | `/findings/08-drums.html` | Watch Producer Videos | Watch producer videos | 1 |
 | `/findings/08-drums.html` | world-class producers | leading metal producers | 4 |
@@ -335,6 +358,12 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/08-drums.html` | optimized | optimised | 8 |
 | `/findings/08-drums.html` | prioritize | prioritise | 8 |
 | `/findings/08-drums.html` | prioritized | prioritised | 8 |
+| `/findings/08-drums.html` | Call to Action 1 | Call to action 1 | 1 |
+| `/findings/08-drums.html` | Call to Action 2 | Call to action 2 | 1 |
+| `/findings/08-drums.html` | Sidebar 1: Sample Integration Strategies | Sidebar 1: Sample integration strategies | 1 |
+| `/findings/08-drums.html` | Sidebar 2: The Phase Alignment Paradigm | Sidebar 2: The phase alignment paradigm | 1 |
+| `/findings/08-drums.html` | emphasize | emphasise | 8 |
+| `/findings/08-drums.html` | Equalizer | Equaliser | 8 |
 | `/findings/09-guitars-bass.html` | >Next: Ch. 10 Spatial Dimensions →< | >Next: Ch. 10 Spatial dimensions →< | 1 |
 | `/findings/09-guitars-bass.html` | >← Prev: Ch. 8 Drum Production< | >← Prev: Ch. 8 Drum production< | 1 |
 | `/findings/09-guitars-bass.html` | Access the Full Dataset | Access the full dataset | 1 |
@@ -358,6 +387,10 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/09-guitars-bass.html` | equalization | equalisation | 8 |
 | `/findings/09-guitars-bass.html` | specialized | specialised | 8 |
 | `/findings/09-guitars-bass.html` | tonal centre of metal production | tonal centre of metal music production | 8 |
+| `/findings/09-guitars-bass.html` | Call to Action 1 | Call to action 1 | 1 |
+| `/findings/09-guitars-bass.html` | Call to Action 2 | Call to action 2 | 1 |
+| `/findings/09-guitars-bass.html` | Sidebar: Understanding the Chugging Problem | Sidebar: Understanding the chugging problem | 1 |
+| `/findings/09-guitars-bass.html` | Equalizer | Equaliser | 8 |
 | `/findings/10-spatial.html` | All Chapters | All chapters | 1 |
 | `/findings/10-spatial.html` | Chapter 10 — Spatial Dimensions of Heaviness &#124; HiMMP Findings | Chapter 10 — Spatial dimensions of heaviness &#124; HiMMP findings | 1 |
 | `/findings/10-spatial.html` | Chapter 10: Spatial Dimensions of Heaviness | Chapter 10: Spatial dimensions of heaviness | 1 |
@@ -377,6 +410,10 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/10-spatial.html` | multi-track | multitrack | 8 |
 | `/findings/10-spatial.html` | utilized | utilised | 8 |
 | `/findings/10-spatial.html` | visualization | visualisation | 8 |
+| `/findings/10-spatial.html` | Call to Action 1 | Call to action 1 | 1 |
+| `/findings/10-spatial.html` | Call to Action 2 | Call to action 2 | 1 |
+| `/findings/10-spatial.html` | Sidebar: Reverb as a Strategic Tool | Sidebar: Reverb as a strategic tool | 1 |
+| `/findings/10-spatial.html` | maximizing | maximising | 8 |
 | `/findings/11-subjective.html` | All Chapters | All chapters | 1 |
 | `/findings/11-subjective.html` | Balancing Act | Balancing act | 1 |
 | `/findings/11-subjective.html` | Beyond Technical Definitions | Beyond technical definitions | 1 |
@@ -397,6 +434,9 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/11-subjective.html` | Naturalistic–Hyperreal spectrum | naturalistic–hyperreal spectrum | 5 |
 | `/findings/11-subjective.html` | normalized | normalised | 8 |
 | `/findings/11-subjective.html` | recognize | recognise | 8 |
+| `/findings/11-subjective.html` | Call to Action | Call to action | 1 |
+| `/findings/11-subjective.html` | Recognize | Recognise | 8 |
+| `/findings/11-subjective.html` | recognized | recognised | 8 |
 | `/findings/12-application.html` | >Next: Ch. 13 Future Directions →< | >Next: Ch. 13 Future directions →< | 1 |
 | `/findings/12-application.html` | >← Prev: Ch. 11 Subjective Dimensions< | >← Prev: Ch. 11 Subjective dimensions< | 1 |
 | `/findings/12-application.html` | All Chapters | All chapters | 1 |
@@ -414,7 +454,6 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/12-application.html` | Navigate Chapters | Navigate chapters | 1 |
 | `/findings/12-application.html` | Performance Capability | Performance capability | 1 |
 | `/findings/12-application.html` | Subgenre Considerations | Subgenre considerations | 1 |
-| `/findings/12-application.html` | Table 12.1: Tendential genre aesthetics | Table 12.1: tendential genre aesthetics | 1 |
 | `/findings/12-application.html` | Watch Producer Videos | Watch producer videos | 1 |
 | `/findings/12-application.html` | Workflow Considerations | Workflow considerations | 1 |
 | `/findings/12-application.html` | presented in this guide | presented in Heaviness in Metal Music Production: A Practical Guide | 3 |
@@ -429,6 +468,13 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/12-application.html` | prioritize | prioritise | 8 |
 | `/findings/12-application.html` | prioritizing | prioritising | 8 |
 | `/findings/12-application.html` | synchronization | synchronisation | 8 |
+| `/findings/12-application.html` | Call to Action | Call to action | 1 |
+| `/findings/12-application.html` | Key Characteristics | Key characteristics | 1 |
+| `/findings/12-application.html` | Sidebar 1: Production Approach Decision Factors | Sidebar 1: Production approach decision factors | 1 |
+| `/findings/12-application.html` | Sidebar 2: Selecting Your Philosophy | Sidebar 2: Selecting your philosophy | 1 |
+| `/findings/12-application.html` | Typical Approach | Typical approach | 1 |
+| `/findings/12-application.html` | Analyze | Analyse | 8 |
+| `/findings/12-application.html` | hybridization | hybridisation | 8 |
 | `/findings/13-future.html` | Access the Full Dataset → | Access the full dataset → | 1 |
 | `/findings/13-future.html` | All Chapters | All chapters | 1 |
 | `/findings/13-future.html` | Beyond Western Production Paradigms | Beyond Western production paradigms | 1 |
@@ -471,6 +517,7 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/14-recommended-reading.html` | understanding heaviness in metal music production | understanding heaviness in metal production | 8 |
 | `/findings/14-recommended-reading.html` | all aspects of metal music production | all aspects of metal production | 8 |
 | `/findings/14-recommended-reading.html` | additional recommended reading on metal music production | additional recommended reading on metal production | 8 |
+| `/findings/14-recommended-reading.html` | Open Access Commitment | Open access commitment | 1 |
 | `/findings/glossary.html` | Glossary of Technical Terms &#124; HiMMP Findings | Glossary of technical terms &#124; HiMMP findings | 1 |
 | `/findings/glossary.html` | Glossary of Technical Terms | Glossary of technical terms | 1 |
 | `/findings/glossary.html` | Navigate Chapters | Navigate chapters | 1 |
@@ -481,6 +528,7 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/findings/glossary.html` | characterized | characterised | 8 |
 | `/findings/glossary.html` | synchronization | synchronisation | 8 |
 | `/findings/glossary.html` | utilizes | utilises | 8 |
+| `/findings/glossary.html` | Match Equalizer | Match Equalisation | 8 |
 | `/index.html` | Access the Dataset | Access the dataset | 1 |
 | `/index.html` | Our Approach | Our approach | 1 |
 | `/index.html` | Producer Videos & Mixes | Producer videos & mixes | 1 |
@@ -519,7 +567,6 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/publications.html` | Jan Herbst Publications | Jan-Peter Herbst publications | 2 |
 | `/publications.html` | Prof. Dr. Dr. Jan Herbst // | Prof. Dr. Dr. Jan-Peter Herbst // | 2 |
 | `/publications.html` | list of Jan's published work | list of Jan-Peter Herbst's published work | 2 |
-| `/publications.html` | (Findings eBook) |  | 3 |
 | `/publications.html` | Heaviness in Metal Music Production: A Practical Guide presents | The practical guide presents | 3 |
 | `/publications.html` | Our HTML-based eBook | Heaviness in Metal Music Production: A Practical Guide | 3 |
 | `/publications.html` | Read the Interactive Guide | Read the practical guide | 3 |
@@ -542,7 +589,7 @@ Approved source: `48e93b8` on `docs/voice-guide`. Rules are numbered as in the i
 | `/team.html` | The HiMMP Producers | The HiMMP producers | 1 |
 | `/team.html` | Jan Herbst | Jan-Peter Herbst | 2 |
 | `/team.html` | world-renowned metal producers | leading metal producers | 4 |
-| `/team.html` | practical findings guide | Heaviness in Metal Music Production: A Practical Guide | 3 |
+| `/team.html` | our practical findings guide | Heaviness in Metal Music Production: A Practical Guide | 3 |
 | `/team.html` | Aaron Stainsthorpe | Aaron Stainthorpe | 6 |
 | `/team.html` | Rock and metal production in | Rock and metal music production in | 8 |
 | `/videos.html` | Access Audio Section | Access audio section | 1 |

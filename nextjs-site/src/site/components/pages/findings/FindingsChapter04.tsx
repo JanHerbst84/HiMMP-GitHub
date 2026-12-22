@@ -87,7 +87,7 @@ export function FindingsChapter04() {
         </div>
 
         <aside className="sidebar-box">
-          <strong>Call to Action</strong>
+          <strong>Call to action</strong>
           <p>Before examining the various production philosophies, take time to analyse your favourite metal albums with fresh ears. Listen for how they balance the fundamental elements of heaviness, such as sonic weight, emotional intensity, performance energy, and compositional dynamics. Understanding this shared foundation will provide valuable context for appreciating the diverse approaches explored in the following chapters.</p>
         </aside>
 

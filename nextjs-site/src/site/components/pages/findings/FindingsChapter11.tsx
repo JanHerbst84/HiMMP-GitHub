@@ -103,7 +103,7 @@ export function FindingsChapter11() {
         <p>Understanding the subjective nature of heaviness does not diminish its importance; it enriches our appreciation of the craft involved in creating it. The diversity of approaches demonstrated in the ‘In Solitude’ experiment shows multiple valid paths to creating heavy productions that resonate with different listeners in different contexts.</p>
 
         <aside className="sidebar-box">
-          <strong>Call to Action</strong>
+          <strong>Call to action</strong>
           <p>Conduct your own subjective heaviness experiment by reflecting on your personal metal journey while listening to the eight mixes of 'In Solitude'. Consider which approaches resonate most with your instinctive sense of heaviness and how this might connect to your listening biography. As you do so, begin a playlist or folder of ‘heavy for me’ tracks, including these mixes and key albums from different phases of your listening history, and note where you would place each one on the naturalistic–hyperreal spectrum.</p>
           <p>Then share the mixes with friends whose metal backgrounds differ from yours: perhaps someone who entered through a different subgenre or generation of metal. Compare their impressions with your own and add contrasting choices to your reference library. Over time, revisiting this collection will help you calibrate both your ears and your production decisions against a consciously articulated sense of what heaviness means to you</p>
         </aside>
