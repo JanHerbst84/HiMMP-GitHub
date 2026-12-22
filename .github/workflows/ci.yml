@@ -139,9 +139,9 @@ jobs:
           else
             base_sha="${BEFORE_PUSH:?missing previous main commit}"
           fi
-          python3 tools/vendor/visual_review_ledger.py site-harness.json --repo .. --base "$base_sha" \
+          python3 tools/vendor/visual_review_ledger.py site-harness.json \
             ../docs/reviews/2026-12-22-site-harness/visual-ledger.md \
-            ../docs/reviews/2026-12-22-ci/visual-ledger.md
+            ../docs/reviews/2026-12-22-ci/visual-ledger.md --repo .. --base "$base_sha"
 
       - name: Run offline regression and PHP hardening tests
         run: |
