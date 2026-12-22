@@ -504,7 +504,7 @@ for (const theme of themes) {
     expect.soft(Math.min(...borders), "field border").toBeGreaterThanOrEqual(3);
 
     const outlines: number[] = [];
-    const submit = page.getByRole("button", { name: "Send Message" });
+    const submit = page.getByRole("button", { name: "Send message" });
     for (const control of [...controls, submit]) {
       await control.press("Tab");
       await page.keyboard.press("Shift+Tab");

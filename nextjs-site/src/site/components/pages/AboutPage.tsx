@@ -48,12 +48,12 @@ export function AboutPage() {
 
       <section className="content-section">
         <div className="container">
-          <h3>Project / Research Overview</h3>
+          <h3>Project / research overview</h3>
           <div className="text-content">
             <p>
               Previously, there was a lack of music production knowledge and
               educational material that would enable those interested in understanding
-              how top producers capture, manipulate, and present the various qualities
+              how leading metal producers capture, manipulate, and present the various qualities
               that constitute heaviness.
             </p>
             <p>
@@ -88,7 +88,7 @@ export function AboutPage() {
               </a>
               ). These resources
               provide a window into the sophisticated decision-making processes and
-              techniques employed by top metal producers.
+              techniques employed by the producers.
             </p>
             <p>
               The research findings are available in multiple formats: an{" "}
@@ -123,7 +123,7 @@ export function AboutPage() {
 
       <section className="content-section project-aims">
         <div className="container">
-          <h3>HiMMP Project Aims</h3>
+          <h3>HiMMP project aims</h3>
           <div className="aims-grid">
             <div className="aim-item">
               <h4>1 // To determine compositional, performative and productional attributes of heaviness in metal music.</h4>
@@ -135,7 +135,7 @@ export function AboutPage() {
               </p>
             </div>
             <div className="aim-item">
-              <h4>2 // To map the conceptual understanding of heaviness held by leading metal music producers.</h4>
+              <h4>2 // To map the conceptual understanding of heaviness held by the producers.</h4>
               <p>
                 <a href="team.html">Metal music producers</a> play a key role in shaping the sound of the genre and setting
                 industry standards. By capturing their individual perspectives on heaviness and
@@ -176,7 +176,7 @@ export function AboutPage() {
                 basis of heaviness in metal music. By analysing the <a href="team.html">producers'</a> mixes, we gained
                 audible demonstrations of their individual <a href="approach.html">approaches</a> and showcased the range of
                 possibilities – or lack thereof – for achieving heaviness. This comprehensive
-                understanding of the entire metal <a href="approach.html">production process</a> is essential for building
+                understanding of the entire metal music <a href="approach.html">production process</a> is essential for building
                 a robust theory of 'heaviness'.
               </p>
             </div>

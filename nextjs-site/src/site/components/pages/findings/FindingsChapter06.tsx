@@ -21,11 +21,11 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter06Headings: FindingsChapterHeading[] = [
-  { id: "emergence-and-philosophy", text: "Emergence and Philosophy" },
-  { id: "technical-implementation", text: "Technical Implementation" },
-  { id: "the-meta-instrument-concept", text: "The \"Meta-Instrument\" Concept" },
-  { id: "effectiveness-and-application", text: "Effectiveness and Application" },
-  { id: "challenges-and-limitations", text: "Challenges and Limitations" }
+  { id: "emergence-and-philosophy", text: "Emergence and philosophy" },
+  { id: "technical-implementation", text: "Technical implementation" },
+  { id: "the-meta-instrument-concept", text: "The \"meta-instrument\" concept" },
+  { id: "effectiveness-and-application", text: "Effectiveness and application" },
+  { id: "challenges-and-limitations", text: "Challenges and limitations" }
 ];
 
 export function FindingsChapter06() {
@@ -35,14 +35,14 @@ export function FindingsChapter06() {
       <div className="hero-overlay"></div>
       <div className="container">
         <div className="hero-content">
-          <h1 className="hero-title">Chapter 6: The Hyperreal Approach</h1>
+          <h1 className="hero-title">Chapter 6: The hyperreal approach</h1>
           <p className="hero-text">Engineered extremity: technology‑driven tightness and power.</p>
         </div>
       </div>
     </section>
     <div className="chapter-section-nav">
       <div className="container">
-        <h3>Navigate Chapters</h3>
+        <h3>Navigate chapters</h3>
         <div className="chapter-nav-buttons">
           <a href="./01-introduction.html" className="chapter-nav-button">Ch. 1</a>
           <a href="./02-producers.html" className="chapter-nav-button">Ch. 2</a>
@@ -63,25 +63,25 @@ export function FindingsChapter06() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'6'" } as Record<string, string>}>
-        <p>The hyperreal approach stands in stark contrast to the naturalistic philosophy: it is a production methodology that utilizes technology to create performances and production aesthetics that transcend natural limitations. Championed prominently by Buster Odeholm, Adam Getgood, and Josh Middleton, this school represents a fundamental reconceptualization of metal production, where heaviness is engineered with technological precision rather than just captured.</p>
+        <p>The hyperreal approach stands in stark contrast to the naturalistic philosophy: it is a production methodology that utilises technology to create performances and production aesthetics that transcend natural limitations. Championed prominently by Buster Odeholm, Adam Getgood, and Josh Middleton, this approach represents a fundamental reconceptualisation of metal music production, where heaviness is engineered with technological precision rather than just captured.</p>
 
-        <h2 id="emergence-and-philosophy">Emergence and Philosophy</h2>
+        <h2 id="emergence-and-philosophy">Emergence and philosophy</h2>
         <p>The hyperreal approach developed alongside digital recording technology, particularly with the advent of Digital Audio Workstations (DAWs) that enabled unprecedented editing precision and powerful audio processing. While early metal production sought to document band performances, the hyperreal philosophy embraces the studio as an instrument itself that creates sounds that would be physically impossible to achieve in a live setting.</p>
-        <p>Ultimate tightness, even beyond human capabilities, is the foundation of maximum sonic weight<sup id="ref-1"><a href="#endnote-1">1</a></sup> and impact, explains Odeholm, articulating the central tenet of this approach. Consistent with hyperreal philosophy, these producers believe that eliminating every microsecond of performance inconsistency allows the combined sonic elements to achieve maximum power. Getgood describes the resulting sound as 'mechanical yet musical', a seemingly paradoxical quality that characterizes modern extreme metal production.</p>
+        <p>Ultimate tightness, even beyond human capabilities, is the foundation of maximum sonic weight<sup id="ref-1"><a href="#endnote-1">1</a></sup> and impact, explains Odeholm, articulating the central tenet of this approach. Consistent with hyperreal philosophy, these producers believe that eliminating every microsecond of performance inconsistency allows the combined sonic elements to achieve maximum power. Getgood describes the resulting sound as 'mechanical yet musical', a seemingly paradoxical quality that characterises modern extreme metal production.</p>
         <p>This philosophy has been particularly influential in contemporary technical death metal, deathcore, djent, and progressive metal, where extreme precision has become not just a production value but a compositional element itself.</p>
 
-        <h2 id="technical-implementation">Technical Implementation</h2>
-        <p>Hyperreal production employs numerous specialized techniques to achieve its characteristic sonic impact:</p>
+        <h2 id="technical-implementation">Technical implementation</h2>
+        <p>Hyperreal production employs numerous specialised techniques to achieve its characteristic sonic impact:</p>
         <ul>
           <li><strong>Phase-Aligned Transients:</strong> Perhaps the most radical departure from traditional mixing is Odeholm's approach to phase relationships. He precisely aligned the transients<sup id="ref-2"><a href="#endnote-2">2</a></sup> and even waveform cycles of kick drum, bass, and guitars, rather than accepting the natural timing variations between instruments. 'I edit down to the sample level for phase alignment', Odeholm explained, 'something that cannot be accomplished with even the tightest but unedited performances'. This creates the sensation of a single, massive sonic event rather than separate instruments.</li>
-          <li><strong>Extensive Sample Augmentation:</strong> While naturalistic producers use samples selectively, hyperreal mixing often employs multiple layers of samples to construct the ideal drum sound. Jens Bogren (who bridges both schools in some respects) described using four distinct kick samples in his mix of 'In Solitude', each serving a specific sonic purpose. Middleton took an even more decisive approach by completely replacing the kick, snare, and toms with programmed samples to achieve his specific vision for the sound.</li>
+          <li><strong>Extensive Sample Augmentation:</strong> While naturalistic producers use samples selectively, hyperreal mixing often employs multiple layers of samples to construct the ideal drum sound. Jens Bogren (who bridges both approaches in some respects) described using four distinct kick samples in his mix of 'In Solitude', each serving a specific sonic purpose. Middleton took an even more decisive approach by completely replacing the kick, snare, and toms with programmed samples to achieve his specific vision for the sound.</li>
           <li><strong>Template-Based Workflow:</strong> Hyperreal producers often develop sophisticated processing templates<sup id="ref-3"><a href="#endnote-3">3</a></sup> that embody their signature sound. Odeholm employed tone-matching EQ<sup id="ref-4"><a href="#endnote-4">4</a></sup> extensively to capture the spectral characteristics of his preferred sounds and apply them consistently across projects. This ensures his productions maintain a consistent sonic identity regardless of the source material: a practice he defended as creating a reliable "sonic brand" that clients specifically seek out.</li>
           <li><strong>Split-Band Processing:</strong> The hyperreal approach employs highly targeted processing to isolate and enhance specific frequency bands. Odeholm's kick drum treatment exemplifies this methodology: he used a perfectly consistent one-shot sample exclusively for sub-bass, bass, and mid frequencies while retaining the original kick recording for high-frequency detail. This hybrid technique ensures consistent low-end impact combined with natural performance variation in the attack portion.</li>
           <li><strong>Multiband Dynamic Control:</strong> All hyperreal producers employed sophisticated multiband compression<sup id="ref-5"><a href="#endnote-5">5</a></sup> on guitars to control palm-muted<sup id="ref-6"><a href="#endnote-6">6</a></sup> resonances without compromising overall tone. Middleton described the outcome as creating a 'linear sausage shape' of guitar sound that produces a waveform with remarkably consistent spectral content regardless of playing technique or note choice. This creates the wall-of-sound effect characteristic of modern metal production.</li>
         </ul>
 
-        <h2 id="the-meta-instrument-concept">The "Meta-Instrument" Concept</h2>
-        <p>The defining characteristic of hyperreal production culminates in what we will explore in <a href="./07-meta-instrument.html">Chapter 7</a> as the "meta-instrument" concept, where guitars, bass, and drums blend into a single unified force. Getgood describes the resulting sound as one cohesive entity that creates a singular sonic impact beyond what is possible in acoustic reality.</p>
+        <h2 id="the-meta-instrument-concept">The "meta-instrument" concept</h2>
+        <p>The defining characteristic of hyperreal production culminates in what we will explore in <a href="./07-meta-instrument.html">Chapter 7</a> as the meta-instrument concept, where guitars, bass, and drums blend into a single unified force. Getgood describes the resulting sound as one cohesive entity that creates a singular sonic impact beyond what is possible in acoustic reality.</p>
 
                 <aside className="sidebar-box">
           <strong>Sidebar 1: The Machine as Metaphor</strong>
@@ -93,17 +93,17 @@ export function FindingsChapter06() {
           <p>While sample-perfect editing might seem at odds with musical feel, hyperreal producers argue that listeners actually perceive ultra-tight performances as more powerful than natural playing: the apparent contradiction between mechanical precision and emotional impact.</p>
         </aside>
 
-        <h2 id="effectiveness-and-application">Effectiveness and Application</h2>
+        <h2 id="effectiveness-and-application">Effectiveness and application</h2>
         <p>The research demonstrated that hyperreal approaches excel at creating specific qualities valued in modern extreme metal:</p>
         <ul>
           <li>Exceptional clarity in fast technical sections;</li>
-          <li>Maximized perceived loudness and density;</li>
+          <li>Maximised perceived loudness and density;</li>
           <li>Consistent impact, regardless of performance complexity;</li>
           <li>An impossibly precise, almost superhuman quality.</li>
         </ul>
         <p>These characteristics are particularly effective in subgenres like technical death metal, deathcore, and djent, where compositional complexity demands exceptional clarity to be properly appreciated. As Getgood noted, certain musical ideas simply cannot be properly conveyed without the precision that hyperreal production provides.</p>
 
-        <h2 id="challenges-and-limitations">Challenges and Limitations</h2>
+        <h2 id="challenges-and-limitations">Challenges and limitations</h2>
         <p>Despite its effectiveness, hyperreal production faces criticism for potentially sacrificing emotional connection in pursuit of technical perfection. Even Odeholm acknowledged this limitation, particularly regarding vocals: 'Vocals are of minimal importance for heaviness to me', he admitted, sometimes seeing them as detracting from the instrumental impact. This perspective highlights the potential trade-off between technical impressiveness and emotional resonance.</p>
         <p>Additionally, the hyperreal approach requires exceptional technical expertise and significant time investment, which makes it less accessible to developing producers or bands with limited resources. As Dave Otero noted, while acknowledging the power of hyperreal techniques, 'It's a question of appropriate application. Not every band needs or benefits from this approach'.</p>
 
@@ -150,11 +150,11 @@ export function FindingsChapter06() {
         </aside>
 
         <aside className="sidebar-box">
-          <h3>Key Heuristics</h3>
+          <h3>Key heuristics</h3>
           <ul>
             <li>Treat the mix as an opportunity to create a larger-than-life, engineered reality rather than a faithful document of a room.</li>
             <li>Use tight editing, sample layering, and controlled dynamics to maximise articulation and impact, especially in dense or fast material.</li>
-            <li>Accept that Hyperreal approaches typically trade natural dynamics for consistency and intelligibility; decide consciously where that trade-off is worthwhile.</li>
+            <li>Accept that hyperreal approaches typically trade natural dynamics for consistency and intelligibility; decide consciously where that trade-off is worthwhile.</li>
             <li>Think in terms of microscopic control (per-hit, per-syllable, per-note decisions), but always evaluate changes in full musical context.</li>
           </ul>
         </aside>
@@ -164,7 +164,7 @@ export function FindingsChapter06() {
           <li id="endnote-1">Pronounced bass response that increases physical perception and contributes to heaviness. <a className="backref" href="#ref-1">↩</a></li>
           <li id="endnote-2">The attack portion of sounds that contain energy peaks, particularly in percussive signals. <a className="backref" href="#ref-2">↩</a></li>
           <li id="endnote-3">Preset signal routing and preparation setups in music production. <a className="backref" href="#ref-3">↩</a></li>
-          <li id="endnote-4">Equalizers that capture frequency response of one signal to transfer to another. <a className="backref" href="#ref-4">↩</a></li>
+          <li id="endnote-4">Equalisers that capture frequency response of one signal to transfer to another. <a className="backref" href="#ref-4">↩</a></li>
           <li id="endnote-5">Compression applied to specific frequency bands rather than the entire signal. <a className="backref" href="#ref-5">↩</a></li>
           <li id="endnote-6">A playing technique where the performer mutes strings with their picking hand. <a className="backref" href="#ref-6">↩</a></li>
         </ol>
@@ -177,20 +177,20 @@ export function FindingsChapter06() {
         </aside>
         <div className="chapter-resources">
           <div className="container">
-            <h3>Explore the Research</h3>
+            <h3>Explore the research</h3>
             <div className="resource-buttons">
-              <a href="../audio.html" className="resource-button">Listen to Audio Examples</a>
-              <a href="../videos.html" className="resource-button">Watch Producer Videos</a>
-              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download Full Dataset</a>
-              <a href="../findings.html" className="resource-button">All Chapters</a>
+              <a href="../audio.html" className="resource-button">Listen to audio examples</a>
+              <a href="../videos.html" className="resource-button">Watch producer videos</a>
+              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download full dataset</a>
+              <a href="../findings.html" className="resource-button">All chapters</a>
             </div>
           </div>
         </div>
 
         <nav className="chapter-nav">
-          <a className="prev-chapter" href="./05-naturalistic.html">← Prev: Ch. 5 The Naturalistic School</a>
+          <a className="prev-chapter" href="./05-naturalistic.html">← Prev: Ch. 5 The naturalistic approach</a>
           <a className="all-chapters" href="../findings.html">Return to All Findings</a>
-          <a className="next-chapter" href="./07-meta-instrument.html">Next: Ch. 7 The "Meta‑Instrument" →</a>
+          <a className="next-chapter" href="./07-meta-instrument.html">Next: Ch. 7 The "meta‑instrument" →</a>
         </nav>
       </div>
     </section>

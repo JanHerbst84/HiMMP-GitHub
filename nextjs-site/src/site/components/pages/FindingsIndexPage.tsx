@@ -41,15 +41,15 @@ export function FindingsIndexPage() {
         <div className="container">
           <div className="hero-content">
             <h1 className="hero-title">Heaviness in Metal Music Production: A Practical Guide</h1>
-            <p className="hero-text"><strong><em>Primarily written for metal producers, mix engineers, and advanced home recordists working in heavy music.</em></strong><br />This is where our research becomes your practical toolkit. Drawing on the 'Heaviness in Metal Music Production' (HiMMP) project, it distils our findings into an applied guide for contemporary metal production. You can read it on its own or alongside the project’s full dataset, videos, and publications at <a href="https://www.himmp.net">www.himmp.net</a>. Go hands-on with the core philosophies and technical analyses from our study; audio examples are provided throughout.</p>
+            <p className="hero-text"><strong><em>Primarily written for metal producers, mix engineers, and advanced home recordists working in heavy music.</em></strong><br />This is where our research becomes your practical toolkit. Drawing on the 'Heaviness in Metal Music Production' (HiMMP) project, it distils our findings into an applied guide for contemporary metal music production. You can read it on its own or alongside the project’s full dataset, videos, and publications at <a href="https://www.himmp.net">www.himmp.net</a>. Go hands-on with the core philosophies and technical analyses from our study; audio examples are provided throughout.</p>
           </div>
         </div>
       </section>
 <section className="content-section">
             <div className="container">
-                <h2>What Really Creates Heaviness?</h2>
+                <h2>What really creates heaviness?</h2>
         
-                <p>Our research suggests that 'heaviness' is not one single sound; it is the result of a producer's core philosophy. We found these approaches exist on a spectrum: from the 'Naturalistic' approach (focused on capturing organic performance) to the 'Hyperreal' approach (engineering a 'larger-than-life' sound). This guide breaks down our findings chapter by chapter, with practical examples and audio from the project.</p>
+                <p>Our research suggests that 'heaviness' is not one single sound; it is the result of a producer's core philosophy. We found these approaches exist on a spectrum: from the naturalistic approach (focused on capturing organic performance) to the hyperreal approach (engineering a 'larger-than-life' sound). The practical guide breaks down our findings chapter by chapter, with practical examples and audio from the project.</p>
 
                 <div className="figure" style={{ marginTop: "1rem" }}>
                     <ChapterFigure src="findings/Figures/0_Cover3.png" alt="Key Findings cover artwork for Deconstructing 'Heaviness'" />
@@ -64,7 +64,7 @@ export function FindingsIndexPage() {
                     to skim the <a href="findings/glossary.html"><strong>Glossary</strong></a> first, especially 
                     the entries on <em>transient</em>, <em>phase alignment</em>, <em>meta-instrument</em>, 
                     <em>bleed</em>, and <em>bus compression</em>. Having these concepts in mind will make 
-                    the rest of the guide easier to follow.
+                    the rest of the practical guide easier to follow.
                 </p>
                 <p>
                     More experienced producers and mix engineers can jump straight into the chapters 
@@ -72,91 +72,91 @@ export function FindingsIndexPage() {
                 </p>
                 </div>
 
-                <h3>Video Walkthroughs and Mix Comparisons</h3>
-                <p>Alongside this written guide, the <strong>Heaviness in Metal Music Production (HiMMP)</strong> project provides extensive video material on the <em>HiMMP-Research</em> YouTube channel. These videos complement the chapters here and allow you to see and hear many of the concepts in practice.</p>
+                <h3>Video walkthroughs and mix comparisons</h3>
+                <p>Alongside the practical guide, the <strong>Heaviness in Metal Music Production (HiMMP)</strong> project provides extensive video material on the <em>HiMMP-Research</em> YouTube channel. These videos complement the chapters here and allow you to see and hear many of the concepts in practice.</p>
                 <ul>
                     <li><strong>Conceptual interviews</strong>: in-depth conversations with each of the eight producers about their philosophies of heaviness, workflows, and production decisions.</li>
                     <li><strong>Mix documentation sessions</strong>: screen-captured walkthroughs of the actual 'In Solitude' mixes, showing how drums, guitars, bass, vocals, and effects were shaped in the DAW.</li>
                     <li><strong>Researchers' mix comparison video</strong>: a systematic comparison of all eight mixes, highlighting contrasting production approaches to the same source material.</li>
                 </ul>
-                <p>If you prefer to learn by watching and listening, or you want to connect specific techniques in this guide to real session workflows, use these videos as a parallel resource. You can find them on the <a href="https://www.youtube.com/@HiMMP-Research" target="_blank" rel="noopener noreferrer"><strong>HiMMP-Research YouTube channel</strong></a> or by following the video links provided on <a href="https://himmp.net" target="_blank" rel="noopener noreferrer"><strong>himmp.net</strong></a>.</p>
+                <p>If you prefer to learn by watching and listening, or you want to connect specific techniques in the practical guide to real session workflows, use these videos as a parallel resource. You can find them on the <a href="https://www.youtube.com/@HiMMP-Research" target="_blank" rel="noopener noreferrer"><strong>HiMMP-Research YouTube channel</strong></a> or by following the video links provided on <a href="https://himmp.net" target="_blank" rel="noopener noreferrer"><strong>himmp.net</strong></a>.</p>
 
                 <div className="chapters-grid">
                     <div className="chapter-card">
-                        <h3>1. The Pursuit of Heaviness</h3>
-                        <p>Start here. We trace metal's sonic journey and introduce the 'Natural vs. Hyperreal' debate at the heart of our study.</p>
-                        <p><a href="./findings/01-introduction.html">Read Chapter 1 &rarr;</a></p>
+                        <h3>1. The pursuit of heaviness</h3>
+                        <p>Start here. We trace metal's sonic journey and introduce the debate between the naturalistic and hyperreal approaches at the heart of our study.</p>
+                        <p><a href="./findings/01-introduction.html">Read chapter 1 &rarr;</a></p>
                     </div>
                     
                     <div className="chapter-card">
-                        <h3>2. The Masters of Metal</h3>
-                        <p>Meet the eight world-class producers who participated in the study, from genre veterans like Mike Exeter to modern innovators like Buster Odeholm.</p>
-                        <p><a href="./findings/02-producers.html">Read Chapter 2 &rarr;</a></p>
+                        <h3>2. The masters of metal</h3>
+                        <p>Meet the eight leading metal producers who participated in the study, from genre veterans like Mike Exeter to modern innovators like Buster Odeholm.</p>
+                        <p><a href="./findings/02-producers.html">Read chapter 2 &rarr;</a></p>
                     </div>
                     <div className="chapter-card">
-                        <h3>3. The Controlled Experiment</h3>
+                        <h3>3. The controlled experiment</h3>
                         <p>See how we designed the experiment, from creating the 'In Solitude' test track to our 'no reference mix' approach.</p>
-                        <p><a href="./findings/03-methodology.html">Read Chapter 3 &rarr;</a></p>
+                        <p><a href="./findings/03-methodology.html">Read chapter 3 &rarr;</a></p>
                     </div>
                     <div className="chapter-card">
-                        <h3>4. Shared Foundations of Heaviness</h3>
+                        <h3>4. Shared foundations of heaviness</h3>
                         <p>What do all eight producers agree on? Explore the nature of heaviness and the 'Slow, Low, and Dense' formula.</p>
-                        <p><a href="./findings/04-foundations.html">Read Chapter 4 &rarr;</a></p>
+                        <p><a href="./findings/04-foundations.html">Read chapter 4 &rarr;</a></p>
                     </div>
                     <div className="chapter-card">
-                        <h3>5. The Naturalistic Approach</h3>
-                        <p>A deep dive into 'organic heaviness.' Learn the philosophy that prioritizes performance capture and human feel.</p>
-                        <p><a href="./findings/05-naturalistic.html">Read Chapter 5 &rarr;</a></p>
+                        <h3>5. The naturalistic approach</h3>
+                        <p>A deep dive into 'organic heaviness.' Learn the philosophy that prioritises performance capture and human feel.</p>
+                        <p><a href="./findings/05-naturalistic.html">Read chapter 5 &rarr;</a></p>
                     </div>
                     <div className="chapter-card">
-                        <h3>6. The Hyperreal Approach</h3>
+                        <h3>6. The hyperreal approach</h3>
                         <p>Explore 'engineered extremity', the philosophy of using technology to create a sound that is tighter and more powerful than reality.</p>
-                        <p><a href="./findings/06-hyperreal.html">Read Chapter 6 &rarr;</a></p>
+                        <p><a href="./findings/06-hyperreal.html">Read chapter 6 &rarr;</a></p>
                     </div>
                     <div className="chapter-card">
-                        <h3>7. The "Meta-Instrument" Concept</h3>
+                        <h3>7. The "meta-instrument" concept</h3>
                         <p>Discover our central finding: how modern producers treat the kick and bass, along with the guitars, as one unified sonic force.</p>
-                        <p><a href="./findings/07-meta-instrument.html">Read Chapter 7 &rarr;</a></p>
+                        <p><a href="./findings/07-meta-instrument.html">Read chapter 7 &rarr;</a></p>
                     </div>
                     <div className="chapter-card">
-                        <h3>8. Drum Production</h3>
+                        <h3>8. Drum production</h3>
                         <p>A technical breakdown of sample use and transient design, showing how they create foundational impact.</p>
-                        <p><a href="./findings/08-drums.html">Read Chapter 8 &rarr;</a></p>
+                        <p><a href="./findings/08-drums.html">Read chapter 8 &rarr;</a></p>
                     </div>
                     <div className="chapter-card">
-                        <h3>9. Guitar &amp; Bass Engineering</h3>
+                        <h3>9. Guitar &amp; bass engineering</h3>
                         <p>An analysis of low-end management and dynamic EQ, exploring the 'wall of sound' in guitar and bass processing.</p>
-                        <p><a href="./findings/09-guitars-bass.html">Read Chapter 9 &rarr;</a></p>
+                        <p><a href="./findings/09-guitars-bass.html">Read chapter 9 &rarr;</a></p>
                     </div>
                     <div className="chapter-card">
-                        <h3>10. Spatial Dimensions of Heaviness</h3>
+                        <h3>10. Spatial dimensions of heaviness</h3>
                         <p>How producers use width and depth to create immersion, from 'in-your-face' to 'in-the-room'.</p>
-                        <p><a href="./findings/10-spatial.html">Read Chapter 10 &rarr;</a></p>
+                        <p><a href="./findings/10-spatial.html">Read chapter 10 &rarr;</a></p>
                     </div>
                     <div className="chapter-card">
-                        <h3>11. Subjective Dimensions of Heaviness</h3>
+                        <h3>11. Subjective dimensions of heaviness</h3>
                         <p>Why do we perceive heaviness differently? An exploration of listening history and evolving perceptual standards.</p>
-                        <p><a href="./findings/11-subjective.html">Read Chapter 11 &rarr;</a></p>
+                        <p><a href="./findings/11-subjective.html">Read chapter 11 &rarr;</a></p>
                     </div>
                     <div className="chapter-card">
-                        <h3>12. Application Guide: Choosing Your Approach</h3>
+                        <h3>12. Application guide: choosing your approach</h3>
                         <p>Put it all to work. This is your guide to assessing musical context and choosing the right techniques for your own productions.</p>
-                        <p><a href="./findings/12-application.html">Read Chapter 12 &rarr;</a></p>
+                        <p><a href="./findings/12-application.html">Read chapter 12 &rarr;</a></p>
                     </div>
                     <div className="chapter-card">
-                        <h3>13. Future Directions: The Evolving Pursuit</h3>
+                        <h3>13. Future directions: the evolving pursuit</h3>
                         <p>Our concluding thoughts on the future of heaviness and the fundamentals that will always define metal.</p>
-                        <p><a href="./findings/13-future.html">Read Chapter 13 &rarr;</a></p>
+                        <p><a href="./findings/13-future.html">Read chapter 13 &rarr;</a></p>
                     </div>
                     <div className="chapter-card">
-                        <h3>14. Recommended Reading</h3>
-                        <p>Essential reading on heaviness in metal music production: the HiMMP volumes, foundational research, and further resources.</p>
-                        <p><a href="./findings/14-recommended-reading.html">Read Chapter 14 &rarr;</a></p>
+                        <h3>14. Recommended reading</h3>
+                        <p>Essential reading on heaviness in metal production: the HiMMP volumes, foundational research, and further resources.</p>
+                        <p><a href="./findings/14-recommended-reading.html">Read chapter 14 &rarr;</a></p>
                     </div>
                     <div className="chapter-card">
-                        <h3>Glossary of Technical Terms</h3>
-                        <p>Your quick-reference for all the production terms used in our guide.</p>
-                        <p><a href="./findings/glossary.html">Open Glossary &rarr;</a></p>
+                        <h3>Glossary of technical terms</h3>
+                        <p>Your quick-reference for all the production terms used in the practical guide.</p>
+                        <p><a href="./findings/glossary.html">Open glossary &rarr;</a></p>
                     </div>
                 </div>
             </div>
@@ -164,7 +164,7 @@ export function FindingsIndexPage() {
 
         <section className="content-section">
             <div className="container">
-                <h2>About the Authors</h2>
+                <h2>About the authors</h2>
 
                 <div className="author-bio">
                     <div className="figure portrait">
@@ -205,15 +205,15 @@ export function FindingsIndexPage() {
                 <h2>Acknowledgements</h2>
                 <p><strong>Acknowledgements:</strong> Funded by the Arts and Humanities Research Council (AHRC), grant AH/T010991/1. With gratitude to the University of Huddersfield (SAH and SCE).</p>
                 <p><strong>Editorial Note:</strong> We used AI-assisted tools (Grammarly Pro, EditGPT Pro, Google Gemini Advanced 2.5) for copyediting and structural suggestions. All analysis, interpretation, and editorial decisions are our own.</p>
-                <p><a className="read-more" href="./acknowledgements.html">Read Full Acknowledgements &rarr;</a></p>
+                <p><a className="read-more" href="./acknowledgements.html">Read full acknowledgements &rarr;</a></p>
             </div>
         </section>
 
         <section className="content-section">
             <div className="container" style={{ textAlign: "center" }}>
-                <h2>Ready to Listen for Yourself?</h2>
+                <h2>Ready to listen for yourself?</h2>
                 <p>Reading is one thing; hearing is believing. All the mixes and stems, plus the raw multitracks, are available for free. Download the data, compare the results, and try mixing 'In Solitude' yourself.</p>
-                <a className="read-more" href="./audio.html">Access the Full Dataset &rarr;</a>
+                <a className="read-more" href="./audio.html">Access the full dataset &rarr;</a>
             </div>
         </section>
     </main>

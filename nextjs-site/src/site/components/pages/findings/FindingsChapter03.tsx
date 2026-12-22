@@ -23,9 +23,9 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter03Headings: FindingsChapterHeading[] = [
-  { id: "the-test-track-in-solitude", text: "The Test Track: 'In Solitude'" },
-  { id: "the-no-reference-mix-approach", text: "The \"No Reference Mix\" Approach" },
-  { id: "data-collection-and-documentation-unprecedented-access", text: "Data Collection and Documentation: Unprecedented Access" }
+  { id: "the-test-track-in-solitude", text: "The test track: 'In Solitude'" },
+  { id: "the-no-reference-mix-approach", text: "The \"no reference mix\" approach" },
+  { id: "data-collection-and-documentation-unprecedented-access", text: "Data collection and documentation: unprecedented access" }
 ];
 
 export function FindingsChapter03() {
@@ -35,14 +35,14 @@ export function FindingsChapter03() {
       <div className="hero-overlay"></div>
       <div className="container">
         <div className="hero-content">
-          <h1 className="hero-title">Chapter 3: The Controlled Experiment</h1>
+          <h1 className="hero-title">Chapter 3: The controlled experiment</h1>
           <p className="hero-text">Method, the 'In Solitude' test track, and our no‑reference approach.</p>
         </div>
       </div>
     </section>
     <div className="chapter-section-nav">
       <div className="container">
-        <h3>Navigate Chapters</h3>
+        <h3>Navigate chapters</h3>
         <div className="chapter-nav-buttons">
           <a href="./01-introduction.html" className="chapter-nav-button">Ch. 1</a>
           <a href="./02-producers.html" className="chapter-nav-button">Ch. 2</a>
@@ -63,11 +63,11 @@ export function FindingsChapter03() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'3'" } as Record<string, string>}>
-        <p>The 'Heaviness in Metal Music Production' (HiMMP) project was built on a unique principle: to gain practical insight into <em>how</em> top producers create heaviness, we had to eliminate all other variables. By providing identical, high-quality source material to eight producers, we established a controlled environment. This methodology allowed us to go beyond mere variations in recording quality or performance and discover the fundamental philosophical differences that drive metal production today.</p>
+        <p>The 'Heaviness in Metal Music Production' (HiMMP) project was built on a unique principle: to gain practical insight into <em>how</em> leading metal producers create heaviness, we had to eliminate all other variables. By providing identical, high-quality source material to eight producers, we established a controlled environment. This methodology allowed us to go beyond mere variations in recording quality or performance and discover the fundamental philosophical differences that drive metal music production today.</p>
 
-        <h2 id="the-test-track-in-solitude">The Test Track: 'In Solitude'</h2>
+        <h2 id="the-test-track-in-solitude">The test track: 'In Solitude'</h2>
         <p>The experiment was based on 'In Solitude', a five-minute composition created specifically for this research.<sup id="ref-1"><a href="#endnote-1">1</a></sup> The song incorporated elements from various metal subgenres: it featured blast beats, technical sections, a half-time breakdown, and atmospheric passages. This varied arrangement provided producers with a comprehensive setup to demonstrate their approach to heaviness across different musical contexts.</p>
-        <p>Following composition, the song was recorded professionally. The multi-track session<sup id="ref-2"><a href="#endnote-2">2</a></sup> provided to producers included:</p>
+        <p>Following composition, the song was recorded professionally. The multitrack session<sup id="ref-2"><a href="#endnote-2">2</a></sup> provided to producers included:</p>
         <ul>
           <li>Complete drum recordings with both raw and time-aligned versions;</li>
           <li>MIDI trigger tracks<sup id="ref-3"><a href="#endnote-3">3</a></sup> for kick, snare, and toms;</li>
@@ -78,7 +78,7 @@ export function FindingsChapter03() {
         </ul>
 
         <p>This comprehensive package gave producers maximum flexibility to implement their vision while ensuring all artistic decisions resulted from production philosophy rather than source limitations.</p>
-        <p>The complete dataset, including multi-track recordings (Figure 3.2), is available for research and educational purposes.<sup id="ref-7"><a href="#endnote-7">7</a></sup></p>
+        <p>The complete dataset, including multitrack recordings (Figure 3.2), is available for research and educational purposes.<sup id="ref-7"><a href="#endnote-7">7</a></sup></p>
 
         <div className="figure figure-numbered">
           <ChapterFigure src="Figures/Fig3.1_Guitars.jpg" alt="Multiple microphone setups for the guitar recordings" />
@@ -86,16 +86,16 @@ export function FindingsChapter03() {
         </div>
 
         <div className="figure figure-numbered">
-          <ChapterFigure src="Figures/Fig3.2_Arrangement.png" alt="Multi-track of 'In Solitude' in Pro Tools; all tracks except toms and production FX" />
-          <div className="figure-caption">Multi-track of 'In Solitude' in Pro Tools; all tracks except toms and production FX.</div>
+          <ChapterFigure src="Figures/Fig3.2_Arrangement.png" alt="Multitrack of 'In Solitude' in Pro Tools; all tracks except toms and production FX" />
+          <div className="figure-caption">Multitrack of 'In Solitude' in Pro Tools; all tracks except toms and production FX.</div>
         </div>
 
         <p>Comparing these mixes is not intended as a competition. A closer examination of each mix instead demonstrates the production techniques that have proven effective for these eight highly respected, Grammy Award-winning producers, each bringing a unique sonic identity to their work. The approaches and methods that work for one producer may not necessarily apply to another. Each of these producers has developed a mixing methodology that succeeds within their own framework. The project aims to document and understand these different pathways to heaviness. Ranking them or determining which is "best" would miss the fundamental purpose of the research.</p>
 
-        <h2 id="the-no-reference-mix-approach">The "No Reference Mix" Approach</h2>
-        <p>A strategic decision involved providing no reference mix to the producers. While unconventional, this approach ensured each producer's mix represented their uninfluenced vision for how the song should sound. This methodology revealed stark differences and unprecedented insight into their conceptualization of heaviness that might have been obscured had producers been working toward a predetermined sonic blueprint.</p>
+        <h2 id="the-no-reference-mix-approach">The "no reference mix" approach</h2>
+        <p>A strategic decision involved providing no reference mix to the producers. While unconventional, this approach ensured each producer's mix represented their uninfluenced vision for how the song should sound. This methodology revealed stark differences and unprecedented insight into their conceptualisation of heaviness that might have been obscured had producers been working toward a predetermined sonic blueprint.</p>
 
-        <h2 id="data-collection-and-documentation-unprecedented-access">Data Collection and Documentation: Unprecedented Access</h2>
+        <h2 id="data-collection-and-documentation-unprecedented-access">Data collection and documentation: unprecedented access</h2>
         <p>We collected multiple forms of data from each producer:</p>
         <ul>
           <li>Video recordings of mixing sessions;</li>
@@ -113,14 +113,14 @@ export function FindingsChapter03() {
 
         <aside className="sidebar-box">
           <strong>Call to Action</strong>
-          <p>Experience the methodology firsthand by downloading the multi-track session of 'In Solitude' and by watching the interview videos. Compare how different producers approached identical material and conduct your own mixing experiments to better understand the techniques discussed in this guide. The complete multi-track recording, final mixes, and stems are available for download here: <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">HiMMP Research Dataset</a>.</p>
+          <p>Experience the methodology firsthand by downloading the multitrack session of 'In Solitude' and by watching the interview videos. Compare how different producers approached identical material and conduct your own mixing experiments to better understand the techniques discussed in <em>Heaviness in Metal Music Production: A Practical Guide</em>. The complete multitrack recording, final mixes, and stems are available for download here: <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">HiMMP Research Dataset</a>.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <h3>Key Heuristics</h3>
+          <h3>Key heuristics</h3>
           <ul>
             <li>Use controlled constraints (one song, fixed source material) to focus on what your production decisions actually change.</li>
-            <li>Try mixing the same multitracks in several ways (more Naturalistic, more Hyperreal) to expose your own habits and blind spots.</li>
+            <li>Try mixing the same multitracks in several ways (more naturalistic, more hyperreal) to expose your own habits and blind spots.</li>
             <li>Occasionally work without a reference mix to hear what you naturally gravitate towards, then compare against references to calibrate.</li>
             <li>Document your decisions and outcomes; treat each mix as an experiment you can learn from, not just a one-off product.</li>
           </ul>
@@ -146,20 +146,20 @@ export function FindingsChapter03() {
         </aside>
         <div className="chapter-resources">
           <div className="container">
-            <h3>Explore the Research</h3>
+            <h3>Explore the research</h3>
             <div className="resource-buttons">
-              <a href="../audio.html" className="resource-button">Listen to Audio Examples</a>
-              <a href="../videos.html" className="resource-button">Watch Producer Videos</a>
-              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download Full Dataset</a>
-              <a href="../findings.html" className="resource-button">All Chapters</a>
+              <a href="../audio.html" className="resource-button">Listen to audio examples</a>
+              <a href="../videos.html" className="resource-button">Watch producer videos</a>
+              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download full dataset</a>
+              <a href="../findings.html" className="resource-button">All chapters</a>
             </div>
           </div>
         </div>
 
         <nav className="chapter-nav">
-          <a className="prev-chapter" href="./02-producers.html">← Prev: Ch. 2 The Masters of Metal</a>
+          <a className="prev-chapter" href="./02-producers.html">← Prev: Ch. 2 The masters of metal</a>
           <a className="all-chapters" href="../findings.html">Return to All Findings</a>
-          <a className="next-chapter" href="./04-foundations.html">Next: Ch. 4 Shared Foundations →</a>
+          <a className="next-chapter" href="./04-foundations.html">Next: Ch. 4 Shared foundations →</a>
         </nav>
       </div>
     </section>

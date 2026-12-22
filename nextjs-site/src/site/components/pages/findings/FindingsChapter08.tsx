@@ -23,21 +23,21 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter08Headings: FindingsChapterHeading[] = [
-  { id: "sample-implementation", text: "Sample Implementation" },
-  { id: "kick-drum-the-cornerstone-of-heaviness", text: "Kick Drum: The Cornerstone of Heaviness" },
-  { id: "snare-drum-the-aggressive-edge", text: "Snare Drum: The Aggressive Edge" },
-  { id: "toms-and-cymbals-detail-and-dimension", text: "Toms and Cymbals: Detail and Dimension" },
-  { id: "dynamic-processing-strategies", text: "Dynamic Processing Strategies" },
-  { id: "spatial-treatment-and-cohesion", text: "Spatial Treatment and Cohesion" }
+  { id: "sample-implementation", text: "Sample implementation" },
+  { id: "kick-drum-the-cornerstone-of-heaviness", text: "Kick drum: the cornerstone of heaviness" },
+  { id: "snare-drum-the-aggressive-edge", text: "Snare drum: the aggressive edge" },
+  { id: "toms-and-cymbals-detail-and-dimension", text: "Toms and cymbals: detail and dimension" },
+  { id: "dynamic-processing-strategies", text: "Dynamic processing strategies" },
+  { id: "spatial-treatment-and-cohesion", text: "Spatial treatment and cohesion" }
 ];
 
 export function FindingsChapter08() {
   return (
     <main id="main-content">
-<section className="chapter-hero" style={{ backgroundImage: "url('Figures/web/0_Cover.webp')", backgroundSize: "cover", backgroundPosition: "center", position: "relative" }}><div className="hero-overlay"></div><div className="container"><div className="hero-content"><h1 className="hero-title">Chapter 8: Drum Production</h1><p className="hero-text">The foundation of impact in heavy production.</p></div></div></section>
+<section className="chapter-hero" style={{ backgroundImage: "url('Figures/web/0_Cover.webp')", backgroundSize: "cover", backgroundPosition: "center", position: "relative" }}><div className="hero-overlay"></div><div className="container"><div className="hero-content"><h1 className="hero-title">Chapter 8: Drum production</h1><p className="hero-text">The foundation of impact in heavy production.</p></div></div></section>
     <div className="chapter-section-nav">
       <div className="container">
-        <h3>Navigate Chapters</h3>
+        <h3>Navigate chapters</h3>
         <div className="chapter-nav-buttons">
           <a href="./01-introduction.html" className="chapter-nav-button">Ch. 1</a>
           <a href="./02-producers.html" className="chapter-nav-button">Ch. 2</a>
@@ -60,13 +60,13 @@ export function FindingsChapter08() {
       <div className="container chapter-content" style={{ "--chapter": "'8'" } as Record<string, string>}>
         <p>Unsurprisingly, drum production was found to be perhaps the most time-consuming and important element in creating heaviness: the foundation upon which everything else rests. Across all eight producers, careful attention was paid to drum processing, though approaches varied considerably in implementation. From minimalist enhancement to complete reimagining, each philosophy yielded distinct yet equally effective results.</p>
 
-        <h2 id="sample-implementation">Sample Implementation</h2>
+        <h2 id="sample-implementation">Sample implementation</h2>
         <p>All producers except Andrew Scheps added samples to enhance and sculpt their drum sounds, though with remarkably varied methodologies. Interestingly, the number of samples used did not align neatly with the producers' philosophical positions; Bogren, who occupies the middle ground, used four kick samples, while hyperreal adherent Odeholm relied on just one strategically implemented sample. This disconnect suggests that the definition of a production philosophy rests on how samples are integrated within the larger production framework, not on sample usage itself.</p>
         <p>The research demonstrated clear distinctions in approach: some producers like Bogren employed samples as complementary layers that enhanced specific characteristics of the original recordings, while others such as Middleton used samples as complete replacements, crafting an entirely new drum sound that aligned with their sonic vision. Between these extremes, producers like Nordström and Exeter used selective reinforcement by adding samples only where the original recordings needed enhancement.</p>
         <p>This diversity of sampling techniques within both naturalistic and hyperreal camps demonstrates that the boundary between these philosophies manifests in how producers integrate them: whether preserving the performance's original character or engineering a new sonic identity that transcends the acoustic recording.</p>
 
         <div className="mix-comparison-embed" aria-label="Interactive Mix Comparison">
-          <h3>Interactive Mix Comparison</h3>
+          <h3>Interactive mix comparison</h3>
           <p className="embed-intro">Compare kick and snare impact, transient design, and sample use across producers.</p>
           <MixComparisonEmbed note={"Tip: Switch while listening to compare transients."} mixes={[
         { src: "../assets/audio/HiMMP.mp3", name: "HiMMP Team", label: "HiMMP" },
@@ -81,7 +81,7 @@ export function FindingsChapter08() {
       ]} waveformHeights={[69, 40, 59, 50, 46, 67, 62, 84, 62, 85, 76, 72, 90, 78, 73, 92, 78, 65, 92, 80, 92, 70, 92, 66, 88, 69, 81, 73, 69, 86, 68, 92, 83, 77, 89, 76, 62, 60, 74, 92, 51, 79, 59, 46, 79, 53, 78, 72]} />
         </div>
 
-        <h4>Table 8.1: Overview of drum sample use per producer</h4>
+        <h4>Table 8.1: overview of drum sample use per producer</h4>
         <table>
           <thead>
             <tr>
@@ -109,17 +109,17 @@ export function FindingsChapter08() {
           <p>The research documented three distinct approaches to sample integration: replacement, reinforcement, and contextual blending. While replacement provides maximum control, reinforcement maintains the original character while enhancing impact. The most sophisticated approach, contextual blending, involves automated sample amounts across different song sections that creates a balance between natural feel and consistent power.</p>
         </aside>
 
-        <h2 id="kick-drum-the-cornerstone-of-heaviness">Kick Drum: The Cornerstone of Heaviness</h2>
+        <h2 id="kick-drum-the-cornerstone-of-heaviness">Kick drum: the cornerstone of heaviness</h2>
         <p>Apart from Andrew Scheps, every producer in the study employed some form of sample reinforcement on the kick drum, but with significantly different methodologies and intent:</p>
         <ul>
-          <li><strong>Layered Approach:</strong> Jens Bogren employed one of the most complex techniques, using four distinct kick samples layered with the original recording. Each sample served a specific purpose: one for consistency across hits, another for attack definition, a third for "wet" character, and a fourth for what he termed 'obnoxious click' to cut through dense guitar sections. Despite this complexity, Bogren emphasized that these samples complemented rather than replaced the original recording in order to preserve its natural quality while enhancing specific characteristics.</li>
+          <li><strong>Layered Approach:</strong> Jens Bogren employed one of the most complex techniques, using four distinct kick samples layered with the original recording. Each sample served a specific purpose: one for consistency across hits, another for attack definition, a third for "wet" character, and a fourth for what he termed 'obnoxious click' to cut through dense guitar sections. Despite this complexity, Bogren emphasised that these samples complemented rather than replaced the original recording in order to preserve its natural quality while enhancing specific characteristics.</li>
           <li><strong>Frequency-Split Method:</strong> Buster Odeholm applied a frequency-splitting technique<sup id="ref-1"><a href="#endnote-1">1</a></sup>, using a consistent one-shot sample for sub-bass frequencies and basic tone while retaining the original kick for high-frequency detail and variation. 'The human ear can't detect if low frequencies are "robotic"; we just feel them', he explained, justifying the perfect consistency in the low-end range. This hybrid approach ensures both consistent low-end impact and natural performance variation in the attack portion.</li>
-          <li><strong>Contextual Reinforcement:</strong> Mike Exeter took a section-dependent approach by automating the blend between samples and the original kick throughout the song. In dense verses with fast double-kicks, he increased sample presence for definition; in sparse breakdowns, he allowed more of the natural kick to dominate. This context-specific methodology optimized the kick's presence throughout varying arrangements while maintaining a consistent overall character.</li>
+          <li><strong>Contextual Reinforcement:</strong> Mike Exeter took a section-dependent approach by automating the blend between samples and the original kick throughout the song. In dense verses with fast double-kicks, he increased sample presence for definition; in sparse breakdowns, he allowed more of the natural kick to dominate. This context-specific methodology optimised the kick's presence throughout varying arrangements while maintaining a consistent overall character.</li>
         </ul>
         <p>Our research demonstrated that kick drum heaviness derives from two essential qualities:</p>
         <ul>
-          <li><strong>Sub-bass impact<sup id="ref-2"><a href="#endnote-2">2</a></sup>:</strong> The physical sensation of air movement, typically centred around 55-125 Hz.</li>
-          <li><strong>Attack definition<sup id="ref-3"><a href="#endnote-3">3</a></sup> and punch:</strong> The transient clarity that cuts through dense mixes, concentrated in the 3-5 kHz region.</li>
+          <li><strong>Sub-bass impact<sup id="ref-2"><a href="#endnote-2">2</a></sup>:</strong> The physical sensation of air movement, typically centred around 55 to 125 Hz.</li>
+          <li><strong>Attack definition<sup id="ref-3"><a href="#endnote-3">3</a></sup> and punch:</strong> The transient clarity that cuts through dense mixes, concentrated in the 3 to 5 kHz region.</li>
         </ul>
         <p>Each producer balanced these elements differently, but all ensured the kick maintained presence across the frequency spectrum while interacting appropriately with the bass guitar and palm-muted guitars.</p>
 
@@ -128,11 +128,11 @@ export function FindingsChapter08() {
           <p>Modern drum production increasingly focuses on phase relationships between microphones and instruments. While naturalistic producers typically align drum mics at recording for a cohesive kit sound, this ensure that individual hits reinforce one another rather than partially cancelling each other out, which creates a more solid and punchy foundation even before further processing. Hyperreal producers like Odeholm take this further by aligning the kick drum’s transient with bass and guitar at the sample level. In practice, this extends what was once an internal drum-kit concern to the entire low-end meta-instrument: kick, bass, and guitars are engineered to ‘fire’ as a single composite hit rather than as three loosely related events. This microscopic attention to timing creates the “wall of impact” characteristic of modern extreme metal.</p>
         </aside>
 
-        <h2 id="snare-drum-the-aggressive-edge">Snare Drum: The Aggressive Edge</h2>
+        <h2 id="snare-drum-the-aggressive-edge">Snare drum: the aggressive edge</h2>
         <p>The snare treatment showed another spectrum of approaches, with producers balancing natural character against consistency and cut:</p>
         <ul>
           <li><strong>Bogren's 'Snare Smorgasbord':</strong> Jens Bogren applied the same layered philosophy to snare as he did to kick drums, with each sample serving a specific function: a 'natural and ringy' layer for fills, a 'beefy crack' sample for weight, a consistency layer for backbeats, and a transient 'spike' sample for definition in dense sections.</li>
-          <li><strong>Natural Enhancement:</strong> In contrast, Mike Exeter and Andrew Scheps prioritized the original snare character and thus used minimal or no sample reinforcement. They instead applied strategic EQ and compression, along with automation, to maintain presence throughout the mix.</li>
+          <li><strong>Natural Enhancement:</strong> In contrast, Mike Exeter and Andrew Scheps prioritised the original snare character and thus used minimal or no sample reinforcement. They instead applied strategic EQ and compression, along with automation, to maintain presence throughout the mix.</li>
           <li><strong>Complete Replacement:</strong> At the opposite extreme, Josh Middleton opted to replace the original snare entirely to achieve specific tonal qualities that complemented his guitar sound. This approach allowed for precise control over attack, sustain, and tone, which ensured consistency across various dynamic sections.</li>
         </ul>
         <p>The research identified specific challenges in managing snare sonics in extreme metal:</p>
@@ -143,31 +143,31 @@ export function FindingsChapter08() {
         </ul>
         <p>The solutions ranged from frequency-specific compression to enhance attack, strategic automation across song sections, and careful layering of samples to complement rather than replace the original recording.</p>
 
-        <h2 id="toms-and-cymbals-detail-and-dimension">Toms and Cymbals: Detail and Dimension</h2>
+        <h2 id="toms-and-cymbals-detail-and-dimension">Toms and cymbals: detail and dimension</h2>
         <p>While kick and snare received the most attention, tom and cymbal treatment offered insights about how producers approached the overall drum presentation:</p>
         <ul>
           <li><strong>Tom Replacement vs. Reinforcement:</strong> Three distinct approaches were observed for tom treatment. Middleton and Exeter chose complete replacement, using programmed MIDI and samples to achieve consistent tone and impact. Nordström took a reinforcement approach by adding samples beneath the original performances to enhance detail without sacrificing character. The remaining producers employed varying degrees of augmentation while retaining the original recordings as the primary source.</li>
-          <li><strong>Cymbal Space and Control:</strong> Cymbals were generally not sample-reinforced or replaced, but producers differed in spatial treatment. Scheps positioned cymbals in a wide stereo field with natural decay. In contrast, Odeholm tightly controlled cymbal resonance through gating<sup id="ref-4"><a href="#endnote-4">4</a></sup> and aggressive EQ to prevent wash from obscuring other elements. These opposing approaches reflect broader philosophical differences: naturalistic production values space and dimension, while hyperreal approaches prioritize control and impact.</li>
+          <li><strong>Cymbal Space and Control:</strong> Cymbals were generally not sample-reinforced or replaced, but producers differed in spatial treatment. Scheps positioned cymbals in a wide stereo field with natural decay. In contrast, Odeholm tightly controlled cymbal resonance through gating<sup id="ref-4"><a href="#endnote-4">4</a></sup> and aggressive EQ to prevent wash from obscuring other elements. These opposing approaches reflect broader philosophical differences: naturalistic production values space and dimension, while hyperreal approaches prioritise control and impact.</li>
         </ul>
 
-        <h2 id="dynamic-processing-strategies">Dynamic Processing Strategies</h2>
+        <h2 id="dynamic-processing-strategies">Dynamic processing strategies</h2>
         <p>Beyond sample reinforcement, the research documented sophisticated dynamic processing techniques that impacted perceived heaviness:</p>
         <ul>
-          <li><strong>Transient Design:</strong> Several producers applied transient designers to customize the attack and sustain characteristics of drum elements independently. Middleton described using transient designers on toms to increase sustain while controlling the initial attack, which allowed them to resonate more fully in sparse sections. Getgood took this approach further by automating transient designer settings throughout different parts of the song, decreasing attack on isolated hits while increasing it during fast fills for a clearer sound.</li>
+          <li><strong>Transient Design:</strong> Several producers applied transient designers to customise the attack and sustain characteristics of drum elements independently. Middleton described using transient designers on toms to increase sustain while controlling the initial attack, which allowed them to resonate more fully in sparse sections. Getgood took this approach further by automating transient designer settings throughout different parts of the song, decreasing attack on isolated hits while increasing it during fast fills for a clearer sound.</li>
           <li><strong>Contextual Automation:</strong> Some producers frequently used automation as a valuable tool, though applied to varying extents. Most producers automated at least some drum elements to address specific arrangement challenges. Exeter's approach was particularly noteworthy: he made fine-grained adjustments to drum processing during different song sections to ensure optimal presence regardless of arrangement density. As he explained, 'These separate decisions make no sense in solo', referring to how drastically different processing might be applied to identical drum hits depending on their musical context.</li>
           <li><strong>Parallel Processing:</strong> Many producers employed parallel compression<sup id="ref-5"><a href="#endnote-5">5</a></sup> on drums by blending heavily compressed versions with the original signals to maintain both impact and natural dynamics. Scheps relied heavily on parallel processing rather than multiband compression, believing it preserved more of the drums' natural phase relationships while still providing the necessary control.</li>
         </ul>
 
-        <h2 id="spatial-treatment-and-cohesion">Spatial Treatment and Cohesion</h2>
+        <h2 id="spatial-treatment-and-cohesion">Spatial treatment and cohesion</h2>
         <p>The final dimension of drum production involved creating appropriate spatial characteristics to support the overall mix approach:</p>
         <ul>
           <li><strong>Room Sound Implementation:</strong> Approaches to drum ambience fell along the natural-hyperreal spectrum. Scheps and Bogren employed room mics and reverb<sup id="ref-6"><a href="#endnote-6">6</a></sup> to create a three-dimensional drum sound with natural depth. Odeholm and Getgood favoured extremely controlled, minimal ambience with precisely tailored reverb processors only on specific elements. Between these extremes, Middleton and Otero used short, tight room simulations to add dimension without sacrificing impact.</li>
-          <li><strong>Kit Cohesion:</strong> Regardless of sample usage, all producers emphasized the importance of the drum kit functioning as a unified instrument. Bogren used up to four different reverbs on drums, each tailored to specific elements but sharing some common space to create cohesion. Odeholm, despite heavy sample usage, ensured consistent transient characteristics across all drum elements to maintain the impression of a single performer.</li>
+          <li><strong>Kit Cohesion:</strong> Regardless of sample usage, all producers emphasised the importance of the drum kit functioning as a unified instrument. Bogren used up to four different reverbs on drums, each tailored to specific elements but sharing some common space to create cohesion. Odeholm, despite heavy sample usage, ensured consistent transient characteristics across all drum elements to maintain the impression of a single performer.</li>
         </ul>
         <p>Achieving heavy drums involves balancing seemingly contradictory goals: maintaining both clarity and power, preserving character while ensuring consistency, and creating space without sacrificing impact. The most successful approaches resolved these tensions through the careful application of technology in service of musical intent rather than technical perfection for its own sake.</p>
 
         <div className="mix-comparison-embed" aria-label="Interactive Drum Stem Comparison">
-          <h3>Isolated Drum Stems Comparison</h3>
+          <h3>Isolated drum stems comparison</h3>
           <p className="embed-intro">Compare isolated drum processing across producers to hear sample reinforcement, transient design, and spatial treatment in isolation.</p>
           <MixComparisonEmbed note={"Tip: Listen for differences in kick attack, snare tone, and room ambience."} mixes={[
         { src: "../assets/audio/stems/drums/himmp.mp3", name: "HiMMP Team", label: "HiMMP" },
@@ -216,11 +216,11 @@ export function FindingsChapter08() {
         </aside>
         <aside className="sidebar-box">
           <strong>Call to Action 2</strong>
-          <p><a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">Download the isolated drum multi-tracks from our research archive</a> and experiment with different degrees of sample reinforcement. Start with minimal augmentation, then gradually increase sample presence until you find the optimal balance for your taste. After that, add the remaining instruments to experience how the entire arrangement influences the drum production and vice versa.</p>
+          <p><a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">Download the isolated drum multitracks from our research archive</a> and experiment with different degrees of sample reinforcement. Start with minimal augmentation, then gradually increase sample presence until you find the optimal balance for your taste. After that, add the remaining instruments to experience how the entire arrangement influences the drum production and vice versa.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <h3>Key Heuristics</h3>
+          <h3>Key heuristics</h3>
           <ul>
             <li>Build kick heaviness from the combination of sub-bass weight and attack definition; one without the other rarely feels convincingly heavy.</li>
             <li>Decide whether samples will replace, reinforce, or subtly stabilise the live kit, and keep that role consistent across the song.</li>
@@ -248,20 +248,20 @@ export function FindingsChapter08() {
         </aside>
         <div className="chapter-resources">
           <div className="container">
-            <h3>Explore the Research</h3>
+            <h3>Explore the research</h3>
             <div className="resource-buttons">
-              <a href="../audio.html" className="resource-button">Listen to Audio Examples</a>
-              <a href="../videos.html" className="resource-button">Watch Producer Videos</a>
-              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download Full Dataset</a>
-              <a href="../findings.html" className="resource-button">All Chapters</a>
+              <a href="../audio.html" className="resource-button">Listen to audio examples</a>
+              <a href="../videos.html" className="resource-button">Watch producer videos</a>
+              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download full dataset</a>
+              <a href="../findings.html" className="resource-button">All chapters</a>
             </div>
           </div>
         </div>
 
         <nav className="chapter-nav">
-          <a className="prev-chapter" href="./07-meta-instrument.html">← Prev: Ch. 7 The "Meta‑Instrument"</a>
+          <a className="prev-chapter" href="./07-meta-instrument.html">← Prev: Ch. 7 The "meta‑instrument"</a>
           <a className="all-chapters" href="../findings.html">Return to All Findings</a>
-          <a className="next-chapter" href="./09-guitars-bass.html">Next: Ch. 9 Guitar &amp; Bass Engineering →</a>
+          <a className="next-chapter" href="./09-guitars-bass.html">Next: Ch. 9 Guitar &amp; bass engineering →</a>
         </nav>
       </div>
     </section>

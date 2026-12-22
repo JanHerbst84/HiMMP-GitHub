@@ -23,9 +23,9 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter01Headings: FindingsChapterHeading[] = [
-  { id: "from-primitive-beginnings-to-hyperreal-production", text: "From Primitive Beginnings to Hyperreal Production" },
-  { id: "the-great-debate-natural-vs-hyperreal", text: "The Great Debate: Natural vs. Hyperreal" },
-  { id: "the-technical-divide-a-quick-look", text: "The Technical Divide: A Quick Look" }
+  { id: "from-primitive-beginnings-to-hyperreal-production", text: "From primitive beginnings to hyperreal production" },
+  { id: "the-great-debate-natural-vs-hyperreal", text: "The great debate: natural vs. hyperreal" },
+  { id: "the-technical-divide-a-quick-look", text: "The technical divide: a quick look" }
 ];
 
 export function FindingsChapter01() {
@@ -35,14 +35,14 @@ export function FindingsChapter01() {
       <div className="hero-overlay"></div>
       <div className="container">
         <div className="hero-content">
-          <h1 className="hero-title">Chapter 1: The Pursuit of Heaviness</h1>
+          <h1 className="hero-title">Chapter 1: The pursuit of heaviness</h1>
           <p className="hero-text">How metal’s core aesthetic evolved, and why production philosophies diverge.</p>
         </div>
       </div>
     </section>
     <div className="chapter-section-nav">
       <div className="container">
-        <h3>Navigate Chapters</h3>
+        <h3>Navigate chapters</h3>
         <div className="chapter-nav-buttons">
           <a href="./01-introduction.html" className="chapter-nav-button active">Ch. 1</a>
           <a href="./02-producers.html" className="chapter-nav-button">Ch. 2</a>
@@ -64,41 +64,41 @@ export function FindingsChapter01() {
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'1'" } as Record<string, string>}>
         <p>Metal music appeared over fifty years ago with one element at its core: heaviness. From the doomy beginnings of Black Sabbath to the technical precision of modern extreme metal, the genre has developed considerably. But despite metal's diversification into countless subgenres, the pursuit of heaviness has remained a consistent thread throughout its history, linked to advancements in technology and engineering practices.</p>
-        <p>The research project 'Heaviness in Metal Music Production' (HiMMP)<sup id="ref-1"><a href="#endnote-1">1</a></sup> is the first controlled analysis of how leading metal producers conceptualize and create heaviness. By engaging eight world-class producers to mix identical source material, our study isolated the production variables in ways previous research could not. We did not observe a single "correct" approach to heavy production but two philosophical frameworks that represent idealized poles on a continuum, each with its own technical implementation and conceptual foundation. Participating producers occupied various points along this spectrum, with some leaning more toward one philosophical approach while incorporating elements of the other.</p>
+        <p>The research project 'Heaviness in Metal Music Production' (HiMMP)<sup id="ref-1"><a href="#endnote-1">1</a></sup> is the first controlled analysis of how leading metal producers conceptualise and create heaviness. By engaging eight producers to mix identical source material, our study isolated the production variables in ways previous research could not. We did not observe a single "correct" approach to heavy production but two philosophical frameworks that represent idealised poles on a continuum, each with its own technical implementation and conceptual foundation. Participating producers occupied various points along this spectrum, with some leaning more toward one philosophical approach while incorporating elements of the other.</p>
 
-        <h2 id="from-primitive-beginnings-to-hyperreal-production">From Primitive Beginnings to Hyperreal Production</h2>
-        <p>The contrast between early metal production and contemporary practices is striking. Black Sabbath's self-titled debut album (1970) was recorded in a single day with minimal equipment. The session relied on only a 4-track tape machine and a basic microphone setup, with virtually no post-processing. Yet this record, with its massive guitar and bass wall of sound, defined the sonic foundation of metal, combining powerful sounds and controlled performances with thick distortion<sup id="ref-2"><a href="#endnote-2">2</a></sup> that made it sound exceptionally heavy for its time.</p>
+        <h2 id="from-primitive-beginnings-to-hyperreal-production">From primitive beginnings to hyperreal production</h2>
+        <p>The contrast between early metal music production and contemporary practices is striking. Black Sabbath's self-titled debut album (1970) was recorded in a single day with minimal equipment. The session relied on only a 4-track tape machine and a basic microphone setup, with virtually no post-processing. Yet this record, with its massive guitar and bass wall of sound, defined the sonic foundation of metal, combining powerful sounds and controlled performances with thick distortion<sup id="ref-2"><a href="#endnote-2">2</a></sup> that made it sound exceptionally heavy for its time.</p>
         <p>Before Black Sabbath's breakthrough, the term "heavy" was mainly used to describe isolated moments in songs, what journalist Ian Christe calls "a bridge between melodies that tried to resolve conflicting emotions".<sup id="ref-3"><a href="#endnote-3">3</a></sup> Sabbath transformed heaviness into a sustained aesthetic that defined entire compositions. This fundamental shift established metal and heaviness as its defining quality, one that continues to develop across generations of producers, musicians, and listeners.</p>
         <p>Fifty years later, metal production has developed significantly. Contemporary metal recordings often involve extensive pre-production and separate tracking of instruments. The recording is followed by meticulous editing, sample reinforcement, and sophisticated processing chains.<sup id="ref-4"><a href="#endnote-4">4</a></sup> Modern productions regularly exceed 50 to 100 tracks per song, with some productions even using hundreds of layers to create a hyperreal sonic experience that transcends what's physically possible in live performance.</p>
-        <p>This development reflects metal's unique relationship with technology. As producer Russ Russell notes, 'A lot of metal has been born directly from breakthroughs in technology, and a lot of the technology has been inspired by the developments in heavy metal'.<sup id="ref-5"><a href="#endnote-5">5</a></sup> Unlike many genres that prioritize capturing natural performances, metal has embraced technological advancement as a means to enhance heaviness: the genre's defining quality.</p>
+        <p>This development reflects metal's unique relationship with technology. As producer Russ Russell notes, 'A lot of metal has been born directly from breakthroughs in technology, and a lot of the technology has been inspired by the developments in heavy metal'.<sup id="ref-5"><a href="#endnote-5">5</a></sup> Unlike many genres that prioritise capturing natural performances, metal has embraced technological advancement as a means to enhance heaviness: the genre's defining quality.</p>
 
-        <h2 id="the-great-debate-natural-vs-hyperreal">The Great Debate: Natural vs. Hyperreal</h2>
-        <p>The eight producers featured in this research occupy different positions on a philosophical spectrum (Figure&nbsp;1.1). At one end stands the <em><strong>"Naturalistic School"</strong></em>, championed by veterans like Mike Exeter and Fredrik Nordström, which prioritizes expressive performance capture, dynamic preservation, and organic interaction between musicians. At the opposite end, the <em><strong>"Hyperreal School"</strong></em>, exemplified by younger generation producers like Buster Odeholm and Adam "Nolly" Getgood, employs precise editing, phase alignment<sup id="ref-6"><a href="#endnote-6">6</a></sup>, and other sophisticated processing to create heaviness that exceeds what performers could physically produce.</p>
+        <h2 id="the-great-debate-natural-vs-hyperreal">The great debate: natural vs. hyperreal</h2>
+        <p>The eight producers featured in this research occupy different positions on a philosophical spectrum (Figure&nbsp;1.1). At one end stands the <em><strong>naturalistic approach</strong></em>, championed by veterans like Mike Exeter and Fredrik Nordström, which prioritises expressive performance capture, dynamic preservation, and organic interaction between musicians. At the opposite end, the <em><strong>hyperreal approach</strong></em>, exemplified by younger generation producers like Buster Odeholm and Adam "Nolly" Getgood, employs precise editing, phase alignment<sup id="ref-6"><a href="#endnote-6">6</a></sup>, and other sophisticated processing to create heaviness that exceeds what performers could physically produce.</p>
 
         <div className="figure figure-numbered">
           <ChapterFigure src="Figures/Fig1.1_Spectrum.png" alt="Spectrum of production philosophies from naturalistic to hyperreal" />
-          <div className="figure-caption">The spectrum of production philosophies represented in the study, from naturalistic approaches prioritizing human feel to hyperreal techniques emphasizing maximum sonic impact.</div>
+          <div className="figure-caption">The spectrum of production philosophies represented in the study, from naturalistic approaches prioritising human feel to hyperreal techniques emphasising maximum sonic impact.</div>
         </div>
 
-        <p>This divide is more than just personal preference or technical approach; it reflects fundamentally different conceptions of what creates the most effective heaviness in metal. These philosophies both acknowledge the centrality of heaviness while approaching its realization through contrasting means.</p>
+        <p>This divide is more than just personal preference or technical approach; it reflects fundamentally different conceptions of what creates the most effective heaviness in metal. These philosophies both acknowledge the centrality of heaviness while approaching its realisation through contrasting means.</p>
         <p>Think of it this way: The naturalistic approach is like filming a documentary that captures real performances with subtle enhancements, while the hyperreal approach is more like creating a CGI film that constructs a perfectly engineered experience that could not exist in the real world.</p>
 
-        <h2 id="the-technical-divide-a-quick-look">The Technical Divide: A Quick Look</h2>
-        <p>While this guide will explore these approaches in detail, their core technical distinctions can be summarised as follows:</p>
-        <p><strong>Naturalistic School:</strong></p>
+        <h2 id="the-technical-divide-a-quick-look">The technical divide: a quick look</h2>
+        <p>While <em>Heaviness in Metal Music Production: A Practical Guide</em> will explore these approaches in detail, their core technical distinctions can be summarised as follows:</p>
+        <p><strong>Naturalistic approach:</strong></p>
         <ul>
           <li><strong>Preserve the performance:</strong> Captures organic musicianship through selective enhancement and automation, trusting that strong compositions and human feel drive heaviness more than production technique.</li>
           <li><strong>Three-dimensional space:</strong> Positions instruments distinctly in frequency and spatial domains, creating an immersive "band in a room" impression with preserved dynamic range between sections.</li>
           <li><strong>Minimal intervention, maximum impact:</strong> Uses restraint across signal chains and editing, believing that heaviness resides primarily in composition and performance rather than production tricks.</li>
         </ul>
-        <p><strong>Hyperreal School:</strong></p>
+        <p><strong>Hyperreal approach:</strong></p>
         <ul>
           <li><strong>Engineer the impossible:</strong> Achieves tightness beyond human capability through sample-level editing, phase alignment, and complete sound redesign—creating sonic events that transcend acoustic reality.</li>
-          <li><strong>Unified wall of sound:</strong> Treats kick, bass, and guitars as a single meta-instrument through frequency overlap, synchronized dynamics, and layered processing—delivering consistent impact regardless of performance complexity.</li>
+          <li><strong>Unified wall of sound:</strong> Treats kick, bass, and guitars as a single meta-instrument through frequency overlap, synchronised dynamics, and layered processing—delivering consistent impact regardless of performance complexity.</li>
           <li><strong>Precision as creative tool:</strong> Employs sophisticated processing templates, split-band techniques, and multiband control to construct a distinctive sonic brand that serves compositional clarity in extreme musical complexity.</li>
         </ul>
 
-        <p>This guide examines how today's leading producers manage this fundamental quality that defines the genre and offers ideas for engineers and producers to work on their craft.</p>
+        <p>The practical guide examines how today's leading producers manage this fundamental quality that defines the genre and offers ideas for engineers and producers to work on their craft.</p>
 
         <blockquote className="pull-quote">
           <div className="pull-quote-content">
@@ -122,16 +122,16 @@ export function FindingsChapter01() {
 
         <aside className="sidebar-box">
           <strong>Call to Action</strong>
-          <p>As you explore this guide, consider your own relationship with heaviness in metal. Which productions do you find most effective, and why? The techniques and philosophies shared here are less intended as prescriptive rules but pathways to understanding how professional producers approach this fundamental quality. Apply these insights to your next listening session or production to deepen your appreciation of metal's defining characteristic.</p>
+          <p>As you explore the practical guide, consider your own relationship with heaviness in metal. Which productions do you find most effective, and why? The techniques and philosophies shared here are less intended as prescriptive rules but pathways to understanding how professional producers approach this fundamental quality. Apply these insights to your next listening session or production to deepen your appreciation of metal's defining characteristic.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <h3>Key Heuristics</h3>
+          <h3>Key heuristics</h3>
           <ul>
             <li>Treat heaviness as a historically living target: what sounded extreme in 1970 will read differently to audiences raised on contemporary metal.</li>
             <li>Hear heaviness as a combination of composition, performance, and production, rather than something the mix can "fix" in isolation.</li>
             <li>Make your own reference map of heaviness across eras and subgenres, so you know which kinds of heaviness you are actually chasing.</li>
-            <li>Be explicit about your production philosophy from the outset (more Naturalistic vs more Hyperreal), so individual decisions are guided by a coherent aim.</li>
+            <li>Be explicit about your production philosophy from the outset (more naturalistic vs more hyperreal), so individual decisions are guided by a coherent aim.</li>
           </ul>
         </aside>
 
@@ -154,20 +154,20 @@ export function FindingsChapter01() {
 
         <div className="chapter-resources">
           <div className="container">
-            <h3>Explore the Research</h3>
+            <h3>Explore the research</h3>
             <div className="resource-buttons">
-              <a href="../audio.html" className="resource-button">Listen to Audio Examples</a>
-              <a href="../videos.html" className="resource-button">Watch Producer Videos</a>
-              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download Full Dataset</a>
-              <a href="../findings.html" className="resource-button">All Chapters</a>
+              <a href="../audio.html" className="resource-button">Listen to audio examples</a>
+              <a href="../videos.html" className="resource-button">Watch producer videos</a>
+              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download full dataset</a>
+              <a href="../findings.html" className="resource-button">All chapters</a>
             </div>
           </div>
         </div>
 
         <nav className="chapter-nav">
-          <a className="prev-chapter" href="../findings.html">← All Findings</a>
+          <a className="prev-chapter" href="../findings.html">← All findings</a>
           <a className="all-chapters" href="../findings.html">Return to All Findings</a>
-          <a className="next-chapter" href="./02-producers.html">Next: Ch. 2 The Masters of Metal →</a>
+          <a className="next-chapter" href="./02-producers.html">Next: Ch. 2 The masters of metal →</a>
         </nav>
       </div>
     </section>

@@ -127,10 +127,10 @@ export function PublicationsPage() {
         <div className="hero-overlay"></div>
         <div className="container">
           <div className="hero-content">
-            <h1 className="hero-title">Publications, Articles &amp; Resources</h1>
+            <h1 className="hero-title">Publications, articles &amp; resources</h1>
             <p className="hero-text">
               Below you will find an extensive list of project outputs alongside previously
-              published works and articles from the lead HiMMP researchers. For academic inquiries about a specific publication, please <a href="contact.html" style={{ color: "white", textDecoration: "underline" }}><b>get in touch</b></a>.
+              published works and articles from the lead HiMMP researchers. For academic enquiries about a specific publication, please <a href="contact.html" style={{ color: "white", textDecoration: "underline" }}><b>get in touch</b></a>.
             </p>
           </div>
         </div>

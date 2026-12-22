@@ -23,8 +23,8 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter02Headings: FindingsChapterHeading[] = [
-  { id: "generational-perspectives", text: "Generational Perspectives" },
-  { id: "geographic-production-schools", text: "Geographic Production Schools" },
+  { id: "generational-perspectives", text: "Generational perspectives" },
+  { id: "geographic-production-schools", text: "Geographic production schools" },
   { id: "jens-bogren-b-1979", text: "Jens Bogren (b. 1979)" },
   { id: "mike-exeter-b-1967", text: "Mike Exeter (b. 1967)" },
   { id: "adam-nolly-getgood-b-1987", text: "Adam \"Nolly\" Getgood (b. 1987)" },
@@ -33,7 +33,7 @@ export const FindingsChapter02Headings: FindingsChapterHeading[] = [
   { id: "buster-odeholm-b-1992", text: "Buster Odeholm (b. 1992)" },
   { id: "dave-otero-b-1981", text: "Dave Otero (b. 1981)" },
   { id: "andrew-scheps-b-1969", text: "Andrew Scheps (b. 1969)" },
-  { id: "producer-resources", text: "Producer Resources" }
+  { id: "producer-resources", text: "Producer resources" }
 ];
 
 export function FindingsChapter02() {
@@ -43,14 +43,14 @@ export function FindingsChapter02() {
       <div className="hero-overlay"></div>
       <div className="container">
         <div className="hero-content">
-          <h1 className="hero-title">Chapter 2: The Masters of Metal</h1>
-          <p className="hero-text">Eight world‑class producers, three generations, one pursuit: heaviness.</p>
+          <h1 className="hero-title">Chapter 2: The masters of metal</h1>
+          <p className="hero-text">Eight leading metal producers, three generations, one pursuit: heaviness.</p>
         </div>
       </div>
     </section>
     <div className="chapter-section-nav">
       <div className="container">
-        <h3>Navigate Chapters</h3>
+        <h3>Navigate chapters</h3>
         <div className="chapter-nav-buttons">
           <a href="./01-introduction.html" className="chapter-nav-button">Ch. 1</a>
           <a href="./02-producers.html" className="chapter-nav-button active">Ch. 2</a>
@@ -71,16 +71,16 @@ export function FindingsChapter02() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'2'" } as Record<string, string>}>
-        <p>This chapter introduces the eight world-class producers whose collective work forms the empirical backbone of the HiMMP research and validates the Naturalistic/Hyperreal spectrum discussed in Chapter 1. Their experience spans over three decades of metal, from its foundational sounds to its most technically advanced modern expressions (Figure 2.1).</p>
+        <p>This chapter introduces the eight producers whose collective work forms the empirical backbone of the HiMMP research and validates the naturalistic/hyperreal spectrum discussed in Chapter 1. Their experience spans over three decades of metal, from its foundational sounds to its most technically advanced modern expressions (Figure 2.1).</p>
 
         <div className="figure figure-numbered">
           <ChapterFigure src="Figures/Fig2.1_Timeline.png" alt="Timeline showing three generations of producer experience across the metal genre" />
-          <div className="figure-caption">Timeline of metal production expertise.</div>
+          <div className="figure-caption">Timeline of metal music production expertise.</div>
         </div>
 
         <p>To understand the philosophies of the producers profiled below, it is helpful to first recognise the generational and geographic trends influencing their work:</p>
 
-        <h2 id="generational-perspectives">Generational Perspectives</h2>
+        <h2 id="generational-perspectives">Generational perspectives</h2>
         <p>The producers span three generations, a diversity that provides valuable insight into how production approaches have developed alongside the genre itself:</p>
         <ul>
           <li><strong>Veterans (late 1960s):</strong> Exeter, Nordström, Scheps. Tending towards performance capture and established analogue workflows.</li>
@@ -88,12 +88,12 @@ export function FindingsChapter02() {
           <li><strong>Newer Visionaries (late 1980s/early 1990s):</strong> Middleton, Getgood, Odeholm. Embracing 'in-the-box' technical innovation and creating hyperreal sonic landscapes.</li>
         </ul>
 
-        <h2 id="geographic-production-schools">Geographic Production Schools</h2>
-        <p>These producers also represent distinct regional traditions, characteristics that subtly influence their approaches despite increasing global standardization:</p>
+        <h2 id="geographic-production-schools">Geographic production schools</h2>
+        <p>These producers also represent distinct regional traditions, characteristics that subtly influence their approaches despite increasing global standardisation:</p>
         <ul>
-          <li><strong>The British School (Exeter, Getgood, Middleton):</strong> Roots in traditional heavy metal and hard rock.</li>
-          <li><strong>The Swedish Approach (Bogren, Nordström, Odeholm):</strong> Shaped by the Gothenburg sound and melodic death metal innovations.</li>
-          <li><strong>The American Perspective (Otero, Scheps):</strong> Influenced by thrash metal and more commercial production values.</li>
+          <li><strong>The British school (Exeter, Getgood, Middleton):</strong> Roots in traditional heavy metal and hard rock.</li>
+          <li><strong>The Swedish approach (Bogren, Nordström, Odeholm):</strong> Shaped by the Gothenburg sound and melodic death metal innovations.</li>
+          <li><strong>The American perspective (Otero, Scheps):</strong> Influenced by thrash metal and more commercial production values.</li>
         </ul>
 
         <h2 id="jens-bogren-b-1979">Jens Bogren (b. 1979)</h2>
@@ -102,7 +102,7 @@ export function FindingsChapter02() {
           <div className="figure-caption">Jens Bogren</div>
         </div>
         <p>Jens Bogren is one of metal's most sought-after producers, with over 700 professional credits to his name. The founder of Sweden's <a href="https://www.fascinationstreet.se/" target="_blank" rel="noopener noreferrer">Fascination Street Studios</a>, Bogren has shaped the sound of modern metal through his work with a wide range of bands, including Opeth, Arch Enemy, At the Gates, Dimmu Borgir, and Amon Amarth. His notable productions include Opeth's <em>Ghost Reveries</em> (2005) and <em>Watershed</em> (2008), Amon Amarth's <em>Twilight of the Thunder God</em> (2008), and Kreator's <em>Phantom Antichrist</em> (2012).</p>
-        <p>Bogren's production philosophy centres on crafting a distinct sound for each band that aligns with their musical identity. While striving to maintain authenticity through minimal editing, he emphasizes expression and emotion above technical perfection. His technical approach balances digital precision with selective analogue hardware, particularly for bass and vocals.</p>
+        <p>Bogren's production philosophy centres on crafting a distinct sound for each band that aligns with their musical identity. While striving to maintain authenticity through minimal editing, he emphasises expression and emotion above technical perfection. His technical approach balances digital precision with selective analogue hardware, particularly for bass and vocals.</p>
         <p>Bogren occupies a distinctive position in our philosophical spectrum because he uniquely bridges naturalistic and hyperreal approaches with a scientifically informed and context-specific methodology that adapts to each project's needs.</p>
 
         <h2 id="mike-exeter-b-1967">Mike Exeter (b. 1967)</h2>
@@ -111,7 +111,7 @@ export function FindingsChapter02() {
           <div className="figure-caption">Mike Exeter</div>
         </div>
         <p>Mike Exeter represents the traditional school of metal production, shaped through his extensive work with genre pioneers Black Sabbath and Judas Priest. After beginning his career as a rock producer with black metal band Cradle of Filth in the late 1990s, Exeter formed a long-lasting relationship with Tony Iommi and Black Sabbath and contributed to their Grammy-nominated album <em>13</em> (2013). His credits also include Heaven and Hell's <em>The Devil You Know</em> (2009) as well as Judas Priest's <em>Redeemer of Souls</em> (2014) and <em>Firepower</em> (2018).</p>
-        <p>Exeter's engineering and production philosophy embodies the naturalistic approach that prioritizes the artist's vision over technological innovation. He focuses on arrangement, automation, and capturing the band's energy through collective songwriting and live recording techniques. While he has gradually embraced digital audio workstations, Exeter maintains that capturing sound at its source remains paramount, with technology serving as a tool for enhancing musical expression rather than replacing it.</p>
+        <p>Exeter's engineering and production philosophy embodies the naturalistic approach that prioritises the artist's vision over technological innovation. He focuses on arrangement, automation, and capturing the band's energy through collective songwriting and live recording techniques. While he has gradually embraced digital audio workstations, Exeter maintains that capturing sound at its source remains paramount, with technology serving as a tool for enhancing musical expression rather than replacing it.</p>
         <p>His approach to heaviness relies on preserving the human element in performance. He uses automation to enhance rather than correct and maintains dynamic range in a genre that increasingly sacrifices it for sheer loudness. Exeter is perhaps the most traditionally-minded producer in our study, yet his results demonstrate that naturalistic approaches can be highly effective in creating authentic heaviness. More information about his work can be found at <a href="https://www.mikeexeter.com/" target="_blank" rel="noopener noreferrer">mikeexeter.com</a>.</p>
 
         <h2 id="adam-nolly-getgood-b-1987">Adam "Nolly" Getgood (b. 1987)</h2>
@@ -120,8 +120,8 @@ export function FindingsChapter02() {
           <div className="figure-caption">Adam "Nolly" Getgood</div>
         </div>
         <p>Adam Getgood represents the new generation of metal producers who balance musical sensibility with technical innovation. Originally known as the bassist for progressive metal pioneers Periphery, Getgood co-produced several of their albums, including the Grammy-nominated <em>Periphery III: Select Difficulty</em> (2016). His production credits extend to influential progressive and technical metal acts, including Animals as Leaders' <em>The Joy of Motion</em> (2014), Devin Townsend Project's <em>Transcendence</em> (2016), and Architects' <em>Holy Hell</em> (2018).</p>
-        <p>Working entirely in the box, Getgood harnesses digital technology while maintaining a performance-oriented approach. His production philosophy is artist-centred; he focuses on supporting bands in realizing their vision rather than imposing his own sonic signature. This balanced approach places him in the hyperreal camp technically but with a musicality that transcends pure technical perfection.</p>
-        <p>Getgood's approach to heaviness often builds on the "meta-instrument" concept (<a href="./07-meta-instrument.html">see Chapter 7</a>) used to create a cohesive sonic entity where the guitars and bass work with the drums as a unified force rather than competing elements. His background as a bassist gives him unique insight into low-end management which is a central component of modern heavy production. He is also the co-founder of <a href="https://ggd.co/pages/about-us" target="_blank" rel="noopener noreferrer">GetGood Drums</a>, a company specializing in sample libraries for metal production.</p>
+        <p>Working entirely in the box, Getgood harnesses digital technology while maintaining a performance-oriented approach. His production philosophy is artist-centred; he focuses on supporting bands in realising their vision rather than imposing his own sonic signature. This balanced approach places him in the hyperreal camp technically but with a musicality that transcends pure technical perfection.</p>
+        <p>Getgood's approach to heaviness often builds on the "meta-instrument" concept (<a href="./07-meta-instrument.html">see Chapter 7</a>) used to create a cohesive sonic entity where the guitars and bass work with the drums as a unified force rather than competing elements. His background as a bassist gives him unique insight into low-end management which is a central component of modern heavy production. He is also the co-founder of <a href="https://ggd.co/pages/about-us" target="_blank" rel="noopener noreferrer">GetGood Drums</a>, a company specialising in sample libraries for metal production.</p>
 
         <h2 id="josh-middleton-b-1985">Josh Middleton (b. 1985)</h2>
         <div className="figure portrait">
@@ -130,7 +130,7 @@ export function FindingsChapter02() {
         </div>
         <p>Josh Middleton represents the musician-producer perspective in our study. Best known as the founding guitarist/vocalist of British thrash metal band Sylosis and former lead guitarist for Architects, Middleton's production credits include Sylosis' <em>Cycle of Suffering</em> (2020) and <em>A Sign of Things to Come</em> (2023), as well as co-production on Architects' <em>Holy Hell</em> (2018) and <em>For Those That Wish to Exist</em> (2021).</p>
         <p>As a relatively recent entrant to the world of professional production, Middleton works predominantly in the box. His approach to metal production reflects his background as a guitarist, with particular attention to guitar tone. His modern production methodology includes a strong preference for pre-made drum samples, often completely replacing recorded drum shells to align with his aesthetic vision.</p>
-        <p>Middleton takes an unconventional approach to engineering, openly prioritizing visual audio tools within digital audio workstations over traditional techniques. This visual approach to tonal shaping and frequency balancing reflects the newer generation's comfort with digital interfaces as primary production tools rather than mere recording platforms.</p>
+        <p>Middleton takes an unconventional approach to engineering, openly prioritising visual audio tools within digital audio workstations over traditional techniques. This visual approach to tonal shaping and frequency balancing reflects the newer generation's comfort with digital interfaces as primary production tools rather than mere recording platforms.</p>
         <p>In our philosophical spectrum, Middleton leans toward hyperreal production techniques while maintaining a performer's sensibility about what creates an emotional impact in metal music. His dual perspective as both performer and producer provides valuable insight into how production choices affect the listener's experience of heaviness. Learn more about his work at <a href="https://www.joshmiddleton.com/" target="_blank" rel="noopener noreferrer">joshmiddleton.com</a>.</p>
 
         <h2 id="fredrik-nordstrm-b-1967">Fredrik Nordström (b. 1967)</h2>
@@ -139,8 +139,8 @@ export function FindingsChapter02() {
           <div className="figure-caption">Fredrik Nordström</div>
         </div>
         <p>Fredrik Nordström is one of the most influential figures in the development of Scandinavian metal production. As the founder of <a href="http://www.studiofredman.com/" target="_blank" rel="noopener noreferrer">Studio Fredman</a> in Gothenburg, Nordström played a pivotal role in shaping the "Gothenburg Sound" that defined Swedish melodic death metal. His production credits include genre-defining works with In Flames, At the Gates, Dark Tranquility, and Arch Enemy, as well as significant releases from bands like HammerFall, Dimmu Borgir, and Opeth's acclaimed <em>Blackwater Park</em> (2001).</p>
-        <p>Nordström's production philosophy rests on two key principles: supporting the band's vision rather than imposing his own sonic signature and adhering to a "less is more" approach to processing. While his background in pop music inevitably influenced Swedish melodic death metal's accessibility, he prioritizes capturing each band's unique personality. Despite working in the box, his production style largely replicates his earlier analogue workflow by using only essential plugins and favouring minimal processing.</p>
-        <p>Nordström leans more towards the naturalistic school in our study. He prioritizes performance capture over technical manipulation, yet his innovations have paradoxically enabled some of the techniques now employed in hyperreal production approaches.</p>
+        <p>Nordström's production philosophy rests on two key principles: supporting the band's vision rather than imposing his own sonic signature and adhering to a "less is more" approach to processing. While his background in pop music inevitably influenced Swedish melodic death metal's accessibility, he prioritises capturing each band's unique personality. Despite working in the box, his production style largely replicates his earlier analogue workflow by using only essential plugins and favouring minimal processing.</p>
+        <p>Nordström leans more towards the naturalistic approach in our study. He prioritises performance capture over technical manipulation, yet his innovations have paradoxically enabled some of the techniques now employed in hyperreal production approaches.</p>
 
         <h2 id="buster-odeholm-b-1992">Buster Odeholm (b. 1992)</h2>
         <div className="figure portrait">
@@ -148,7 +148,7 @@ export function FindingsChapter02() {
           <div className="figure-caption">Buster Odeholm</div>
         </div>
         <p>Buster Odeholm represents the cutting edge of hyperreal metal production. As the youngest producer in our study, the Swedish multi-instrumentalist has quickly established himself as a leading figure in extreme metal production through his work with his own bands (Humanity's Last Breath and Vildhjarta) and productions for artists like Born of Osiris, Oceano, and Darkane.</p>
-        <p>Unlike many metal producers who avoid imposing a signature sound, Odeholm deliberately cultivates a "larger-than-life" production style. Technically, Odeholm embraces the most advanced aspects of digital production, including phase alignment, extensive sample reinforcement, and meticulous editing to create a level of precision that exceeds human performance capabilities. His approach to the "meta-instrument" concept (<a href="./07-meta-instrument.html">see Chapter 7</a>) reaches its logical extreme, treating guitars, bass, and drums as components of a unified sonic entity rather than separate instruments.</p>
+        <p>Unlike many metal producers who avoid imposing a signature sound, Odeholm deliberately cultivates a "larger-than-life" production style. Technically, Odeholm embraces the most advanced aspects of digital production, including phase alignment, extensive sample reinforcement, and meticulous editing to create a level of precision that exceeds human performance capabilities. His approach to the meta-instrument concept (<a href="./07-meta-instrument.html">see Chapter 7</a>) reaches its logical extreme, treating guitars, bass, and drums as components of a unified sonic entity rather than separate instruments.</p>
         <p>Odeholm is the clearest representative of the hyperreal philosophy in our study, who deliberately pursues an engineered presentation of heaviness that transcends natural performance limitations. His quick rise to prominence speaks to the growing influence of this production aesthetic in contemporary extreme metal. He runs <a href="https://odeholm-audio.com/" target="_blank" rel="noopener noreferrer">Odeholm Audio</a>, offering mixing, mastering, and production services.</p>
 
         <h2 id="dave-otero-b-1981">Dave Otero (b. 1981)</h2>
@@ -157,7 +157,7 @@ export function FindingsChapter02() {
           <div className="figure-caption">Dave Otero</div>
         </div>
         <p>Dave Otero has established himself as a specialist in technical death metal and doom metal production through his work at <a href="https://www.flatlineaudio.com/" target="_blank" rel="noopener noreferrer">Flatline Audio</a> in Denver. His credits include every Cattle Decapitation release since 2012 and all of Khemmis's albums, as well as acclaimed technical death metal productions for Allegaeon and Archspire, whose albums <em>Relentless Mutation</em> (2017) and <em>Bleed the Future</em> (2021) have earned him widespread recognition.</p>
-        <p>Otero's approach to metal production prioritizes the individuality of each band rather than imposing a signature sound. While he follows consistent workflow principles, he avoids rigid templates because he seeks to develop both artistically and technically with each project.</p>
+        <p>Otero's approach to metal production prioritises the individuality of each band rather than imposing a signature sound. While he follows consistent workflow principles, he avoids rigid templates because he seeks to develop both artistically and technically with each project.</p>
         <p>Compression forms the cornerstone of Otero's sound. He views compressors less as tools for controlling dynamics but as devices for achieving specific sonic qualities like air, bloom, or snap, especially in drum sounds. His technique often involves multiple compressors for different characteristics, blended through faders as needed. To enhance sonic density and consistency, he also relies on console and tape emulation to add warmth and saturation to his naturally clean, precise sound.</p>
         <p>In our philosophical spectrum, Otero occupies a middle ground but leans towards hyperrealism. He employs modern techniques with restraint and always in service of the musical context rather than technical perfection for its own sake.</p>
 
@@ -170,7 +170,7 @@ export function FindingsChapter02() {
         <p>Scheps approaches mixing from an artist-centred philosophy, using rough mixes as a tool to understand and engage with the band's vision rather than imposing his own preferences. However, he acknowledges that iconic bands like Metallica and Black Sabbath carry sonic expectations that must be honoured: "You're not going to not put a delay on Ozzy's vocal; he's never not had a delay".</p>
         <p>Though primarily a mixing engineer rather than a producer, Scheps plays an influential role in shaping the sound of artists' songs by bridging the gap between technical engineering and creative production. His broad perspective across genres provides valuable context for understanding heaviness as both a metal-specific quality and a universal sonic characteristic. More about his work can be found at <a href="https://mcdman.com/scheps" target="_blank" rel="noopener noreferrer">mcdman.com/scheps</a>.</p>
 
-        <h2 id="producer-resources">Producer Resources</h2>
+        <h2 id="producer-resources">Producer resources</h2>
         <p>Explore the complete works and online presence of the producers featured in this study:</p>
 
         <table className="producer-resources-table">
@@ -231,7 +231,7 @@ export function FindingsChapter02() {
         </aside>
 
         <aside className="sidebar-box">
-          <h3>Key Heuristics</h3>
+          <h3>Key heuristics</h3>
           <ul>
             <li>Study multiple producers to understand that there is no single heavy sound, only different solutions to similar aesthetic problems.</li>
             <li>When using reference mixes, ask "What problem is this producer solving here?" rather than copying settings or tonality in isolation.</li>
@@ -248,20 +248,20 @@ export function FindingsChapter02() {
         </aside>
         <div className="chapter-resources">
           <div className="container">
-            <h3>Explore the Research</h3>
+            <h3>Explore the research</h3>
             <div className="resource-buttons">
-              <a href="../audio.html" className="resource-button">Listen to Audio Examples</a>
-              <a href="../videos.html" className="resource-button">Watch Producer Videos</a>
-              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download Full Dataset</a>
-              <a href="../findings.html" className="resource-button">All Chapters</a>
+              <a href="../audio.html" className="resource-button">Listen to audio examples</a>
+              <a href="../videos.html" className="resource-button">Watch producer videos</a>
+              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download full dataset</a>
+              <a href="../findings.html" className="resource-button">All chapters</a>
             </div>
           </div>
         </div>
 
         <nav className="chapter-nav">
-          <a className="prev-chapter" href="./01-introduction.html">← Prev: Ch. 1 The Pursuit of Heaviness</a>
+          <a className="prev-chapter" href="./01-introduction.html">← Prev: Ch. 1 The pursuit of heaviness</a>
           <a className="all-chapters" href="../findings.html">Return to All Findings</a>
-          <a className="next-chapter" href="./03-methodology.html">Next: Ch. 3 The Controlled Experiment →</a>
+          <a className="next-chapter" href="./03-methodology.html">Next: Ch. 3 The controlled experiment →</a>
         </nav>
       </div>
     </section>

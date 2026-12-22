@@ -29,14 +29,14 @@ export function FindingsGlossary() {
       <div className="hero-overlay"></div>
       <div className="container">
         <div className="hero-content">
-          <h1 className="hero-title">Glossary of Technical Terms</h1>
-          <p className="hero-text">Reference definitions used across the guide.</p>
+          <h1 className="hero-title">Glossary of technical terms</h1>
+          <p className="hero-text">Reference definitions used across <em>Heaviness in Metal Music Production: A Practical Guide</em>.</p>
         </div>
       </div>
     </section>
     <div className="chapter-section-nav">
       <div className="container">
-        <h3>Navigate Chapters</h3>
+        <h3>Navigate chapters</h3>
         <div className="chapter-nav-buttons">
           <a href="./01-introduction.html" className="chapter-nav-button">Ch. 1</a>
           <a href="./02-producers.html" className="chapter-nav-button">Ch. 2</a>
@@ -59,7 +59,7 @@ export function FindingsGlossary() {
       <div className="container">
         <dl className="glossary">
           <dt><strong>Glossary of Technical Terms</strong></dt>
-          <dd>This glossary provides a comprehensive reference of technical terms used throughout the guide. While many terms are defined in context where they first appear, this section offers a convenient reference for quick consultation.</dd>
+          <dd>This glossary provides a comprehensive reference of technical terms used throughout the practical guide. While many terms are defined in context where they first appear, this section offers a convenient reference for quick consultation.</dd>
 
           <dt><strong>Amplifier Simulation</strong></dt>
           <dd>A software Plugin that simulates the behaviour of hardware amplifiers (typically of valve devices), cabinets, loudspeakers, microphones, and sometimes also effects pedals.</dd>
@@ -97,11 +97,11 @@ export function FindingsGlossary() {
           <dt><strong>Ducking</strong></dt>
           <dd>A process in which the volume of a sound source is lowered when another sound exceeds a threshold. Requires Sidechain processing to another signal source in order to respond.</dd>
 
-          <dt><strong>Dynamic Equalization</strong></dt>
-          <dd>A mixture of Equalization and Multiband compression. Frequency bands can be attenuated or boosted but with additional settings known from conventional Compressors (threshold, ratio, Attack, Release) to control excessive dynamic variation that otherwise produces tonal imbalances in the source material. An example is Palm-Muting on a distorted guitar, which causes a pronounced boost in the low frequencies compared to regular picking.</dd>
+          <dt><strong>Dynamic Equalisation</strong></dt>
+          <dd>A mixture of Equalisation and Multiband compression. Frequency bands can be attenuated or boosted but with additional settings known from conventional Compressors (threshold, ratio, Attack, Release) to control excessive dynamic variation that otherwise produces tonal imbalances in the source material. An example is Palm-Muting on a distorted guitar, which causes a pronounced boost in the low frequencies compared to regular picking.</dd>
 
-          <dt><strong>Equalization (EQ)</strong></dt>
-          <dd>The adjustment of the frequency response to alter tonal balance or attenuate unwanted frequencies. Equalization is typically applied to individual sound sources, groups, and the entire audio programme, using subtractive (removing frequencies) and additive (boosting frequencies) techniques. EQ is central to shaping the sound of instruments and vocals in metal music and carving out space for each sound source and reduce Masking to improve clarity, definition, and intelligibility.</dd>
+          <dt><strong>Equalisation (EQ)</strong></dt>
+          <dd>The adjustment of the frequency response to alter tonal balance or attenuate unwanted frequencies. Equalisation is typically applied to individual sound sources, groups, and the entire audio programme, using subtractive (removing frequencies) and additive (boosting frequencies) techniques. EQ is central to shaping the sound of instruments and vocals in metal music and carving out space for each sound source and reduce Masking to improve clarity, definition, and intelligibility.</dd>
 
           <dt><strong>Frequency Bracketing</strong></dt>
           <dd>This technique processes only some frequencies of an instrument, voice, or group by removing frequencies above and below the desired range. It allows for the Distortion of the middle frequencies of a bass without losing clarity in the Low-End and creating abrasion in the high-end, for example.</dd>
@@ -134,7 +134,7 @@ export function FindingsGlossary() {
           <dd>A filter that allows frequencies below a certain frequency to pass and attenuates frequencies above that same frequency. It is also known as a High-Cut.</dd>
 
           <dt><strong>Masking</strong></dt>
-          <dd>Refers to a Multi-track recording in which sound sources overlap in certain frequency areas. Masking occurs when some signals dominate others and impair the clarity and intelligibility of the mix.</dd>
+          <dd>Refers to a Multitrack recording in which sound sources overlap in certain frequency areas. Masking occurs when some signals dominate others and impair the clarity and intelligibility of the mix.</dd>
 
           <dt><strong>Match Equalizer</strong></dt>
           <dd>A match EQ captures the frequency response of a signal that can be transferred in full or in part to another sound source.</dd>
@@ -145,14 +145,14 @@ export function FindingsGlossary() {
           <dt><strong>Multiband</strong></dt>
           <dd>Refers to a range of processors like Compressors and Saturators. In contrast to broadband Compressors, processing is applied only to some frequency bands or to multiple bands but with different settings or amounts.</dd>
 
-          <dt><strong>Multi-track</strong></dt>
+          <dt><strong>Multitrack</strong></dt>
           <dd>A project within a digital audio workstation that allows processing on the individual tracks of a recording, rather than just Stems.</dd>
 
           <dt><strong>Noise Gate</strong></dt>
           <dd>Cleans up the signal by removing quiet noise components below a threshold, thereby turning off a signal when the amplitude falls below the threshold level.</dd>
 
           <dt><strong>Overdub</strong></dt>
-          <dd>Refers to a recording and production technique in which a new musical part is recorded on an unused track in synchronization with previously recorded tracks.</dd>
+          <dd>Refers to a recording and production technique in which a new musical part is recorded on an unused track in synchronisation with previously recorded tracks.</dd>
 
           <dt><strong>Palm-Muting</strong></dt>
           <dd>An expressive technique more common on the guitar than on the bass. The performer places their picking/plucking hand on the strings to produce a shorter, more percussive and bass-pronounced tone.</dd>
@@ -170,7 +170,7 @@ export function FindingsGlossary() {
           <dd>see also Phase. Refers to the direction of a signal. In the most extreme case of two signals having opposite polarity, a large part of their frequencies cancels each other out, affecting level and tone.</dd>
 
           <dt><strong>Punch</strong></dt>
-          <dd>An often used but not well-understood term in music production. Punch is characterized by clear Transients and a pronounced Attack phase of the dynamic Envelope that convey the feeling of energy.</dd>
+          <dd>An often used but not well-understood term in music production. Punch is characterised by clear Transients and a pronounced Attack phase of the dynamic Envelope that convey the feeling of energy.</dd>
 
           <dt><strong>Quad-Tracking</strong></dt>
           <dd>Recording and blending four recordings of the same performance, most common with guitars.</dd>
@@ -197,13 +197,13 @@ export function FindingsGlossary() {
           <dd>The process of widening the stereo image beyond the maximum position afforded by Panning control using psychoacoustic processors.</dd>
 
           <dt><strong>Template</strong></dt>
-          <dd>Music production utilizes templates to reduce the effort required for signal routing and preparation. Templates are occasionally used to achieve a more coherent sound across all songs on a record or a signature sound.</dd>
+          <dd>Music production utilises templates to reduce the effort required for signal routing and preparation. Templates are occasionally used to achieve a more coherent sound across all songs on a record or a signature sound.</dd>
 
           <dt><strong>Time Alignment</strong></dt>
-          <dd>Refers to the Phase correlation of various tracks in a Multi-track. Time alignment improves phase correlation between instruments, such as overheads and snare in a drum recording, to reduce frequency cancellation.</dd>
+          <dd>Refers to the Phase correlation of various tracks in a Multitrack. Time alignment improves phase correlation between instruments, such as overheads and snare in a drum recording, to reduce frequency cancellation.</dd>
 
           <dt><strong>Tone-Matching</strong></dt>
-          <dd>see Match Equalization.</dd>
+          <dd>see Match Equalisation.</dd>
 
           <dt><strong>Transient</strong></dt>
           <dd>Is important for the Punch and timbre of a sound source and part of the Attack portion of an Envelope, where percussive signals like drum hits produce the most energy.</dd>

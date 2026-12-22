@@ -26,8 +26,8 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter10Headings: FindingsChapterHeading[] = [
-  { id: "width-beyond-pan-positions", text: "Width: Beyond Pan Positions" },
-  { id: "depth-from-in-your-face-to-three-dimensional", text: "Depth: From In-Your-Face to Three-Dimensional" }
+  { id: "width-beyond-pan-positions", text: "Width: beyond pan positions" },
+  { id: "depth-from-in-your-face-to-three-dimensional", text: "Depth: from in-your-face to three-dimensional" }
 ];
 
 export function FindingsChapter10() {
@@ -37,14 +37,14 @@ export function FindingsChapter10() {
       <div className="hero-overlay"></div>
       <div className="container">
         <div className="hero-content">
-          <h1 className="hero-title">Chapter 10: Spatial Dimensions of Heaviness</h1>
+          <h1 className="hero-title">Chapter 10: Spatial dimensions of heaviness</h1>
           <p className="hero-text">Width, depth, and immersion in heavy production.</p>
         </div>
       </div>
     </section>
     <div className="chapter-section-nav">
       <div className="container">
-        <h3>Navigate Chapters</h3>
+        <h3>Navigate chapters</h3>
         <div className="chapter-nav-buttons">
           <a href="./01-introduction.html" className="chapter-nav-button">Ch. 1</a>
           <a href="./02-producers.html" className="chapter-nav-button">Ch. 2</a>
@@ -67,18 +67,18 @@ export function FindingsChapter10() {
       <div className="container chapter-content" style={{ "--chapter": "'10'" } as Record<string, string>}>
         <p>While previous sections have addressed tonal, dynamic, and technical elements of heaviness, this section explores an often-overlooked dimension: how spatial characteristics shape the listener’s perception. The research documented distinct approaches to spatial design that significantly impact the effectiveness of heavy productions.</p>
 
-        <h2 id="width-beyond-pan-positions">Width: Beyond Pan Positions</h2>
+        <h2 id="width-beyond-pan-positions">Width: beyond pan positions</h2>
         <p>All producers employed stereo techniques to sculpt width, but with different approaches and philosophical underpinnings:</p>
         <ul>
           <li><strong>Traditional Hard-Panning</strong>: The foundational approach to width in metal involves hard-panning rhythm guitars left and right. This technique, dating back to early metal productions, creates a wide stereo field while maintaining a strong centre presence through kick, snare, bass, and vocals. Jens Bogren, representing the traditional Swedish death metal sound, maintained this approach with minimal embellishment, creating a classic metal wall of guitars.</li>
-          <li><strong>Enhanced Psychoacoustic Width</strong>: Several producers chose sophisticated techniques to create width beyond what simple panning permits. Adam Getgood and Josh Middleton utilized stereo enhancement plugins<sup id="ref-1"><a href="#endnote-1">1</a></sup> that create phase differences between channels, resulting in a perceived width that exceeds the physical speaker placement. Middleton described the outcome as extending beyond the speakers to create an enveloping experience that surrounds the listener.</li>
-          <li><strong>Asymmetrical EQ Approach</strong>: Notably, the research found that Andrew Scheps and Mike Exeter achieved comparable width through a more transparent technique: applying slightly different equalization to left and right guitar channels. The brain perceives even subtle frequency imbalances between channels as increased width. This approach maintains phase coherence while still creating the impression of guitars extending beyond speaker boundaries.</li>
+          <li><strong>Enhanced Psychoacoustic Width</strong>: Several producers chose sophisticated techniques to create width beyond what simple panning permits. Adam Getgood and Josh Middleton utilised stereo enhancement plugins<sup id="ref-1"><a href="#endnote-1">1</a></sup> that create phase differences between channels, resulting in a perceived width that exceeds the physical speaker placement. Middleton described the outcome as extending beyond the speakers to create an enveloping experience that surrounds the listener.</li>
+          <li><strong>Asymmetrical EQ Approach</strong>: Notably, the research found that Andrew Scheps and Mike Exeter achieved comparable width through a more transparent technique: applying slightly different equalisation to left and right guitar channels. The brain perceives even subtle frequency imbalances between channels as increased width. This approach maintains phase coherence while still creating the impression of guitars extending beyond speaker boundaries.</li>
           <li><strong>Extended Bass Width</strong>: Odeholm's application of the meta-instrument concept to spatial design (as described in <a href="./07-meta-instrument.html">Chapter 7</a>) represents perhaps the most radical departure from convention. His stereo bass approach created a distinct spatial configuration where traditional instrument roles are inverted: bass contributes to width while guitars reinforce central impact.</li>
         </ul>
         <p>Analysis of the ‘In Solitude’ suggests multiple valid paths to creating spatial staging, each with distinct tonal and phase characteristics.</p>
 
         <div className="mix-comparison-embed" aria-label="Interactive Mix Comparison">
-          <h3>Interactive Mix Comparison</h3>
+          <h3>Interactive mix comparison</h3>
           <p className="embed-intro">Compare stereo width and perceived depth between producers.</p>
           <MixComparisonEmbed note={"Tip: Listen on headphones, then speakers, for spatial contrast."} mixes={[
         { src: "../assets/audio/HiMMP.mp3", name: "HiMMP Team", label: "HiMMP" },
@@ -95,7 +95,7 @@ export function FindingsChapter10() {
 
         <p>Now that we have explored the various approaches to stereo width, let us turn our attention to the vertical dimension of the soundstage: depth.</p>
 
-        <h2 id="depth-from-in-your-face-to-three-dimensional">Depth: From In-Your-Face to Three-Dimensional</h2>
+        <h2 id="depth-from-in-your-face-to-three-dimensional">Depth: from in-your-face to three-dimensional</h2>
         <p>The research identified depth perception as a central yet often overlooked dimension of heaviness, with approaches falling into several overlapping categories (Figures 10.1–10.2):</p>
         <ul>
           <li><strong>Immersive Depth Staging</strong>: Several producers including Andrew Scheps employed a virtual soundstage concept where instruments occupy distinct positions in a three-dimensional space. In Scheps’s mix, backing vocals were positioned deep in the soundstage while lead elements remained upfront. This creates a believable space where the band exists, which enhances the perceived authenticity and depth of the production. This approach aligns with traditional rock production values, where creating a realistic performance space enhances listener engagement.</li>
@@ -107,16 +107,16 @@ export function FindingsChapter10() {
         </aside>
           </li>
 
-          <li><strong>Hyperreal Flatness</strong>: At the opposite extreme, Buster Odeholm minimized depth cues to create a direct transmission to the listener. By keeping elements extremely dry<sup id="ref-2"><a href="#endnote-2">2</a></sup> and upfront in the mix, he created the sensation of the sound bypassing space entirely; it is as if the instruments are physically present in the listener's space rather than captured in a recording. This approach sacrifices spatial realism for maximum impact and creates the impression of being physically confronted by sound.</li>
+          <li><strong>Hyperreal Flatness</strong>: At the opposite extreme, Buster Odeholm minimised depth cues to create a direct transmission to the listener. By keeping elements extremely dry<sup id="ref-2"><a href="#endnote-2">2</a></sup> and upfront in the mix, he created the sensation of the sound bypassing space entirely; it is as if the instruments are physically present in the listener's space rather than captured in a recording. This approach sacrifices spatial realism for maximum impact and creates the impression of being physically confronted by sound.</li>
         </ul>
 
         <div className="figure figure-numbered">
-          <ChapterFigure src="Figures/Fig10.1_Soundstage1.png" alt="Soundstage visualization of the mixes of Bogren, Exeter, Getgood, and Middleton" />
-          <div className="figure-caption">Soundstage visualization of the mixes of Bogren, Exeter, Getgood, and Middleton. The soundstage represents stereo width and depth dimension. Height (frequency ranges) is not displayed.</div>
+          <ChapterFigure src="Figures/Fig10.1_Soundstage1.png" alt="Soundstage visualisation of the mixes of Bogren, Exeter, Getgood, and Middleton" />
+          <div className="figure-caption">Soundstage visualisation of the mixes of Bogren, Exeter, Getgood, and Middleton. The soundstage represents stereo width and depth dimension. Height (frequency ranges) is not displayed.</div>
         </div>
         <div className="figure figure-numbered">
-          <ChapterFigure src="Figures/Fig10.2_Soundstage2.png" alt="Soundstage visualization of the mixes of Nordström, Odeholm, Otero, and Scheps" />
-          <div className="figure-caption">Soundstage visualization of the mixes of Nordström, Odeholm, Otero, and Scheps.</div>
+          <ChapterFigure src="Figures/Fig10.2_Soundstage2.png" alt="Soundstage visualisation of the mixes of Nordström, Odeholm, Otero, and Scheps" />
+          <div className="figure-caption">Soundstage visualisation of the mixes of Nordström, Odeholm, Otero, and Scheps.</div>
         </div>
 
         <p>The analysis suggested that depth perception influences how listeners experience the characteristics of the mix, including the perception of heaviness. Three-dimensional mixes create heaviness through immersion and scale, while flattened presentations ("in your face") achieve it through directness and confrontation. Both approaches prove effective but engage listeners in different ways.</p>
@@ -128,11 +128,11 @@ export function FindingsChapter10() {
 
         <aside className="sidebar-box">
           <strong>Call to Action 2</strong>
-          <p><a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">Download the multi-track of 'In Solitude' from our archive</a> and apply different spatial processing to enhance or reduce depth. Create three versions: one with traditional stereo width only, another with enhanced psychoacoustic width, and a third with additional depth through carefully crafted reverb. Listen to all three in different environments (headphones, speakers, car) to understand how spatial characteristics translate across listening scenarios.</p>
+          <p><a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">Download the multitrack of 'In Solitude' from our archive</a> and apply different spatial processing to enhance or reduce depth. Create three versions: one with traditional stereo width only, another with enhanced psychoacoustic width, and a third with additional depth through carefully crafted reverb. Listen to all three in different environments (headphones, speakers, car) to understand how spatial characteristics translate across listening scenarios.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <h3>Key Heuristics</h3>
+          <h3>Key heuristics</h3>
           <ul>
             <li>Treat width and depth as part of heaviness: a mix can feel crushingly close, cavernously vast, or both by contrast.</li>
             <li>Keep the lowest frequencies largely mono and centred, building width from higher-frequency elements and ambience.</li>
@@ -156,20 +156,20 @@ export function FindingsChapter10() {
         </aside>
         <div className="chapter-resources">
           <div className="container">
-            <h3>Explore the Research</h3>
+            <h3>Explore the research</h3>
             <div className="resource-buttons">
-              <a href="../audio.html" className="resource-button">Listen to Audio Examples</a>
-              <a href="../videos.html" className="resource-button">Watch Producer Videos</a>
-              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download Full Dataset</a>
-              <a href="../findings.html" className="resource-button">All Chapters</a>
+              <a href="../audio.html" className="resource-button">Listen to audio examples</a>
+              <a href="../videos.html" className="resource-button">Watch producer videos</a>
+              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download full dataset</a>
+              <a href="../findings.html" className="resource-button">All chapters</a>
             </div>
           </div>
         </div>
 
         <nav className="chapter-nav">
-          <a className="prev-chapter" href="./09-guitars-bass.html">&larr; Prev: Ch. 9 Guitar &amp; Bass Engineering</a>
+          <a className="prev-chapter" href="./09-guitars-bass.html">&larr; Prev: Ch. 9 Guitar &amp; bass engineering</a>
           <a className="all-chapters" href="../findings.html">Return to All Findings</a>
-          <a className="next-chapter" href="./11-subjective.html">Next: Ch. 11 Subjective Dimensions &rarr;</a>
+          <a className="next-chapter" href="./11-subjective.html">Next: Ch. 11 Subjective dimensions &rarr;</a>
         </nav>
       </div>
     </section>

@@ -23,10 +23,10 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter04Headings: FindingsChapterHeading[] = [
-  { id: "heaviness-a-holistic-quality", text: "Heaviness: A Holistic Quality" },
-  { id: "the-multidimensional-nature-of-heaviness", text: "The Multidimensional Nature of Heaviness" },
-  { id: "foundations-in-performance-and-composition", text: "Foundations in Performance and Composition" },
-  { id: "a-simple-formula-slow-low-and-dense", text: "A Simple Formula: Slow, Low, and Dense" }
+  { id: "heaviness-a-holistic-quality", text: "Heaviness: a holistic quality" },
+  { id: "the-multidimensional-nature-of-heaviness", text: "The multidimensional nature of heaviness" },
+  { id: "foundations-in-performance-and-composition", text: "Foundations in performance and composition" },
+  { id: "a-simple-formula-slow-low-and-dense", text: "A simple formula: slow, low, and dense" }
 ];
 
 export function FindingsChapter04() {
@@ -36,14 +36,14 @@ export function FindingsChapter04() {
       <div className="hero-overlay"></div>
       <div className="container">
         <div className="hero-content">
-          <h1 className="hero-title">Chapter 4: Shared Foundations of Heaviness</h1>
+          <h1 className="hero-title">Chapter 4: Shared foundations of heaviness</h1>
           <p className="hero-text">Common ground across producers, including the "Slow, Low, and Dense" formula.</p>
         </div>
       </div>
     </section>
     <div className="chapter-section-nav">
       <div className="container">
-        <h3>Navigate Chapters</h3>
+        <h3>Navigate chapters</h3>
         <div className="chapter-nav-buttons">
           <a href="./01-introduction.html" className="chapter-nav-button">Ch. 1</a>
           <a href="./02-producers.html" className="chapter-nav-button">Ch. 2</a>
@@ -66,19 +66,19 @@ export function FindingsChapter04() {
       <div className="container chapter-content" style={{ "--chapter": "'4'" } as Record<string, string>}>
         <p>Despite different production philosophies, all producers share a foundational consensus on the nature of heaviness in metal:</p>
 
-        <h2 id="heaviness-a-holistic-quality">Heaviness: A Holistic Quality</h2>
-        <p>While production techniques contribute considerably, the producers emphasized that heaviness transcends pure sonics. Heavy music creates a physical reaction (body) and an emotional response (mind) through a combination of composition and performance, enhanced by production. This holistic quality explains why records like Black Sabbath's debut album remain heavy (to some listeners, at least) despite primitive production technology, while some technically perfect modern productions lack emotional impact (for some).</p>
+        <h2 id="heaviness-a-holistic-quality">Heaviness: a holistic quality</h2>
+        <p>While production techniques contribute considerably, the producers emphasised that heaviness transcends pure sonics. Heavy music creates a physical reaction (body) and an emotional response (mind) through a combination of composition and performance, enhanced by production. This holistic quality explains why records like Black Sabbath's debut album remain heavy (to some listeners, at least) despite primitive production technology, while some technically perfect modern productions lack emotional impact (for some).</p>
 
-        <h2 id="the-multidimensional-nature-of-heaviness">The Multidimensional Nature of Heaviness</h2>
+        <h2 id="the-multidimensional-nature-of-heaviness">The multidimensional nature of heaviness</h2>
         <p>While the introduction established heaviness as metal's defining quality, the research captured producers' shared understanding of its complex nature. This complexity explains why diverse subgenres, such as the brutal intensity of death metal and the lo-fi abrasiveness of black metal, can all be perceived as "heavy" despite considerable sonic differences.</p>
 
-        <p>The producers emphasized that heaviness is a moving target, continually developing as audiences become accustomed to previously extreme sounds. This perceptual adaptation drives metal's constant innovation; what was very heavy in the 1970s might sound tame by today's standards. Heaviness tends to have the strongest effect when it either surprises the listener or breaks conventional rules, especially when performances exceed current artistic standards. For this reason, the pursuit of greater heaviness has been a constant driver of metal's development.</p>
+        <p>The producers emphasised that heaviness is a moving target, continually developing as audiences become accustomed to previously extreme sounds. This perceptual adaptation drives metal's constant innovation; what was very heavy in the 1970s might sound tame by today's standards. Heaviness tends to have the strongest effect when it either surprises the listener or breaks conventional rules, especially when performances exceed current artistic standards. For this reason, the pursuit of greater heaviness has been a constant driver of metal's development.</p>
 
-        <h2 id="foundations-in-performance-and-composition">Foundations in Performance and Composition</h2>
-        <p>The producers unanimously emphasized that high-quality performance forms the bedrock of any heavy production. Strong performances are essential for maximizing impact and punch<sup id="ref-1"><a href="#endnote-1">1</a></sup>, while weak or sloppy execution becomes more evident in clear productions, which negatively affects the listening experience. As all producers highlighted, good performances are required for achieving natural-sounding productions that maintain emotional expression and resonance.</p>
+        <h2 id="foundations-in-performance-and-composition">Foundations in performance and composition</h2>
+        <p>The producers unanimously emphasised that high-quality performance forms the bedrock of any heavy production. Strong performances are essential for maximising impact and punch<sup id="ref-1"><a href="#endnote-1">1</a></sup>, while weak or sloppy execution becomes more evident in clear productions, which negatively affects the listening experience. As all producers highlighted, good performances are required for achieving natural-sounding productions that maintain emotional expression and resonance.</p>
         <p>Similarly, songwriting and arrangement were considered fundamental. Several producers argued that a heavy song, if performed expressively, could retain its heaviness regardless of how it is produced. This aligns with the observation that musical progression and contrast, such as dynamic peaks and troughs, tempo variations, and rhythmic shifts, are essential to creating effective heaviness through "sonic storytelling".</p>
 
-        <h2 id="a-simple-formula-slow-low-and-dense">A Simple Formula: Slow, Low, and Dense</h2>
+        <h2 id="a-simple-formula-slow-low-and-dense">A simple formula: slow, low, and dense</h2>
         <p>Setting aside subjectivity and subgenre variations, most producers agreed on a rough formula for what they considered heavy: metal is at its heaviest when it is slow, low, and dense (see also Figure 4.1). This is the mechanism behind effective breakdowns, which typically feature half-time tempos and open space for low-end frequencies<sup id="ref-2"><a href="#endnote-2">2</a></sup> to bloom. As Andrew Scheps noted regarding the breakdown in 'In Solitude': 'That's when the track just drops and gets really heavy because you have the room in the mix'.</p>
         <p>Across all production philosophies, all producers agreed that metal requires a balance between technical precision and emotional expression, as well as between clarity and density. They also stressed the need to balance individual instrument identity with collective impact. Finding the right balance for each production remains both the challenge and the art of creating effective heaviness in metal.</p>
         <div className="figure figure-numbered">
@@ -88,11 +88,11 @@ export function FindingsChapter04() {
 
         <aside className="sidebar-box">
           <strong>Call to Action</strong>
-          <p>Before examining the various production philosophies, take time to analyze your favourite metal albums with fresh ears. Listen for how they balance the fundamental elements of heaviness, such as sonic weight, emotional intensity, performance energy, and compositional dynamics. Understanding this shared foundation will provide valuable context for appreciating the diverse approaches explored in the following chapters.</p>
+          <p>Before examining the various production philosophies, take time to analyse your favourite metal albums with fresh ears. Listen for how they balance the fundamental elements of heaviness, such as sonic weight, emotional intensity, performance energy, and compositional dynamics. Understanding this shared foundation will provide valuable context for appreciating the diverse approaches explored in the following chapters.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <h3>Key Heuristics</h3>
+          <h3>Key heuristics</h3>
           <ul>
             <li>Think of heaviness as holistic: it must work physically (body), emotionally (mind), and structurally (song and performance).</li>
             <li>Use the 'Slow, Low, and Dense' triad as a checklist, but always balance it against clarity, articulation, and musical intent.</li>
@@ -103,7 +103,7 @@ export function FindingsChapter04() {
 
         <h2 id="endnotes">Endnotes</h2>
         <ol className="endnotes">
-          <li id="endnote-1">Characterized by clear transients and a pronounced attack phase that conveys a feeling of energy. <a className="backref" href="#ref-1">↩</a></li>
+          <li id="endnote-1">Characterised by clear transients and a pronounced attack phase that conveys a feeling of energy. <a className="backref" href="#ref-1">↩</a></li>
           <li id="endnote-2">The bass area of the frequency spectrum. <a className="backref" href="#ref-2">↩</a></li>
         </ol>
 
@@ -115,20 +115,20 @@ export function FindingsChapter04() {
         </aside>
         <div className="chapter-resources">
           <div className="container">
-            <h3>Explore the Research</h3>
+            <h3>Explore the research</h3>
             <div className="resource-buttons">
-              <a href="../audio.html" className="resource-button">Listen to Audio Examples</a>
-              <a href="../videos.html" className="resource-button">Watch Producer Videos</a>
-              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download Full Dataset</a>
-              <a href="../findings.html" className="resource-button">All Chapters</a>
+              <a href="../audio.html" className="resource-button">Listen to audio examples</a>
+              <a href="../videos.html" className="resource-button">Watch producer videos</a>
+              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download full dataset</a>
+              <a href="../findings.html" className="resource-button">All chapters</a>
             </div>
           </div>
         </div>
 
         <nav className="chapter-nav">
-          <a className="prev-chapter" href="./03-methodology.html">← Prev: Ch. 3 The Controlled Experiment</a>
+          <a className="prev-chapter" href="./03-methodology.html">← Prev: Ch. 3 The controlled experiment</a>
           <a className="all-chapters" href="../findings.html">Return to All Findings</a>
-          <a className="next-chapter" href="./05-naturalistic.html">Next: Ch. 5 The Naturalistic School →</a>
+          <a className="next-chapter" href="./05-naturalistic.html">Next: Ch. 5 The naturalistic approach →</a>
         </nav>
       </div>
     </section>

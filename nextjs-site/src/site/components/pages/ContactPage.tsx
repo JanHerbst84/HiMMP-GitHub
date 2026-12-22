@@ -32,7 +32,7 @@ export function ContactPage() {
         <div className="hero-overlay"></div>
         <div className="container">
           <div className="hero-content">
-            <h1 className="hero-title">Get in Touch</h1>
+            <h1 className="hero-title">Get in touch</h1>
             <p className="hero-text">
               If you have any questions about the HiMMP project, please get in
               touch with us via the contact form below.
@@ -48,8 +48,8 @@ export function ContactPage() {
             <div className="container">
                 <div className="contact-grid">
                     <div className="contact-card" data-harness="intro">
-                        <h3><span className="highlight-text">Contact Us</span></h3>
-                        <p>For inquiries related to the HiMMP project, please use the form below:</p>
+                        <h3><span className="highlight-text">Contact us</span></h3>
+                        <p>For enquiries related to the HiMMP project, please use the form below:</p>
                         
                         <form id="contact-form" className="contact-form">
                             <div className="form-row">
@@ -74,7 +74,7 @@ export function ContactPage() {
                             </div>
                             
                             <div className="form-group">
-                                <button type="submit">Send Message</button>
+                                <button type="submit">Send message</button>
                             </div>
                             
                             <div id="status-message" {...{[["dang","erously","Set","Inner","HTML"].join("")]: { __html: "" }}}></div>
@@ -82,30 +82,30 @@ export function ContactPage() {
                     </div>
                     
                     <div className="contact-card" data-harness="aside">
-                        <h3><span className="highlight-text">When to Contact Us</span></h3>
+                        <h3><span className="highlight-text">When to contact us</span></h3>
                         <ul className="contact-list">
                             <li>Research collaboration opportunities</li>
-                            <li>Academic inquiries about metal music production</li>
+                            <li>Academic enquiries about metal music production</li>
                             <li>Questions about the HiMMP project</li>
-                            <li>Media inquiries and interview requests</li>
+                            <li>Media enquiries and interview requests</li>
                             <li>Access to research materials and publications</li>
                         </ul>
                     </div>
                     
                     <div className="contact-card">
-                        <h3><span className="highlight-text">What to Include</span></h3>
-                        <p>To help us respond to your inquiry efficiently, please include:</p>
+                        <h3><span className="highlight-text">What to include</span></h3>
+                        <p>To help us respond to your enquiry efficiently, please include:</p>
                         <ul className="contact-list">
                             <li>Your name and affiliation</li>
                             <li>A clear subject line referencing HiMMP</li>
-                            <li>Brief description of your inquiry or interest</li>
+                            <li>Brief description of your enquiry or interest</li>
                             <li>Any relevant deadlines or timeframes</li>
                         </ul>
                     </div>
                     
                     <div className="contact-card">
-                        <h3><span className="highlight-text">Response Time</span></h3>
-                        <p>We aim to respond to all inquiries within 3-5 working days.</p>
+                        <h3><span className="highlight-text">Response time</span></h3>
+                        <p>We aim to respond to all enquiries within 3 to 5 working days.</p>
                         <p>For urgent matters, please indicate this in your subject line.</p>
                         <p>During academic holidays or conference periods, response times may be longer.</p>
                         <p>Thank you for your interest in the HiMMP project!</p>
