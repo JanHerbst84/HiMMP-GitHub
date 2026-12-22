@@ -1,5 +1,6 @@
 import { legacyRoutes, type LegacyRoute } from "@/src/site/routes";
 import type { ReactNode } from "react";
+import { FindingsReaderPanel } from "./FindingsReaderPanel";
 
 export type ChapterHeading = { id: string; text: string };
 
@@ -148,7 +149,7 @@ export function EnhancedFindingsShell({ currentRoute, children, headings }: Enha
 
   return (
     <div className="enhanced-findings-shell" data-enhanced-page="findings-guide">
-      <aside className="findings-reader-panel" aria-label="Findings guide navigation">
+      <FindingsReaderPanel>
         <div className="findings-reader-panel__header">
           <p className="findings-reader-panel__eyebrow">Practical guide</p>
           <p className="findings-reader-panel__title">Findings chapters</p>
@@ -157,7 +158,7 @@ export function EnhancedFindingsShell({ currentRoute, children, headings }: Enha
         <nav className="findings-reader-panel__nav" aria-label="Findings chapters">
           <ChapterList currentRoute={currentRoute} headings={headings} />
         </nav>
-      </aside>
+      </FindingsReaderPanel>
       <div className="enhanced-findings-shell__content">
         {/*
           Narrow screens get this closed disclosure instead of the panel (the

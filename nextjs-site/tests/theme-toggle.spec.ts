@@ -16,6 +16,14 @@ import { test, expect } from "@playwright/test";
 
 test.describe("D-9-d theme toggle", () => {
   test("click cycles light → dark → system and persists across reload", async ({ page, context }) => {
+    // Seed a choice that differs from the server-rendered button so its
+    // label can confirm hydration before the first click.
+    await context.addInitScript(() => {
+      if (!sessionStorage.getItem("theme-test-seeded")) {
+        localStorage.setItem("himmp-theme", "light");
+        sessionStorage.setItem("theme-test-seeded", "1");
+      }
+    });
     // The theme attribute is set by the synchronous early-init script in
     // app/layout.tsx, so DOMContentLoaded is sufficient; waiting for the
     // full load event also waits on the third-party Matomo script and
@@ -23,17 +31,14 @@ test.describe("D-9-d theme toggle", () => {
     await page.goto("/", { waitUntil: "domcontentloaded" });
 
     const toggle = page.locator("button.theme-toggle");
-    await expect(toggle).toBeVisible();
-
-    // First click: system → light
-    await toggle.click();
+    await expect(toggle).toHaveAttribute("data-theme-choice", "light");
     await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
 
-    // Second: light → dark
+    // Light → dark
     await toggle.click();
     await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
 
-    // Third: dark → system (attribute removed)
+    // Dark → system (attribute removed)
     await toggle.click();
     const themeAttr = await page.locator("html").getAttribute("data-theme");
     expect(themeAttr).toBeNull();
@@ -85,5 +90,35 @@ test.describe("D-9-d theme toggle", () => {
     const bodyBg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
     expect(bodyBg).toBe("rgb(242, 239, 232)");
     await ctx.close();
+  });
+
+  test("the Team university logo has a light backing only in dark mode", async ({ page }) => {
+    await page.emulateMedia({ colorScheme: "dark" });
+    await page.addInitScript(() => localStorage.setItem("himmp-theme", "light"));
+    await page.goto("/team.html", { waitUntil: "domcontentloaded" });
+
+    const toggle = page.locator("button.theme-toggle");
+    const logo = page.locator(".university-logo-container img");
+    const paper = await page.evaluate(() => {
+      const swatch = document.createElement("span");
+      swatch.style.backgroundColor = "var(--color-paper)";
+      document.body.append(swatch);
+      const color = getComputedStyle(swatch).backgroundColor;
+      swatch.remove();
+      return color;
+    });
+    await expect(toggle).toHaveAttribute("data-theme-choice", "light");
+    await expect(logo).toHaveCSS("background-color", "rgba(0, 0, 0, 0)");
+
+    await page.emulateMedia({ colorScheme: "light" });
+    await toggle.click();
+    await expect(toggle).toHaveAttribute("data-theme-choice", "dark");
+    await expect(logo).toHaveCSS("background-color", paper);
+
+    await toggle.click();
+    await expect(toggle).toHaveAttribute("data-theme-choice", "system");
+    await expect(logo).toHaveCSS("background-color", "rgba(0, 0, 0, 0)");
+    await page.emulateMedia({ colorScheme: "dark" });
+    await expect(logo).toHaveCSS("background-color", paper);
   });
 });

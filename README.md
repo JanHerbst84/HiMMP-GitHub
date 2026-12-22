@@ -46,6 +46,7 @@ file so the gate passes), then build and deploy per `docs/hostinger-deployment.m
 
 ```bash
 cd nextjs-site
+npm run inventory
 npm run typecheck
 npm run build            # lightweight export (no audio)
 npm run parity:content && npm run parity:text && npm run parity:links
@@ -53,6 +54,8 @@ npx playwright test
 npm run build:audio      # promotable artifact (45 MP3s)
 npm run preflight:deploy
 ```
+
+The HiMMP harness configuration and local verification commands are documented in the [Next.js shared harness guide](nextjs-site/README.md#shared-website-harness).
 
 Agent instructions for this repository are generated into `AGENTS.md` and
 `CLAUDE.md` from `agent-instructions/projects/himmp-github.md` in the

@@ -36,8 +36,7 @@ host the MP3 payload.
 Use `npm run build:audio` for the staging or production artifact. The deployment
 preflight requires all source MP3s, so a lightweight `npm run build` artifact
 cannot pass `npm run preflight:deploy` or be promoted accidentally.
-Because `npm run test:e2e` performs a lightweight build first, create and check
-the promotable artifact afterwards:
+Run the audio build and preflight when checking a production artifact:
 
 ```bash
 npm run build:audio
@@ -53,6 +52,64 @@ migration audit.
 `npm run sync:public` copies the legacy `sitemap.xml` and then patches the
 generated copy so it covers every generated legacy route. `npm run parity:sitemap`
 checks the exported sitemap after `npm run build`.
+
+## Shared website harness
+
+The local harness uses [site-harness.json](site-harness.json). Follow the
+[shared website-change procedure](https://github.com/JanHerbst84/design-tools/blob/8102db2cedeb10be436385d8f746bc28e117a81a/playbooks/website-change.md)
+and run the checks from `nextjs-site/`.
+
+```bash
+npm run inventory
+npm run typecheck
+npm run test:e2e
+python3 tools/vendor/vendor_sync.py check --offline
+python3 tools/vendor/site_freshness.py site-harness.json --repo ..
+python3 tools/vendor/visual_review_ledger.py site-harness.json --repo .. --base origin/main
+```
+
+Run the ledger validator before pushing a UI change. It compares the branch and
+working tree with the merge base of `origin/main` and requires a changed,
+valid review ledger for paths covered by the harness.
+
+The browser suite audits all 27 public pages at six viewport widths. It uses
+the lightweight export and a contact-token fixture. For the standalone audit
+and screenshot packet, build with audio and start the loopback server in one
+terminal. Stop the server when finished:
+
+```bash
+npm run build:audio
+php -S 127.0.0.1:4173 -t out scripts/serve-site-harness.php
+```
+
+```bash
+mkdir -p .migration/harness-review
+python3 tools/vendor/site_audit.py site-harness.json --json > .migration/harness-review/audit.json
+python3 -c 'import json; print(json.dumps([entry["path"] for entry in json.load(open("site-harness.json"))["routes"]]))' > .migration/harness-review/routes.json
+python3 tools/vendor/site_review_shots.py site-harness.json --changed .migration/harness-review/routes.json --out .migration/harness-review/packet
+```
+
+Use the explicit route list above for header, footer, layout and asset
+changes. The vendored `--base-ref` selector adds routes only for paths
+covered by `route_map`. A packet can otherwise contain only the template
+representatives, even for a change that affects several chapters.
+
+The copied blind-review prompt refers to upstream design-tools materials.
+The version in the vendor lock has the workflow in
+`playbooks/website-change.md` and describes the two calibration cases in
+`docs/reviews/2026-12-22-website-harness/opus-5-6-review.md`.
+Use the original screenshots for calibration if available.
+
+The standalone audit reports existing text measure and spacing findings with
+exit code 1. Playwright fails if their counts or maxima grow above the
+[layout baseline](tests/e2e/site-harness-layout-baseline.json) for that page and
+width. The local PHP router serves the contact page's token read. The existing browser
+tests supply their own responses for form submissions. The live export
+contains accordion and disclosure controls. The findings figures link to
+the original images, so there is currently no rendered modal dialog to
+register. The project totals are historical counts, and the video dates
+are publication dates. Add a freshness item when the site displays a
+periodically refreshed snapshot.
 
 ## Migration Rules
 

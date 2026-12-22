@@ -47,7 +47,7 @@ export function ContactPage() {
 <section className="content-section contact-section">
             <div className="container">
                 <div className="contact-grid">
-                    <div className="contact-card">
+                    <div className="contact-card" data-harness="intro">
                         <h3><span className="highlight-text">Contact Us</span></h3>
                         <p>For inquiries related to the HiMMP project, please use the form below:</p>
                         
@@ -81,7 +81,7 @@ export function ContactPage() {
                         </form>
                     </div>
                     
-                    <div className="contact-card">
+                    <div className="contact-card" data-harness="aside">
                         <h3><span className="highlight-text">When to Contact Us</span></h3>
                         <ul className="contact-list">
                             <li>Research collaboration opportunities</li>

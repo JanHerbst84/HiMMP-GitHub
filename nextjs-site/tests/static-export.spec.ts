@@ -276,12 +276,12 @@ test.describe("static export legacy route smoke", () => {
   });
 
   test("mobile header keeps logo, theme toggle and hamburger from overlapping", async ({ page }) => {
-    // D-9-m regression: the theme toggle sits on the logo row at <=767px,
+    // D-9-m regression: the theme toggle sits on the logo row at <=1023px,
     // so the three controls must never intersect, and the collapsed
     // sticky header must stay under 100px on phones (it was 209px).
     const unexpectedFailures = trackUnexpectedFailures(page);
 
-    for (const width of [320, 335, 375, 480, 767]) {
+    for (const width of [320, 335, 375, 480, 767, 768, 1023]) {
       await page.setViewportSize({ width, height: 800 });
       await page.goto("/publications.html");
 
@@ -484,6 +484,7 @@ test.describe("static export legacy route smoke", () => {
     });
     await mynettNavButton.click();
     await expect(mynettNavButton).toHaveClass(/active/);
+    await expect(mynettNavButton).toHaveCSS("text-decoration-line", "underline");
 
     const firstAccordion = page.locator("button.accordion").first();
     const secondAccordion = page.locator("button.accordion").nth(1);
@@ -692,13 +693,17 @@ test.describe("static export legacy route smoke", () => {
     await expect(page.locator(".chapters-grid .chapter-card")).toHaveCount(15);
     await expect(page.locator(".chapters-grid .chapter-card").first()).toContainText("1. The Pursuit of Heaviness");
 
-    const portraitWidths = await page
-      .locator("#main-content .author-bio .figure.portrait")
-      .evaluateAll((portraits) => portraits.map((portrait) => portrait.getBoundingClientRect().width));
-    expect(portraitWidths).toHaveLength(2);
-    for (const width of portraitWidths) {
+    const portraits = await page
+      .locator("#main-content .author-bio .figure.portrait img")
+      .evaluateAll((images) => images.map((image) => {
+        const { width, height } = image.getBoundingClientRect();
+        return { width, height };
+      }));
+    expect(portraits).toHaveLength(2);
+    for (const { width, height } of portraits) {
       expect(width).toBeGreaterThan(0);
       expect(width).toBeLessThanOrEqual(220);
+      expect(height).toBeGreaterThan(0);
     }
 
     await waitForLocalResponses();
@@ -797,6 +802,58 @@ test.describe("static export legacy route smoke", () => {
 
     await waitForLocalResponses();
     expect(unexpectedFailures).toEqual([]);
+  });
+
+  test("desktop chapter sidebar reveals the current chapter once without overriding manual scrolling", async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    for (const route of ["/findings/14-recommended-reading.html", "/findings/glossary.html"]) {
+      await page.goto(route);
+      const sidebar = page.locator(".findings-reader-panel");
+      await expect(sidebar.locator('[aria-current="page"]')).toBeInViewport({ ratio: 1 });
+      expect(await page.evaluate(() => window.scrollY)).toBe(0);
+      await sidebar.evaluate((panel) => { panel.scrollTop = 0; });
+      await expect(sidebar.getByRole("link", { name: "Guide home" })).toBeInViewport({ ratio: 1 });
+      await page.setViewportSize({ width: 1440, height: 890 });
+      // Let the browser deliver resize observations before checking the scroll position.
+      const scrollTop = await sidebar.evaluate((panel) => new Promise<number>((resolve) => {
+        requestAnimationFrame(() => requestAnimationFrame(() => resolve(panel.scrollTop)));
+      }));
+      expect(scrollTop).toBe(0);
+      await page.setViewportSize({ width: 1440, height: 900 });
+    }
+  });
+
+  test("a chapter sidebar first revealed at desktop width scrolls to the current chapter", async ({ page }) => {
+    await page.setViewportSize({ width: 768, height: 900 });
+    await page.goto("/findings/14-recommended-reading.html");
+    const sidebar = page.locator(".findings-reader-panel");
+    await expect(sidebar).toBeHidden();
+
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await expect(sidebar.locator('[aria-current="page"]')).toBeInViewport({ ratio: 1 });
+    expect(await page.evaluate(() => window.scrollY)).toBe(0);
+  });
+
+  test("chapter copyright notices render as UTF-8", async ({ page }) => {
+    for (const route of ["/findings/11-subjective.html", "/findings/13-future.html"]) {
+      await page.goto(route);
+      await expect(page.locator("#main-content").getByText(/^© 2025 Jan-Peter Herbst and Mark Mynett\./)).toBeVisible();
+    }
+  });
+
+  test("section buttons and audio download links use visible site styling", async ({ page }) => {
+    for (const route of ["/publications.html", "/videos.html"]) {
+      await page.goto(route);
+      const sectionButton = page.locator(".section-nav-button").first();
+      await expect(sectionButton).toHaveCSS("appearance", "none");
+      await expect(sectionButton).toHaveCSS("border-radius", "999px");
+    }
+    await page.goto("/audio.html");
+    const downloads = page.getByRole("link", { name: "Download the hi-res audio and stem files here" });
+    await expect(downloads).toHaveCount(9);
+    for (const download of await downloads.all()) {
+      await expect(download).toHaveCSS("text-decoration-line", "underline");
+    }
   });
 
   test("enhanced findings reader polish keeps the legacy content intact", async ({ page }) => {
@@ -907,6 +964,7 @@ test.describe("static export legacy route smoke", () => {
     await bonusButton.click();
 
     await expect(bonusButton).toHaveClass(/active/);
+    await expect(bonusButton).toHaveCSS("text-decoration-line", "underline");
     await expect(page.locator(".section-nav-button", { hasText: "Conceptual Interviews" })).not.toHaveClass(
       /active/
     );
