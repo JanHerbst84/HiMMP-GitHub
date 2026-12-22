@@ -160,7 +160,7 @@
   },
   {
     "file": "app/publications/page.tsx",
-    "line": 34,
+    "line": 28,
     "expr": "{ display: \"contents\" }",
     "entries": [
       {
@@ -1129,7 +1129,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 37,
+    "line": 35,
     "expr": "{ backgroundImage: \"url('assets/images/background/HiMMP-bg-publications.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
@@ -1156,7 +1156,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 50,
+    "line": 48,
     "expr": "{ color: \"white\", textDecoration: \"underline\" }",
     "entries": [
       {
@@ -1173,7 +1173,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 73,
+    "line": 71,
     "expr": "{ backgroundColor: \"#f0f8f5\", borderLeft: \"5px solid #5DC69F\", padding: \"30px\", margin: \"30px 0\", borderRadius: \"4px\" }",
     "entries": [
       {
@@ -1205,7 +1205,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 74,
+    "line": 72,
     "expr": "{ marginTop: \"0\" }",
     "entries": [
       {
@@ -1217,7 +1217,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 77,
+    "line": 75,
     "expr": "{ marginTop: \"15px\", fontSize: \"0.95em\", color: \"#666\" }",
     "entries": [
       {
@@ -1239,7 +1239,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 411,
+    "line": 410,
     "expr": "{ paddingTop: \"20px\" }",
     "entries": [
       {
@@ -1251,7 +1251,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 706,
+    "line": 708,
     "expr": "{ paddingTop: \"20px\" }",
     "entries": [
       {
@@ -1263,7 +1263,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 944,
+    "line": 949,
     "expr": "{ paddingTop: \"20px\" }",
     "entries": [
       {
@@ -1275,7 +1275,7 @@
   },
   {
     "file": "src/site/components/pages/PublicationsPage.tsx",
-    "line": 1129,
+    "line": 1137,
     "expr": "{ paddingTop: \"20px\" }",
     "entries": [
       {
@@ -1683,7 +1683,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter10.tsx",
-    "line": 34,
+    "line": 36,
     "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
@@ -1710,7 +1710,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter10.tsx",
-    "line": 65,
+    "line": 67,
     "expr": "{ \"--chapter\": \"'10'\" } as Record<string, string>",
     "entries": [
       {
@@ -1721,7 +1721,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter11.tsx",
-    "line": 34,
+    "line": 36,
     "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
@@ -1748,7 +1748,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter11.tsx",
-    "line": 65,
+    "line": 67,
     "expr": "{ \"--chapter\": \"'11'\" } as Record<string, string>",
     "entries": [
       {
@@ -1797,7 +1797,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter13.tsx",
-    "line": 32,
+    "line": 34,
     "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
@@ -1824,7 +1824,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter13.tsx",
-    "line": 63,
+    "line": 65,
     "expr": "{ \"--chapter\": \"'13'\" } as Record<string, string>",
     "entries": [
       {

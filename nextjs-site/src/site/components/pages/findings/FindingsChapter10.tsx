@@ -11,6 +11,8 @@
  * component calls (D-3-a) so the chapter audio surfaces own their
  * markup and state. D-3-b retired the controller; nothing
  * DOM-walks chapter audio surfaces any more.
+ * This chapter also carries a markup correction from `correctSource`
+ * in that script.
  */
 import { ChapterFigure } from "@/src/site/components/ChapterFigure";
 import { MixComparisonEmbed } from "@/src/site/components/MixComparisonEmbed";
@@ -98,10 +100,11 @@ export function FindingsChapter10() {
         <ul>
           <li><strong>Immersive Depth Staging</strong>: Several producers including Andrew Scheps employed a virtual soundstage concept where instruments occupy distinct positions in a three-dimensional space. In Scheps’s mix, backing vocals were positioned deep in the soundstage while lead elements remained upfront. This creates a believable space where the band exists, which enhances the perceived authenticity and depth of the production. This approach aligns with traditional rock production values, where creating a realistic performance space enhances listener engagement.</li>
           <li><strong>Controlled Ambient Space</strong>: Jens Bogren and Mike Exeter created depth through selective reverb application, using multiple ambient layers. Bogren used up to four different reverbs on drums alone, each tailored to specific elements but sharing complementary characteristics. This creates the impression of a cohesive space while maintaining separation between elements. Significantly, even these ambient-aware producers kept reverb times relatively short (typically under 1.5 seconds) to maintain impact and clarity.
-            <aside className="sidebar-box">
-              <strong>Sidebar: Reverb as a Strategic Tool</strong>
-              <p>Unlike many genres where reverb primarily creates space, metal producers use it as a strategic effect. The research found that even "dry" metal productions typically employ multiple short reverbs (under 1.5s), often frequency-specific and heavily controlled. Bogren used up to four different reverbs on drums alone, each serving a specific purpose, from attack enhancement to sustain extension, while always avoiding mud in the critical low-mid range.</p>
-            </aside>
+
+        <aside className="sidebar-box">
+          <strong>Sidebar: Reverb as a Strategic Tool</strong>
+          <p>Unlike many genres where reverb primarily creates space, metal producers use it as a strategic effect. The research found that even "dry" metal productions typically employ multiple short reverbs (under 1.5s), often frequency-specific and heavily controlled. Bogren used up to four different reverbs on drums alone, each serving a specific purpose, from attack enhancement to sustain extension, while always avoiding mud in the critical low-mid range.</p>
+        </aside>
           </li>
 
           <li><strong>Hyperreal Flatness</strong>: At the opposite extreme, Buster Odeholm minimized depth cues to create a direct transmission to the listener. By keeping elements extremely dry<sup id="ref-2"><a href="#endnote-2">2</a></sup> and upfront in the mix, he created the sensation of the sound bypassing space entirely; it is as if the instruments are physically present in the listener's space rather than captured in a recording. This approach sacrifices spatial realism for maximum impact and creates the impression of being physically confronted by sound.</li>

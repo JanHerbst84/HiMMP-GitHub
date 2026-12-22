@@ -97,13 +97,12 @@ for (const width of [1280, 390]) {
         await scanWithAxe(page, label);
         if (path === "/publications.html") {
           await page.emulateMedia({ reducedMotion: "reduce" });
-          // The state appears once the accordion has hydrated and can respond.
-          await expect(page.locator("button.accordion[aria-expanded]")).toHaveCount(4);
-          for (const button of await page.locator("button.accordion").all()) {
-            await button.click();
-            await expect(button).toHaveAttribute("aria-expanded", "true");
-            const id = await button.getAttribute("aria-controls");
-            await scanWithAxe(page, `${label} ${id}`, `[id="${id}"]`);
+          const details = page.locator(".publications-accordion");
+          await expect(details).toHaveCount(4);
+          for (const [index, item] of (await details.all()).entries()) {
+            await item.locator("summary").click();
+            await expect(item).toHaveAttribute("open");
+            await scanWithAxe(page, `${label} panel ${index + 1}`, ".publications-accordion[open]");
           }
         }
       });
@@ -177,7 +176,7 @@ for (const theme of [...themes, "system dark"] as const) {
 
 test("closed Publications accordion panels keep their links out of keyboard focus", async ({ page }) => {
   await visit(page, "/publications.html", "dark");
-  const buttons = page.locator("button.accordion");
+  const buttons = page.locator("summary.accordion");
   await expect(buttons).toHaveCount(4);
   const panels = page.locator(".accordion + .panel");
   await expect(panels).toHaveCount(4);
@@ -198,31 +197,69 @@ test("closed Publications accordion panels keep their links out of keyboard focu
   await expect(buttons.nth(1)).toBeFocused();
 });
 
+// Closed panels are hidden once the slide ends, so only this test shows whether
+// the links are also out of reach while the panel is still sliding shut.
+for (const trigger of ["its own button", "opening another panel"]) {
+  test(`Publications links cannot take focus while a panel closes by ${trigger}`, async ({ page }) => {
+    await visit(page, "/publications.html", "dark");
+    const panels = page.locator(".publications-accordion");
+    await expect(panels).toHaveCount(4);
+    const link = panels.first().locator(".panel a[href]").first();
+    const button = panels.first().locator("summary");
+    await button.click();
+    await expect.poll(() => panels.first().locator(".panel").evaluate((panel) => panel.clientHeight >= panel.scrollHeight),
+      "panel fully open").toBe(true);
+    await link.focus();
+    await expect(link).toBeFocused();
+    await button.focus();
+
+    // Slow the slide so that the check cannot race it.
+    await page.addStyleTag({ content: ".publications-accordion::details-content { transition-duration: 60s !important; }" });
+    await panels.nth(trigger === "its own button" ? 0 : 1).locator("summary").press("Enter");
+    await expect(panels.first()).not.toHaveAttribute("open");
+    const closing = await link.evaluate(async (element) => {
+      const panel = element.closest(".panel")!;
+      const height = () => panel.getBoundingClientRect().height;
+      const start = height();
+      const deadline = performance.now() + 3000;
+      while (height() >= start && performance.now() < deadline) await new Promise(requestAnimationFrame);
+      const visible = element.checkVisibility({ visibilityProperty: true })
+        && panel.getBoundingClientRect().bottom > element.getBoundingClientRect().bottom;
+      (element as HTMLElement).focus();
+      return { shrinking: height() < start, visible, focused: document.activeElement === element };
+    });
+    expect(closing).toEqual({ shrinking: true, visible: true, focused: false });
+  });
+}
+
 test("Publications accordion buttons expose and toggle their expanded state", async ({ page }) => {
   await visit(page, "/publications.html", "dark");
-  const buttons = page.locator("button.accordion");
+  const buttons = page.locator("summary.accordion");
   await expect(buttons).toHaveCount(4);
-  for (const button of await buttons.all()) {
-    await expect(button).toHaveAttribute("aria-expanded", "false");
-    const panel = button.locator("+ .panel");
-    const id = await button.getAttribute("aria-controls");
-    expect(id).toBeTruthy();
-    await expect(panel).toHaveAttribute("id", id!);
-    await expect(page.locator(`[id="${id}"]`)).toHaveCount(1);
-  }
+  const session = await page.context().newCDPSession(page);
+  const expanded = async () => {
+    const { nodes } = await session.send("Accessibility.getFullAXTree");
+    return nodes.filter(({ role }) => role?.value.startsWith("DisclosureTriangle"))
+      .map(({ properties }) => properties?.find(({ name }) => name === "expanded")?.value.value);
+  };
+  expect(await expanded()).toEqual([false, false, false, false]);
 
   const first = buttons.first();
   const second = buttons.nth(1);
+  const details = page.locator(".publications-accordion");
   await first.press("Enter");
-  await expect(first).toHaveAttribute("aria-expanded", "true");
+  await expect(details.first()).toHaveAttribute("open");
+  expect(await expanded()).toEqual([true, false, false, false]);
   await page.keyboard.press("Tab");
   await expect(first.locator("+ .panel a[href]").first()).toBeFocused();
 
   await second.press("Space");
-  await expect(first).toHaveAttribute("aria-expanded", "false");
-  await expect(second).toHaveAttribute("aria-expanded", "true");
+  await expect(details.first()).not.toHaveAttribute("open");
+  await expect(details.nth(1)).toHaveAttribute("open");
+  expect(await expanded()).toEqual([false, true, false, false]);
   await second.press("Space");
-  await expect(second).toHaveAttribute("aria-expanded", "false");
+  await expect(details.nth(1)).not.toHaveAttribute("open");
+  expect(await expanded()).toEqual([false, false, false, false]);
   await second.locator("+ .panel a[href]").first().evaluate((link) => (link as HTMLElement).focus());
   await expect(second).toBeFocused();
 });
@@ -230,7 +267,7 @@ test("Publications accordion buttons expose and toggle their expanded state", as
 for (const theme of themes) {
   test(`Publications accordion keyboard focus meets 3:1 in ${theme}`, async ({ page }) => {
     await visit(page, "/publications.html", theme);
-    const buttons = page.locator("button.accordion");
+    const buttons = page.locator("summary.accordion");
     await expect(buttons).toHaveCount(4);
     const outlines: number[] = [];
     for (const button of await buttons.all()) {
@@ -247,21 +284,84 @@ for (const theme of themes) {
   });
 }
 
+for (const width of [1280, 390, 375, 320]) {
+  test(`open Publications panels fill the page width and keep their content inside at ${width}px`, async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await visit(page, "/publications.html", "light", width);
+    const panels = page.locator(".publications-accordion");
+    await expect(panels).toHaveCount(4);
+    for (const details of await panels.all()) {
+      // A real button grows when the floated +/- marker wraps; so must the summary.
+      const [summaryHeight, buttonHeight] = await details.locator("summary").evaluate((summary) => {
+        const button = document.createElement("button");
+        button.className = summary.className;
+        button.textContent = summary.textContent;
+        summary.parentElement!.before(button);
+        const heights = [summary, button].map((element) => element.getBoundingClientRect().height);
+        button.remove();
+        return heights;
+      });
+      expect(summaryHeight).toBeCloseTo(buttonHeight, 0);
+      await details.locator("summary").click();
+      await expect(details.locator(".panel")).toBeVisible();
+      const overflow = await details.evaluate((element) => {
+        const { right } = element.getBoundingClientRect();
+        return [...element.querySelectorAll("summary, .container, .publication-card, .publication-item")]
+          .map((child) => Math.round(child.getBoundingClientRect().right - right)).filter((excess) => excess > 0);
+      });
+      expect(overflow).toEqual([]);
+      const [outer, inner] = await Promise.all([details.boundingBox(), details.locator(".panel").boundingBox()]);
+      expect(inner!.width).toBeCloseTo(outer!.width, 0);
+    }
+  });
+}
+
+test("Publications section buttons scroll to a closed panel's button", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await visit(page, "/publications.html", "light");
+  for (const details of await page.locator(".publications-accordion").all()) {
+    const id = await details.evaluate((element) => element.id || element.querySelector("section")!.id);
+    const button = page.locator(`[data-target="${id}"]`);
+    await button.click();
+    await expect.poll(() => details.locator("summary").evaluate((summary) => {
+      const nav = document.querySelector(".publication-section-nav")!;
+      const gap = summary.getBoundingClientRect().top - nav.getBoundingClientRect().bottom;
+      return gap >= 0 && gap <= 60;
+    }), id).toBe(true);
+    await expect(button).toHaveClass(/active/);
+  }
+});
+
+async function expectPanelsToOpen(page: Page) {
+  const buttons = page.locator(".accordion");
+  await expect(buttons).toHaveCount(4);
+  for (const button of await buttons.all()) {
+    const link = button.locator("+ .panel a[href]").first();
+    await expect(link).toBeHidden();
+    await button.press("Enter");
+    await expect(link).toBeVisible();
+    await link.focus();
+    await expect(link).toBeFocused();
+  }
+}
+
+test("Publications panels open when the Next.js chunks fail to load", async ({ page }) => {
+  let blocked = 0;
+  await page.route("**/_next/**/*.js", async (route) => {
+    blocked += 1;
+    await route.abort();
+  });
+  await visit(page, "/publications.html", "dark");
+  expect(blocked).toBeGreaterThan(0);
+  await expectPanelsToOpen(page);
+});
+
 test.describe("without JavaScript", () => {
   test.use({ javaScriptEnabled: false });
 
-  test("Publications panels are open and their links take keyboard focus", async ({ page }) => {
+  test("Publications panels open and their links take keyboard focus", async ({ page }) => {
     await page.goto("/publications.html");
-    const panels = page.locator(".accordion + .panel");
-    await expect(panels).toHaveCount(4);
-    await expect(page.locator("button.accordion[aria-expanded]")).toHaveCount(0);
-    for (const panel of await panels.all()) {
-      await expect(panel).not.toHaveAttribute("inert");
-      const link = panel.locator("a[href]").first();
-      await expect(link).toBeVisible();
-      await link.focus();
-      await expect(link).toBeFocused();
-    }
+    await expectPanelsToOpen(page);
   });
 });
 

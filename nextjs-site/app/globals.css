@@ -3983,31 +3983,69 @@ html a.findings-promo-banner__cta:hover {
   outline-offset: 2px;
 }
 
-/* Keep the panel's slide and let its open height follow its content.
-   Visibility hides the collapsed layout after the slide. React applies
-   inert as soon as closing begins, so links cannot receive focus during it. */
-[data-page="publications"] .accordion + .panel {
-  display: grid;
-  max-height: none;
-  grid-template-rows: 0fr;
-  visibility: hidden;
-  transition: grid-template-rows 0.3s ease-out, visibility 0s 0.3s;
+/* The panels are native <details>, which open without any page script. The
+   page's own <style> block still targets the old button and `.active` class,
+   so repeat here what <summary> does not get from browser button defaults. */
+[data-page="publications"] .accordion {
+  display: flow-root;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  line-height: normal;
+  list-style: none;
 }
 
-[data-page="publications"] .accordion[aria-expanded="true"] + .panel {
-  grid-template-rows: 1fr;
-  visibility: visible;
-  transition-delay: 0s;
+[data-page="publications"] .accordion:active {
+  transform: translateY(-1px) scale(0.98);
 }
 
-[data-page="publications"] .publications-panel-content {
+[data-page="publications"] .accordion::-webkit-details-marker {
+  display: none;
+}
+
+[data-page="publications"] [open] > .accordion {
+  background-color: #ddd;
+}
+
+[data-page="publications"] [open] > .accordion::after {
+  content: "−";
+}
+
+[data-page="publications"] .panel {
+  min-width: 0;
   min-height: 0;
+  max-height: none;
   overflow: clip;
+  transition: none;
+}
+
+/* `*` does not match this pseudo-element, so pass the page's box-sizing on. */
+[data-page="publications"] .publications-accordion::details-content {
+  box-sizing: inherit;
+  display: grid;
+  grid-template-rows: 0fr;
+  width: 100%;
+}
+
+[data-page="publications"] .publications-accordion[open]::details-content {
+  grid-template-rows: 1fr;
+  transition: grid-template-rows 0.3s ease-out, content-visibility 0.3s allow-discrete;
+}
+
+/* While a panel slides shut its links are still visible, so make it inert as
+   soon as closing begins. Browsers without `interactivity` close at once. */
+@supports (interactivity: inert) {
+  [data-page="publications"] .publications-accordion:not([open]) > .panel {
+    interactivity: inert;
+  }
+
+  [data-page="publications"] .publications-accordion:not([open])::details-content {
+    transition: grid-template-rows 0.3s ease-out, content-visibility 0.3s allow-discrete;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  [data-page="publications"] .accordion + .panel {
-    transition: none;
+  [data-page="publications"] .publications-accordion::details-content {
+    transition: none !important;
   }
 }
 

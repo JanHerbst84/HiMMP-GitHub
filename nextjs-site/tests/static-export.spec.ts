@@ -486,19 +486,20 @@ test.describe("static export legacy route smoke", () => {
     await expect(mynettNavButton).toHaveClass(/active/);
     await expect(mynettNavButton).toHaveCSS("text-decoration-line", "underline");
 
-    const firstAccordion = page.locator("button.accordion").first();
-    const secondAccordion = page.locator("button.accordion").nth(1);
+    const firstAccordion = page.locator("summary.accordion").first();
+    const secondAccordion = page.locator("summary.accordion").nth(1);
     const firstPanel = firstAccordion.locator("+ .panel");
     const secondPanel = secondAccordion.locator("+ .panel");
+    const disclosures = page.locator(".publications-accordion");
 
     await firstAccordion.click();
-    await expect(firstAccordion).toHaveClass(/active/);
+    await expect(disclosures.first()).toHaveAttribute("open");
     await expect(firstPanel).toBeVisible();
 
     await secondAccordion.click();
-    await expect(firstAccordion).not.toHaveClass(/active/);
+    await expect(disclosures.first()).not.toHaveAttribute("open");
     await expect(firstPanel).toBeHidden();
-    await expect(secondAccordion).toHaveClass(/active/);
+    await expect(disclosures.nth(1)).toHaveAttribute("open");
     await expect(secondPanel).toBeVisible();
 
     await page.evaluate(() => window.scrollTo(0, 0));

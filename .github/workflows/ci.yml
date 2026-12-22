@@ -162,6 +162,7 @@ jobs:
 
       - name: Run offline regression and PHP hardening tests
         run: |
+          npm run ports:check
           npm run test:audit-equivalences
           npm run test:sitemap
           npm run test:hardening

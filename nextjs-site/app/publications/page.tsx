@@ -8,12 +8,6 @@ import { PublicationsPage } from "@/src/site/components/pages/PublicationsPage";
 
 const ROUTE_PATH = "/publications";
 const SOURCE_FILE = "publications.html";
-// Without JavaScript the accordion buttons do nothing, so leave the panels open.
-const NO_SCRIPT_STYLES = `
-[data-page="publications"] .accordion + .panel {
-  grid-template-rows: 1fr !important;
-  visibility: visible !important;
-}`;
 
 export async function generateMetadata() {
   const content = getLegacyPageContent(SOURCE_FILE);
@@ -22,7 +16,7 @@ export async function generateMetadata() {
 
 export default function PublicationsRoute() {
   const content = getLegacyPageContent(SOURCE_FILE);
-  // The React accordion owns expansion and focusability on this route.
+  // Native <details> elements open the panels, so the legacy accordion script is dropped.
   const bodyScripts = content.bodyScripts.filter((script) =>
     !script.content.includes("var accordions = document.querySelectorAll('.accordion');")
   );
@@ -33,9 +27,6 @@ export default function PublicationsRoute() {
       <SiteShell activePath={ROUTE_PATH}>
         <div data-page="publications" style={{ display: "contents" }}>
           <LegacyStyles styles={content.headStyles} />
-          <noscript>
-            <style dangerouslySetInnerHTML={{ __html: NO_SCRIPT_STYLES }} />
-          </noscript>
           <LegacyScripts scripts={content.jsonLdScripts} />
           <PublicationsPage />
         </div>

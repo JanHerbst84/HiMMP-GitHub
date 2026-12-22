@@ -51,7 +51,27 @@ function cssToJsxStyle(decl) {
   return `style={{ ${entries.join(', ')} }}`;
 }
 
-let jsx = afterHero
+// The legacy accordion needed a script to open. Native <details> elements do
+// not, and the shared `name` keeps one panel open at a time.
+const accordionRe = /<button class="accordion">([^<]*)<\/button>(\s*)<div class="panel">/g;
+const accordionCount = afterHero.match(accordionRe)?.length ?? 0;
+const closingRe = /( *)<\/div>(?=\s*(?:<button class="accordion">|$))/g;
+const withDetails = afterHero
+  .trimEnd()
+  .replace(closingRe, '$1</div>\n$1</details>')
+  .replace(accordionRe, '<details class="publications-accordion" name="publications-accordion">$2<summary class="accordion">$1</summary>$2<div class="panel">');
+// The section buttons scroll to these ids. Put each on the <details>, which has
+// a position in every browser while its content is closed.
+const withIds = withDetails.replace(
+  /<details ([^>]*>\s*<summary[^>]*>[^<]*<\/summary>\s*<div class="panel">\s*<section\b[^>]*?) id="([^"]+)"/g,
+  '<details id="$2" $1'
+);
+const closedCount = withDetails.match(/<\/details>/g)?.length ?? 0;
+if (accordionCount !== 4 || closedCount !== 4) {
+  throw new Error(`expected 4 accordion panels, opened ${accordionCount} and closed ${closedCount}`);
+}
+
+let jsx = withIds
   .replace(/\bclass=/g, 'className=')
   .replace(/\bfor=/g, 'htmlFor=')
   .replace(/<br>/gi, '<br />')
@@ -59,7 +79,9 @@ let jsx = afterHero
   .replace(/<input\b([^>]*)>/gi, '<input$1 />')
   // Convert inline `style="prop: val; prop2: val2"` to a JSX style object
   // literal. Kebab-case CSS properties are converted to camelCase keys.
-  .replace(/\bstyle="([^"]+)"/g, (_match, decl) => cssToJsxStyle(decl));
+  .replace(/\bstyle="([^"]+)"/g, (_match, decl) => cssToJsxStyle(decl))
+  // JSX drops the space before a line break, so keep "Author & Author" spaced.
+  .replace(/(<\/(?:a|span)>) &[ \t]*$/gm, '$1{" & "}');
 
 const out = `/**
  * Publications page — tenth page to leave the legacy injected-HTML
@@ -81,14 +103,10 @@ const out = `/**
  *
  * - section-nav-button scrolling (5 buttons + scroll-to-target +
  *   active-section-highlight) — same pattern as the videos page.
- * - accordion toggle behaviour for the 4 \`<button class="accordion">\`
- *   sections.
  * - publication-section-nav highlight on scroll.
  *
- * All three scripts come through the standard
- * <LegacyScripts scripts={content.bodyScripts}> path in the route
- * file. They only ADD event listeners; they do not write to React-
- * managed DOM, so no hydration race is expected.
+ * The route retains the legacy section navigation scripts. The 4
+ * accordion sections are native <details> and need no script.
  *
  * \`parity:text\` byte-compares visible <main> text against the
  * legacy file and confirms zero content drift — this is the
@@ -123,5 +141,16 @@ ${jsx.trimEnd()}
 }
 `;
 
-writeFileSync(path.join(repoRoot, 'nextjs-site/src/site/components/pages/PublicationsPage.tsx'), out);
+const outPath = path.join(repoRoot, 'nextjs-site/src/site/components/pages/PublicationsPage.tsx');
+// `--check` writes nothing and exits 1 when the committed page differs from
+// what this script would generate.
+if (process.argv.includes('--check')) {
+  if (readFileSync(outPath, 'utf8') !== out) {
+    console.error('PublicationsPage.tsx differs from the generator output. Change the source or this script, then rerun it.');
+    process.exit(1);
+  }
+  console.log('PublicationsPage.tsx matches the generator.');
+  process.exit(0);
+}
+writeFileSync(outPath, out);
 console.log('wrote PublicationsPage.tsx (' + out.split('\n').length + ' lines)');

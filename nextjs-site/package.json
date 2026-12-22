@@ -14,6 +14,7 @@
     "test:hardening": "node scripts/test-hardening.mjs",
     "test:audit-equivalences": "node scripts/test-d1-equivalence-enforcement.mjs",
     "inventory": "node scripts/inventory-current-site.mjs",
+    "ports:check": "node scripts/port-findings-chapters.mjs --check && node scripts/port-publications.mjs --check",
     "parity": "node scripts/check-static-parity.mjs",
     "parity:content": "node scripts/check-content-parity.mjs",
     "parity:links": "node scripts/check-local-references.mjs",
