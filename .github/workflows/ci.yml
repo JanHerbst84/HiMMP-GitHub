@@ -90,13 +90,31 @@ jobs:
           curl --fail --silent --show-error --retry 10 --retry-connrefused --retry-delay 1 --output /dev/null http://127.0.0.1:4173/
 
           # The runner-installed Chrome supports the audit's sandboxed launch.
+          # Only the baselined text-measure and spacing codes (CI2) are downgraded to a warning. Any other finding
+          # (request-failed for audio, console-error, page-status, font, overflow), unparseable output or a crash fails.
           audit_status=0
-          python3 tools/vendor/site_audit.py site-harness.json --chrome "$(command -v google-chrome)" || audit_status=$?
+          python3 tools/vendor/site_audit.py site-harness.json --chrome "$(command -v google-chrome)" --json \
+            > "$RUNNER_TEMP/site-audit.json" || audit_status=$?
           case "$audit_status" in
-            0) ;;
-            1) echo "::warning::Site audit reported findings. See CI2 in the visual ledger." ;;
+            0|1) ;;
             *) exit "$audit_status" ;;
           esac
+          python3 - "$RUNNER_TEMP/site-audit.json" <<'PY'
+          import json, sys
+          from collections import Counter
+
+          BASELINED = {"measure", "blank-band"}  # CI2 in the visual ledger
+          findings = json.load(open(sys.argv[1], encoding="utf-8"))["findings"]
+          blocking = [f for f in findings if not f.get("advisory")]
+          unexpected = [f for f in blocking if f["code"] not in BASELINED]
+          counts = Counter(f["code"] for f in blocking)
+          print("Blocking findings by code:", dict(counts) or "none")
+          for f in unexpected:
+              print(f"::error::{f['code']} | {f['route']} @ {f['width']} | {f['element']} | {f['measured']} (limit {f['limit']})")
+          if blocking and not unexpected:
+              print("::warning::Site audit reported only baselined measure/blank-band findings. See CI2 in the visual ledger.")
+          sys.exit(1 if unexpected else 0)
+          PY
 
       - name: Upload QA failure evidence
         if: failure()
@@ -106,6 +124,7 @@ jobs:
           path: |
             nextjs-site/test-results/
             ${{ runner.temp }}/himmp-audit-server.log
+            ${{ runner.temp }}/site-audit.json
           if-no-files-found: ignore
           retention-days: 7
 
