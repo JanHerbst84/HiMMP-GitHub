@@ -8,12 +8,21 @@ export interface SiteFinding {
     measured: unknown;
     limit: unknown;
     advisory: boolean;
+    message?: string;
 }
 
 export interface SiteSelectors {
     running_text?: string;
     metadata?: string;
-    intro_aside?: {scope?: string; intro: string; aside: string; required?: boolean}[];
+    intro_aside?: {
+        scope?: string;
+        intro: string;
+        aside: string;
+        required?: boolean;
+        max_gap_px?: number;
+        required_min_width?: number;
+    }[];
+    chart_marks?: {scope: string; mark: string; category_attr: string}[];
     header?: string;
     clip_allowlist?: string[];
 }
@@ -26,6 +35,7 @@ export interface SiteOptions {
     selectors?: SiteSelectors;
     fonts?: Record<string, string>;
     timeout?: number;
+    load_images?: boolean;
 }
 
 export interface SiteMetadata {

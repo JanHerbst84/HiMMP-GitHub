@@ -68,6 +68,26 @@
                 {
                     "source": "playbooks/website-visual-review-prompt.md",
                     "dest": "nextjs-site/playbooks/website-visual-review-prompt.md"
+                },
+                {
+                    "source": "tools/site_browser_checks.mjs",
+                    "dest": "nextjs-site/tools/vendor/site_browser_checks.mjs"
+                },
+                {
+                    "source": "tools/site_browser_checks.d.mts",
+                    "dest": "nextjs-site/tools/vendor/site_browser_checks.d.mts"
+                },
+                {
+                    "source": "tools/site_accessibility.mjs",
+                    "dest": "nextjs-site/tools/vendor/site_accessibility.mjs"
+                },
+                {
+                    "source": "tools/site_accessibility.d.mts",
+                    "dest": "nextjs-site/tools/vendor/site_accessibility.d.mts"
+                },
+                {
+                    "source": "tools/site_copy_audit.py",
+                    "dest": "nextjs-site/tools/vendor/site_copy_audit.py"
                 }
             ]
         },
@@ -78,6 +98,24 @@
                 {
                     "source": "tools/vendor_sync.py",
                     "dest": "nextjs-site/tools/vendor/vendor_sync.py"
+                }
+            ]
+        },
+        {
+            "name": "writing-tools-copy",
+            "source_repo": "~/github/writing-tools",
+            "files": [
+                {
+                    "source": "tools/web_page_copy_check.py",
+                    "dest": "nextjs-site/tools/vendor/web_page_copy_check.py"
+                },
+                {
+                    "source": "tools/app_copy_check.py",
+                    "dest": "nextjs-site/tools/vendor/app_copy_check.py"
+                },
+                {
+                    "source": "tools/_manuscript_lex.py",
+                    "dest": "nextjs-site/tools/vendor/_manuscript_lex.py"
                 }
             ]
         }
