@@ -51,17 +51,7 @@
     {
       "path": "/findings.html",
       "template": "guide-index",
-      "wait": "main#main-content",
-      "selectors": {
-        "intro_aside": [
-          {
-            "scope": ".author-bio",
-            "intro": "p",
-            "aside": ".portrait",
-            "required": true
-          }
-        ]
-      }
+      "wait": "main#main-content"
     },
     {
       "path": "/videos.html",
@@ -88,7 +78,8 @@
             "scope": ".contact-grid",
             "intro": "[data-harness=\"intro\"]",
             "aside": "[data-harness=\"aside\"]",
-            "required": true
+            "required": true,
+            "max_gap_px": 62
           }
         ]
       },

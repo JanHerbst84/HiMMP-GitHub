@@ -23,6 +23,7 @@ jobs:
         working-directory: nextjs-site
     env:
       NEXT_TELEMETRY_DISABLED: 1
+      CIRCLE_NODE_TOTAL: 3 # Next.js reserves one CPU when sizing its worker pool.
       HIMMP_PLAYWRIGHT_CHANNEL: chromium
       PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/.playwright-browsers
 
@@ -48,6 +49,33 @@ jobs:
           npm run build:audio
           npm run preflight:deploy
 
+      - name: Check built copy, navigation, coverage, and fact receipts
+        env:
+          PYTHONDONTWRITEBYTECODE: 1
+        run: |
+          audit_status=0
+          python3 tools/vendor/site_copy_audit.py site-harness.json --html out --repo . --json \
+            > "$RUNNER_TEMP/site-copy-audit.json" || audit_status=$?
+          if [[ "$audit_status" -le 1 ]]; then
+            python3 - "$RUNNER_TEMP/site-copy-audit.json" <<'PYTHON'
+          import json
+          import sys
+
+          with open(sys.argv[1], encoding="utf-8") as report:
+              print("Copy audit:", json.load(report)["summary"])
+          PYTHON
+          fi
+          exit "$audit_status"
+
+      - name: Upload copy audit evidence
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: himmp-copy-audit
+          path: ${{ runner.temp }}/site-copy-audit.json
+          if-no-files-found: ignore
+          retention-days: 7
+
       - name: Check export parity
         run: |
           npm run parity
@@ -71,13 +99,13 @@ jobs:
         uses: actions/cache@v5
         with:
           path: ${{ env.PLAYWRIGHT_BROWSERS_PATH }}
-          key: ${{ runner.os }}-${{ runner.arch }}-ubuntu24-playwright-${{ hashFiles('nextjs-site/package-lock.json') }}
+          key: ${{ runner.os }}-${{ runner.arch }}-ubuntu24-chromium-webkit-${{ hashFiles('nextjs-site/package-lock.json') }}
 
-      - name: Install Chromium and operating-system dependencies
-        run: npx --no-install playwright install --with-deps --no-shell chromium
+      - name: Install Chromium, WebKit, and operating-system dependencies
+        run: npx --no-install playwright install --with-deps --no-shell chromium webkit
 
       - name: Run the full Playwright suite against the production export
-        run: npx --no-install playwright test
+        run: npx --no-install playwright test --workers=2
 
       - name: Run the vendored site audit
         # CI2 in docs/reviews/2026-12-22-ci/visual-ledger.md.
@@ -156,9 +184,8 @@ jobs:
           else
             base_sha="${BEFORE_PUSH:?missing previous main commit}"
           fi
-          python3 tools/vendor/visual_review_ledger.py site-harness.json \
-            ../docs/reviews/2026-12-22-site-harness/visual-ledger.md \
-            ../docs/reviews/2026-12-22-ci/visual-ledger.md --repo .. --base "$base_sha"
+          mapfile -t ledgers < <(find ../docs/reviews -type f -name '*ledger*.md' | sort)
+          python3 tools/vendor/visual_review_ledger.py site-harness.json "${ledgers[@]}" --repo .. --base "$base_sha"
 
       - name: Run offline regression and PHP hardening tests
         run: |

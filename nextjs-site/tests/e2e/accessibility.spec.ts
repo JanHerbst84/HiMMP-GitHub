@@ -2,6 +2,7 @@ import AxeBuilder from "@axe-core/playwright";
 import type { Result } from "axe-core";
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import config from "../../site-harness.json";
+import { makeColoursReadable } from "../axe-colours";
 
 const themes = ["light", "dark"] as const;
 type Theme = (typeof themes)[number];
@@ -34,28 +35,8 @@ async function visit(page: Page, path: string, theme: Theme, width = 1280) {
   await expect(page.locator("html")).toHaveAttribute("data-theme", theme);
 }
 
-// Chrome serialises color-mix() results with `none` channels, which axe cannot
-// parse: it then drops the node, or the whole color-contrast rule. CSS renders a
-// missing channel as 0, so give axe the same colour with 0 in its place.
-async function makeColoursReadable(page: Page) {
-  await page.evaluate(() => {
-    const original = window.getComputedStyle;
-    const readable = (value: unknown) => typeof value === "string"
-      ? value.replace(/\b(?:oklch|oklab|lch|lab|color)\([^()]*\)/g, (colour) => colour.replace(/\bnone\b/g, "0"))
-      : value;
-    window.getComputedStyle = (element, pseudo) => new Proxy(original.call(window, element, pseudo), {
-      get(style, property) {
-        const value = Reflect.get(style, property, style);
-        return typeof value === "function"
-          ? (...args: unknown[]) => readable(value.apply(style, args))
-          : readable(value);
-      }
-    });
-  });
-}
-
 async function runAxe(page: Page, selector?: string) {
-  await makeColoursReadable(page);
+  await page.evaluate(makeColoursReadable);
   const scan = new AxeBuilder({ page }).withTags(wcagTags);
   if (selector) scan.include(selector);
   return scan.analyze();
