@@ -444,8 +444,20 @@ test.describe("without JavaScript", () => {
 
 type Paint = "color" | "border-top-color" | "outline-color" | "bullet";
 
+function contrastRatio(background: number[], foreground: number[]) {
+  function luminance(rgb: number[]) {
+    const [r, g, b] = rgb.map((byte) => byte / 255)
+      .map((c) => c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  }
+
+  const bg = luminance(background);
+  const fg = luminance(foreground);
+  return (Math.max(fg, bg) + 0.05) / (Math.min(fg, bg) + 0.05);
+}
+
 async function contrast(element: Locator, paint: Paint) {
-  return element.evaluate((node, property) => {
+  const { background, foreground } = await element.evaluate((node, property) => {
     const canvas = document.createElement("canvas");
     canvas.width = canvas.height = 1;
     const context = canvas.getContext("2d", { willReadFrequently: true })!;
@@ -461,21 +473,13 @@ async function contrast(element: Locator, paint: Paint) {
       context.fillRect(0, 0, 1, 1);
     }
 
-    function luminance() {
-      const rgba = context.getImageData(0, 0, 1, 1).data;
-      const [r, g, b] = [...rgba.slice(0, 3)].map((value) => {
-        const channel = value / 255;
-        return channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4;
-      });
-      return 0.2126 * r + 0.7152 * g + 0.0722 * b;
-    }
-
     context.fillStyle = "white";
     context.fillRect(0, 0, 1, 1);
     const isText = property === "color" || property === "bullet";
-    drawBackground(isText ? node : node.parentElement);
-    const background = luminance();
     const style = getComputedStyle(node);
+    const insetOutline = property === "outline-color" && parseFloat(style.outlineOffset) < 0;
+    drawBackground(isText || insetOutline ? node : node.parentElement);
+    const background = [...context.getImageData(0, 0, 1, 1).data.slice(0, 3)];
     if (property === "border-top-color" && style.backgroundClip === "border-box") {
       context.fillStyle = style.backgroundColor;
       context.fillRect(0, 0, 1, 1);
@@ -484,10 +488,193 @@ async function contrast(element: Locator, paint: Paint) {
       ? getComputedStyle(node, "::before").color
       : style.getPropertyValue(property);
     context.fillRect(0, 0, 1, 1);
-    const foreground = luminance();
-    return (Math.max(foreground, background) + 0.05) / (Math.min(foreground, background) + 0.05);
+    const foreground = [...context.getImageData(0, 0, 1, 1).data.slice(0, 3)];
+    return { background, foreground };
   }, paint);
+  return contrastRatio(background, foreground);
 }
+
+// Each route supplies a distinct control or a distinct surface for its ring.
+const focusCases = [
+  {
+    path: "/", width: 390,
+    controls: [".skip-to-content", ".logo a", ".menu-toggle", ".theme-toggle",
+      ".read-more--ghost", ".footer-nav a"]
+  },
+  {
+    path: "/", width: 1280,
+    controls: [".read-more:not(.read-more--ghost)"],
+    painted: [".nav-links a.active", ".nav-links a:not(.active)", ".hero a[href]",
+      ".findings-promo-banner__cta", ".lazy-video-trigger"]
+  },
+  {
+    path: "/publications.html", width: 1280,
+    controls: [".section-nav-button", "summary.accordion", ".publication-author"]
+  },
+  {
+    path: "/videos.html", width: 390,
+    controls: [".section-nav-button", ".video-item a.resource-button"],
+    painted: [".hero a.resource-button", ".lazy-video-trigger"]
+  },
+  {
+    path: "/contact.html", width: 390,
+    controls: ["input[type=text]", "input[type=email]", "textarea", "button[type=submit]"]
+  },
+  {
+    path: "/audio.html", width: 1280,
+    controls: [".mix-btn.active", ".mix-btn:not(.active)", ".download-link"],
+    painted: [".audio-comparison audio[controls]", "#mix-player[controls]"]
+  },
+  {
+    path: "/findings/07-meta-instrument.html", width: 390,
+    controls: [".findings-reader-compact > summary", ".findings-reader-compact a",
+      ".findings-reader-sections a:visible", ".findings-reader-bottombar a",
+      ".figure-original-link", ".mix-button.active", ".mix-button:not(.active)"],
+    painted: [".mix-comparison-embed audio[controls]"]
+  },
+  {
+    path: "/findings/07-meta-instrument.html", width: 1280,
+    controls: [".findings-reader-topbar a"],
+    painted: [".findings-reader-panel__nav a[aria-current]", ".findings-reader-panel__nav a:not([aria-current])"]
+  }
+];
+
+async function focusControl(page: Page, control: Locator) {
+  // Seed keyboard modality, then move to the requested control without activating it.
+  await page.keyboard.press("Tab");
+  await control.focus();
+  await expect(control).toBeFocused();
+  expect(await control.evaluate((node) => node.matches(":focus-visible"))).toBe(true);
+  await control.evaluate((node) => node.scrollIntoView({ block: "center", behavior: "instant" }));
+}
+
+async function expectFocusOutline(outline: Locator, label: string) {
+  const style = await outline.evaluate((node) => {
+    const css = getComputedStyle(node);
+    return { style: css.outlineStyle, width: parseFloat(css.outlineWidth) };
+  });
+  expect(style.style, label).toBe("solid");
+  expect(style.width, label).toBeGreaterThan(0);
+  expect.soft(await contrast(outline, "outline-color"), label).toBeGreaterThanOrEqual(3);
+}
+
+// Measure the rendered ring where images, gradients, scroll clipping or
+// browser-owned media controls make computed outline colours insufficient.
+async function expectPaintedFocus(page: Page, outline: Locator, label: string) {
+  const { bounds, width, offset, nativeAudio, style } = await outline.evaluate((node) => {
+    node.scrollIntoView({ block: "center", behavior: "instant" });
+    const css = getComputedStyle(node);
+    const { top, bottom, left, right } = node.getBoundingClientRect();
+    return {
+      bounds: { top, bottom, left, right },
+      width: parseFloat(css.outlineWidth),
+      offset: parseFloat(css.outlineOffset),
+      nativeAudio: node instanceof HTMLAudioElement,
+      style: css.outlineStyle
+    };
+  });
+  expect(style, label).toBe(nativeAudio ? "auto" : "solid");
+  expect(width, label).toBeGreaterThan(0);
+
+  const x = Math.floor((bounds.left + bounds.right) / 2);
+  const y = Math.floor((bounds.top + bounds.bottom) / 2);
+  const reach = offset + width;
+  const top = Math.round(bounds.top - reach);
+  const bottom = Math.round(bounds.bottom + reach);
+  const left = Math.round(bounds.left - reach);
+  const right = Math.round(bounds.right + reach);
+
+  // Chromium paints native audio outlines with two adjacent tones. Compare
+  // those tones and the surrounding surface at the top of the native player.
+  const edges = nativeAudio ? [
+    { side: "native top", points: [[x, top - 1], [x, top], [x, top + 1]] }
+  ] : [
+    { side: "top", points: [[x, top - 1], [x, top + Math.floor(width / 2)]] },
+    { side: "bottom", points: [[x, bottom], [x, bottom - Math.ceil(width / 2)]] },
+    { side: "left", points: [[left - 1, y], [left + Math.floor(width / 2), y]] },
+    { side: "right", points: [[right, y], [right - Math.ceil(width / 2), y]] }
+  ];
+  const pixels = await page.evaluate(async ({ data, edges }) => {
+    const bytes = Uint8Array.from(atob(data), (byte) => byte.charCodeAt(0));
+    const image = await createImageBitmap(new Blob([bytes], { type: "image/png" }));
+    const canvas = document.createElement("canvas");
+    canvas.width = image.width;
+    canvas.height = image.height;
+    const context = canvas.getContext("2d")!;
+    context.drawImage(image, 0, 0);
+    return edges.map(({ side, points }) => ({
+      side,
+      colours: points.map(([x, y]) => [...context.getImageData(x, y, 1, 1).data.slice(0, 3)])
+    }));
+  }, { data: (await page.screenshot({ scale: "css" })).toString("base64"), edges });
+  for (const { side, colours } of pixels) {
+    const ratios = colours.slice(1).map((colour, index) => contrastRatio(colours[index], colour));
+    expect.soft(Math.max(...ratios), `${label} (${side})`).toBeGreaterThanOrEqual(3);
+  }
+}
+
+for (const theme of themes) {
+  for (const { path, width, controls, painted = [] } of focusCases) {
+    test(`focus contrast ${path} at ${width}px in ${theme}`, async ({ page }) => {
+      await page.emulateMedia({ reducedMotion: "reduce" });
+      await visit(page, path, theme, width);
+      await page.evaluate(() => document.fonts.ready);
+      for (const selector of [...controls, ...painted]) {
+        await test.step(selector, async () => {
+          const control = page.locator(selector).first();
+          await focusControl(page, control);
+          if (painted.includes(selector)) {
+            const outline = selector === ".lazy-video-trigger" ? control.locator("..") : control;
+            await expectPaintedFocus(page, outline, selector);
+          } else {
+            await expectFocusOutline(control, selector);
+          }
+          if (selector === ".findings-reader-compact > summary") {
+            await control.press("Enter");
+            await expect(control.locator("..")).toHaveAttribute("open");
+            await expectFocusOutline(control, `${selector} (open)`);
+          }
+        });
+      }
+    });
+  }
+
+  test(`focus contrast on an activated video frame in ${theme}`, async ({ page }) => {
+    await page.route("https://www.youtube-nocookie.com/embed/**", (route) =>
+      route.fulfill({ contentType: "text/html", body: "<button>Play video</button>" }));
+    await visit(page, "/", theme);
+    const trigger = page.locator(".lazy-video-trigger").first();
+    await focusControl(page, trigger);
+    await trigger.press("Enter");
+    const frame = page.locator(".lazy-video-frame").first();
+    await expect(frame).toBeFocused();
+    await expect(frame.contentFrame().getByRole("button", { name: "Play video" })).toBeVisible();
+    await expectPaintedFocus(page, frame.locator(".."), "activated video frame");
+  });
+
+  test(`mouse activation leaves the video container without an outline in ${theme}`, async ({ page }) => {
+    await page.route("https://www.youtube-nocookie.com/embed/**", (route) =>
+      route.fulfill({ contentType: "text/html", body: "<button>Play video</button>" }));
+    await visit(page, "/", theme);
+    await page.locator(".lazy-video-trigger").first().click();
+    const frame = page.locator(".lazy-video-frame").first();
+    await expect(frame).toBeFocused();
+    await expect(frame.contentFrame().getByRole("button", { name: "Play video" })).toBeVisible();
+    await expect(frame.locator("..")).toHaveCSS("outline-style", "none");
+  });
+}
+
+test("focus contrast follows the system dark theme", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "dark", reducedMotion: "reduce" });
+  await visit(page, "/", "dark", 390);
+  await page.locator(".theme-toggle[data-theme-choice=dark]").click();
+  await expect(page.locator("html")).not.toHaveAttribute("data-theme");
+  for (const selector of [".menu-toggle", ".theme-toggle", ".logo a", ".footer-nav a"]) {
+    const control = page.locator(selector).first();
+    await focusControl(page, control);
+    await expectFocusOutline(control, selector);
+  }
+});
 
 for (const theme of themes) {
   test(`Contact field borders and form keyboard focus meet 3:1 in ${theme}`, async ({ page }) => {
