@@ -38,6 +38,17 @@ html body {
   line-height: 1.6;
 }
 
+/* A visible ring on the page surface, including in dark mode. */
+:where(a[href], .section-nav-button):focus-visible {
+  outline: 2px solid var(--color-fg);
+  outline-offset: 2px;
+}
+
+/* These backgrounds stay dark in both themes. */
+:where(.hero a[href], .chapter-hero a[href], .site-footer a[href]):focus-visible {
+  outline-color: var(--color-chrome-fg);
+}
+
 .site-header,
 .site-footer,
 .skip-to-content {
@@ -1700,7 +1711,7 @@ a {
 }
 
 .figure-original-link:focus-visible {
-  outline: 3px solid var(--secondary-color);
+  outline: 3px solid var(--color-fg);
   outline-offset: 4px;
 }
 
@@ -1776,9 +1787,15 @@ a {
   background: linear-gradient(rgba(0, 0, 0, 0.08), rgba(0, 0, 0, 0.36));
 }
 
-.lazy-video-trigger:focus-visible {
-  outline: 3px solid var(--secondary-color);
-  outline-offset: -5px;
+/* Keep the ring outside the thumbnail and the container's clipping edge.
+   Apply the same ring when the loaded iframe itself receives focus. */
+.lazy-video-container:has(> :is(.lazy-video-trigger:focus-visible, .lazy-video-frame:focus-within)) {
+  outline: 3px solid var(--color-fg);
+  outline-offset: 2px;
+}
+
+.lazy-video-container:has(> .lazy-video-trigger:focus-visible) > .lazy-video-trigger {
+  outline: none;
 }
 
 .lazy-video-trigger__thumb {
@@ -1854,7 +1871,7 @@ a {
   }
 
   .findings-reader-compact > summary:focus-visible {
-    outline: 3px solid var(--secondary-color);
+    outline: 3px solid var(--color-fg);
     outline-offset: -3px;
   }
 
@@ -3201,7 +3218,7 @@ html .mix-comparison-embed .mix-button:focus-visible {
 }
 
 html .mix-comparison-embed .mix-button:focus-visible {
-  outline: 2px solid var(--color-mint);
+  outline: 2px solid var(--color-focus-accent);
   outline-offset: 2px;
 }
 
@@ -3834,7 +3851,7 @@ html .theme-toggle:focus-visible {
 }
 
 html .theme-toggle:focus-visible {
-  outline: 2px solid var(--color-mint);
+  outline: 2px solid var(--color-focus-accent);
   outline-offset: 2px;
 }
 
@@ -4650,7 +4667,7 @@ html .menu-toggle {
 }
 
 html .menu-toggle:focus-visible {
-  outline: 2px solid var(--color-mint);
+  outline: 2px solid var(--color-focus-accent);
   outline-offset: 2px;
 }
 
