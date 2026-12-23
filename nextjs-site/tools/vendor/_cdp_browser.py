@@ -27,6 +27,13 @@ class QAError(Exception):
     """Usage, page or browser failure (exit 2)."""
 
 
+class _CommandTimeout(QAError):
+    """A DevTools command did not receive a response by its deadline."""
+
+
+CHROME_STARTUP_TIMEOUT = 60.0
+
+
 def find_chrome(override: str | None = None) -> str:
     candidate = override or os.environ.get("REVIEW_PAGE_QA_CHROME")
     if candidate:
@@ -333,9 +340,12 @@ class Browser:
         except OSError as exc:
             raise QAError(f"cannot start browser {chrome}: {exc}") from exc
         try:
-            self.call("Fetch.enable", {"patterns": [{"urlPattern": "*", "requestStage": "Request"}]})
-        except BaseException:
+            self.call("Fetch.enable", {"patterns": [{"urlPattern": "*", "requestStage": "Request"}]},
+                      timeout=max(CHROME_STARTUP_TIMEOUT, timeout))
+        except BaseException as exc:
             self.close()
+            if isinstance(exc, _CommandTimeout):
+                raise QAError("browser startup timed out waiting for Fetch.enable") from exc
             raise
 
     def _post(self, method: str, params: dict | None, session: str | None) -> int:
@@ -402,7 +412,7 @@ class Browser:
         while True:
             msg = self._next(deadline)
             if msg is None:
-                raise QAError(f"browser timed out on {method}")
+                raise _CommandTimeout(f"browser timed out on {method}")
             if "method" in msg:
                 self._event(msg)
             elif msg.get("id") == ident:
