@@ -5,18 +5,10 @@ type SiteHeaderProps = {
   activePath: string;
 };
 
-/*
- * Nav active-state match. Exact-equal handles the simple case (/about,
- * /publications, etc.). The prefix branch covers sub-routes — primarily
- * the 14 findings chapter routes `/findings/<slug>`, which should
- * activate the "findings" tab the same way `/findings` does. The
- * `routePath !== "/"` guard prevents the home item from matching every
- * other path (every path starts with "/").
- */
-function isNavItemActive(item: NavItem, activePath: string): boolean {
-  if (item.routePath === activePath) return true;
-  if (item.routePath === "/") return false;
-  return activePath.startsWith(item.routePath + "/");
+function navCurrent(item: NavItem, activePath: string): "page" | "location" | undefined {
+  if (item.routePath === activePath) return "page";
+  // The Findings landing link represents the current section on chapter routes.
+  if (item.routePath !== "/" && activePath.startsWith(item.routePath + "/")) return "location";
 }
 
 export function SiteHeader({ activePath }: SiteHeaderProps) {
@@ -41,13 +33,16 @@ export function SiteHeader({ activePath }: SiteHeaderProps) {
           </button>
           <nav className="main-nav" aria-label="Main navigation">
             <ul className="nav-links">
-              {mainNavItems.map((item) => (
-                <li key={item.href}>
-                  <a href={item.href} className={isNavItemActive(item, activePath) ? "active" : undefined}>
-                    {item.label}
-                  </a>
-                </li>
-              ))}
+              {mainNavItems.map((item) => {
+                const current = navCurrent(item, activePath);
+                return (
+                  <li key={item.href}>
+                    <a href={item.href} className={current ? "active" : undefined} aria-current={current}>
+                      {item.label}
+                    </a>
+                  </li>
+                );
+              })}
             </ul>
             <ThemeToggle />
           </nav>

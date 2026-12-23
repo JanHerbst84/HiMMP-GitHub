@@ -5,6 +5,9 @@ const appRoot = process.cwd();
 const repoRoot = path.join(appRoot, "..");
 const inventoryPath = path.join(appRoot, ".migration/current-site-inventory.json");
 const outDir = path.join(appRoot, "out");
+const config = JSON.parse(readFileSync(path.join(appRoot, "site-harness.json"), "utf8"));
+const grant = config.copy_checks.facts.find(({ id }) => id === "himmp-ahrc-award");
+const grantProsePages = new Set(["findings.html", "acknowledgements.html"]);
 
 const NAMED_ENTITY_MAP = {
   quot: '"',
@@ -156,6 +159,13 @@ for (const page of inventory.pages) {
     legacyText = legacyText.replace("Â© 2025 Jan-Peter Herbst and Mark Mynett.", "© 2025 Jan-Peter Herbst and Mark Mynett.");
   }
   const generatedText = visibleText(extractGeneratedMain(readFileSync(generatedPath, "utf8"), page.path));
+
+  if (grantProsePages.has(page.path)) {
+    const references = [...generatedText.matchAll(/\(AHRC\)[^.]*?\bgrant (?:number )?([^\s.]+)/g)];
+    if (references.length !== 1 || references[0][1] !== grant.value) {
+      findings.push(`${page.path}: expected AHRC grant reference ${grant.value} in the main text`);
+    }
+  }
 
   if (legacyText !== generatedText) {
     findings.push(

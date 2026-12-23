@@ -8,6 +8,7 @@
  * Google-required name/thumbnailUrl/uploadDate; no ResearchProject uses the
  * invalid startDate/endDate/performer; the Routledge volumes are Books; and
  * chapter TechArticles point at the guide Book defined on findings.html.
+ * HiMMP funding identifiers must also match the grant fact receipt.
  *
  * Exit codes: 0 pass, 1 findings, 2 missing export.
  */
@@ -18,6 +19,14 @@ import { fileURLToPath } from "node:url";
 const appRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const outDir = path.join(appRoot, "out");
 const GUIDE_BOOK_ID = "https://himmp.net/findings.html#practical-guide";
+const config = JSON.parse(readFileSync(path.join(appRoot, "site-harness.json"), "utf8"));
+const grant = config.copy_checks.facts.find(({ id }) => id === "himmp-ahrc-award");
+const grantCounts = new Map([
+  ["index.html", 1],
+  ["about.html", 1],
+  ["audio.html", 1],
+  ["publications.html", 16]
+]);
 
 if (!existsSync(outDir)) {
   console.error("Missing out/. Run npm run build first.");
@@ -53,6 +62,7 @@ for (const file of htmlFiles(outDir)) {
   const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((match) => match[1]);
   const ids = new Map();
   const works = new Map();
+  const fundingIdentifiers = [];
 
   for (const [index, text] of blocks.entries()) {
     blockCount += 1;
@@ -69,6 +79,10 @@ for (const file of htmlFiles(outDir)) {
 
     for (const node of nodes(json)) {
       const type = [].concat(node["@type"]).join(",");
+      if ((type === "Grant" && node.funder?.name === "Arts and Humanities Research Council") ||
+          (page === "audio.html" && type === "Organization" && node.name === "Arts and Humanities Research Council")) {
+        fundingIdentifiers.push(node.identifier);
+      }
       if (node["@id"] && Object.keys(node).length > 2) {
         const previous = ids.get(node["@id"]);
         if (previous && previous !== type) findings.push(`${page}: @id ${node["@id"]} defined as ${previous} and ${type}`);
@@ -107,8 +121,16 @@ for (const file of htmlFiles(outDir)) {
       }
     }
   }
+  if (grantCounts.has(page)) {
+    const expectedCount = grantCounts.get(page);
+    if (fundingIdentifiers.length !== expectedCount || fundingIdentifiers.some(value => value !== grant.value)) {
+      findings.push(`${page}: expected ${expectedCount} AHRC funding identifiers of ${grant.value}; found ${JSON.stringify(fundingIdentifiers)}`);
+    }
+    grantCounts.delete(page);
+  }
 }
 
+for (const page of grantCounts.keys()) findings.push(`${page}: missing page for the AHRC funding check`);
 if (!guideBookDefined) findings.push(`no page defines the guide Book ${GUIDE_BOOK_ID}`);
 
 if (findings.length) {

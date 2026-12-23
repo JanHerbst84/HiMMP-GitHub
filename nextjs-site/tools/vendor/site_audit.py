@@ -11,7 +11,8 @@ from urllib.parse import urlsplit
 
 from _cdp_browser import Browser, ConfinementProxy, QAError, Tab, find_chrome
 from _site_harness import (
-    DIALOG_WIDTHS, blocked_host, cli, emit, load_config, origin_url, parse_origin, parser, route_options,
+    DIALOG_WIDTHS, apply_known_console, blocked_host, cli, emit, load_config, origin_url, parse_origin, parser,
+    route_options,
 )
 from _site_png import decode, edge_difference
 
@@ -267,7 +268,7 @@ class WebsiteTab(Tab):
                 self.call("Input.dispatchMouseEvent", {"type": event, "button": "left", "clickCount": 1, **point})
         return point is not None
 
-    def dialog(self, spec, options, *, captures=None):
+    def dialog(self, spec, options, *, captures=None, capture=None):
         route, width = options["route"], self.width
         opener = spec["opener"]
         dialog = spec.get("dialog", 'dialog[open], [role="dialog"]')
@@ -277,13 +278,14 @@ class WebsiteTab(Tab):
         self.invoke("settle")
         before = self.invoke("dialogState", header, dialog, opener)
         gutter = self.invoke("scrollbarProbe")
+        take_screenshot = capture or self.screenshot_bytes
         if captures is not None:
-            captures.append(self.screenshot_bytes())
+            captures.append(take_screenshot())
         self.click(opener)
         self.invoke("wait", dialog, self.b.timeout * 800)
         self.invoke("settle")
         opened = self.invoke("dialogState", header, dialog, opener)
-        screenshot = self.screenshot_bytes() if opened["open"] and (gutter or captures is not None) else None
+        screenshot = take_screenshot() if opened["open"] and (gutter or captures is not None) else None
         edge = (edge_difference(decode(screenshot), gutter, opened["scrollbars"])
                 if screenshot and gutter and width in DIALOG_WIDTHS else None)
         if captures is not None and screenshot is not None:
@@ -326,6 +328,34 @@ def browser_for(args, url, *, image_hosts=None):
         yield browser
 
 
+def width_sweep(tab, route, spec):
+    """Resize one loaded tab and use the shared layout signature and refinement rules."""
+    samples = {}
+
+    def sample(widths):
+        for width in widths:
+            tab.call("Emulation.setDeviceMetricsOverride",
+                     {"width": width, "height": tab.height, "deviceScaleFactor": 1, "mobile": False})
+            tab.invoke("settle")
+            samples[width] = tab.invoke("layoutSignature", spec)
+
+    def sorted_samples():
+        return sorted(samples.items())
+
+    try:
+        sample(tab.invoke("sweepWidths", spec))
+        for _ in range(spec.get("refinements", 6)):
+            more = tab.invoke("sweepRefinements", sorted_samples())
+            if not more:
+                break
+            sample(more)
+        return tab.invoke("sweepFindings", route, sorted_samples())
+    finally:
+        tab.call("Emulation.setDeviceMetricsOverride",
+                 {"width": tab.width, "height": tab.height, "deviceScaleFactor": 1, "mobile": False})
+        tab.invoke("settle")
+
+
 def audit_site(config, args, url, routes):
     metadata = []
     findings = []
@@ -351,6 +381,8 @@ def audit_site(config, args, url, routes):
                     else:
                         findings.append(make_finding("page-status", path, width, "document", tab.status, 200))
                     findings.extend(tab.diagnostics(path))
+                    if tab.status == 200 and width == widths[0] and ("width_sweep" in config or getattr(args, "sweep", False)):
+                        findings.extend(width_sweep(tab, path, config.get("width_sweep", {})))
         # Metadata comparison uses the shared browser-side rule too.
         with closing(WebsiteTab(browser, 390, config["height"])) as tab:
             findings.extend(tab.invoke("metadataFindings", metadata))
@@ -368,6 +400,7 @@ def run(args):
     if args.route and set(args.route) != {r["path"] for r in routes}:
         raise ValueError("--route must name configured routes")
     findings, blocked = audit_site(config, args, url, routes)
+    apply_known_console(findings, config)
     return emit(findings, as_json=args.json, blocked_requests=blocked)
 
 
@@ -375,6 +408,7 @@ def main(argv=None):
     ap = parser(__doc__, browser=True)
     ap.add_argument("--route", action="append", help="audit just this configured path (repeatable)")
     ap.add_argument("--allow-origin", metavar="HTTPS_ORIGIN", help="audit this HTTPS origin instead of loopback")
+    ap.add_argument("--sweep", action="store_true", help="run the width sweep with defaults if absent from config")
     ap.add_argument("--json", action="store_true")
     return cli(run, ap.parse_args(argv))
 

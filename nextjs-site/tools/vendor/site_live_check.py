@@ -1,10 +1,12 @@
 """Verify deployed website content, release identity, fonts and one dialog over read-only HTTPS."""
 
 import datetime as dt
+import json
+import sys
 from contextlib import closing
 from pathlib import Path
 
-from _site_harness import DIALOG_WIDTHS, cli, emit, load_config, parser, route_options, unique_index
+from _site_harness import DIALOG_WIDTHS, apply_known_console, cli, emit, load_config, parser, repo_file, route_options, unique_index
 from site_audit import WebsiteTab, browser_for, make_finding
 from site_freshness import report_freshness
 
@@ -59,8 +61,38 @@ def verify_live(config, args):
         return findings, sorted(set(browser.blocked))
 
 
+def schedule_plan(config, args):
+    """Return scheduler-neutral descriptions and argv without running either check."""
+    spec = config.get("live_schedule")
+    if not spec:
+        raise ValueError("--schedule-plan requires live_schedule")
+    argv = [sys.executable, str(Path(__file__).resolve()), str(args.config.resolve()),
+            "--repo", str(args.repo.resolve()), "--json"]
+    if args.chrome:
+        argv += ["--chrome", args.chrome]
+    argv += ["--timeout", str(args.timeout)]
+    plan = {"live": {"on_calendar": spec["weekly"], "argv": argv}}
+    if links := spec.get("links"):
+        program = args.link_register.resolve()
+        if not program.is_file():
+            raise ValueError(f"link register tool is missing: {program}")
+        register = repo_file(args.repo, links["register"])
+        if not register.is_file():
+            raise ValueError(f"create the external link register before scheduling: {register}")
+        check = [sys.executable, str(program)]
+        plan["links"] = {"on_calendar": links["monthly"],
+                         "argv": [*check, "check", str(register)],
+                         "report_argv": [*check, "report", str(register), "--format", "json"]}
+    return plan
+
+
 def run(args):
-    findings, blocked = verify_live(load_config(args.config), args)
+    config = load_config(args.config)
+    if args.schedule_plan:
+        print(json.dumps(schedule_plan(config, args), indent=2))
+        return 0
+    findings, blocked = verify_live(config, args)
+    apply_known_console(findings, config)
     return emit(findings, as_json=args.json, blocked_requests=blocked)
 
 
@@ -69,6 +101,8 @@ def main(argv=None):
     ap.add_argument("--repo", type=Path, default=Path.cwd())
     ap.add_argument("--expect-release")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--schedule-plan", action="store_true", help="print live and link scheduler hooks as JSON")
+    ap.add_argument("--link-register", type=Path, default=Path.home() / "github/general-tools/tools/link_register.py")
     return cli(run, ap.parse_args(argv))
 
 

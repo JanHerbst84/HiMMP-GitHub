@@ -78,13 +78,14 @@ and groups minor and patch updates by ecosystem.
 ## Shared website harness
 
 The local harness uses [site-harness.json](site-harness.json). Follow the
-[shared website-change procedure](https://github.com/JanHerbst84/design-tools/blob/8102db2cedeb10be436385d8f746bc28e117a81a/playbooks/website-change.md)
+[shared website-change procedure](https://github.com/JanHerbst84/design-tools/blob/1c653caffc805c8d68c19f3e9d9ce8233c0a3202/playbooks/website-change.md)
 and run the checks from `nextjs-site/`.
 
 ```bash
 npm run inventory
 npm run typecheck
-npm run test:e2e
+npx --no-install playwright install chromium webkit
+CIRCLE_NODE_TOTAL=3 HIMMP_PLAYWRIGHT_CHANNEL=chromium npm run test:e2e -- --workers=2
 python3 tools/vendor/vendor_sync.py check --offline
 python3 tools/vendor/site_freshness.py site-harness.json --repo ..
 python3 tools/vendor/visual_review_ledger.py site-harness.json --repo .. --base origin/main
@@ -99,13 +100,42 @@ Run the ledger validator before pushing a UI change. It compares the branch and
 working tree with the merge base of `origin/main` and requires a changed,
 valid review ledger for paths covered by the harness.
 
-The browser suite audits all 27 public pages at six viewport widths. Its axe
+The browser suite audits all 27 public pages at six viewport widths. The
+shared Chromium matrix checks the home, Team, Publications and Contact routes
+in both stored themes, sweeps the widths between 320 and 1920 px, and exercises
+the mobile menu, homepage hover and Publications disclosure. WebKit runs
+after the matrix closes Chromium and visits one route per template plus the
+open and dismissed mobile menu. The site’s separate axe
 checks also scan every page at 1280 and 390 px in both stored themes, and
 at 1280 px with the system theme on a dark OS. The
 axe checks fail on violations, on rules that abort, on colours axe cannot
 read and on the faint text axe files as
 incomplete (single characters, or text in its background colour). They print the other incomplete counts for manual follow-up. A
 low-contrast probe on every page confirms that the contrast rule runs there.
+After building, run the browser-free copy, navigation, coverage and declared
+fact checks against the export:
+
+```bash
+python3 tools/vendor/site_copy_audit.py site-harness.json --html out --repo . --json
+```
+
+The sentence check applies JPH’s C1 decision to paragraphs and list items.
+It protects endnotes, native quotations, and marked publication titles and
+citation metadata. The compact date allowance applies to the Publications
+year field. Exact footnote return exceptions cover only the shared return
+symbol. The published list is checked against both the export and sitemap.
+The University of Huddersfield grant receipt supplies the expected reference
+for the About link, the Findings and Acknowledgements prose, and the JSON-LD
+on Home, About, Audio and Publications.
+
+The Findings charts are supplied as image figures. Their individual paint
+marks are outside the DOM contrast check and need the figure review in the
+shared playbook. The balance check covers the Contact intro and aside and the
+chapter quote portraits at side-by-side widths. The Contact pair uses its
+recorded 62 px maximum pending the card review in the visual ledger. Inspect
+the Findings author portraits visually because the bio text wraps around each
+floated image.
+
 The tests use the lightweight export and a contact-token fixture. For the standalone audit
 and screenshot packet, build with audio and start the loopback server in one
 terminal. Stop the server when finished:
