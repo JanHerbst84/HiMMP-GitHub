@@ -11,6 +11,8 @@
  * component calls (D-3-a) so the chapter audio surfaces own their
  * markup and state. D-3-b retired the controller; nothing
  * DOM-walks chapter audio surfaces any more.
+ * This chapter also carries a markup correction from `correctSource`
+ * in that script.
  */
 export type FindingsChapterHeading = { id: string; text: string };
 
@@ -21,9 +23,9 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter13Headings: FindingsChapterHeading[] = [
-  { id: "bridging-the-philosophical-divide", text: "Bridging the Philosophical Divide" },
-  { id: "beyond-western-production-paradigms", text: "Beyond Western Production Paradigms" },
-  { id: "the-enduring-fundamentals", text: "The Enduring Fundamentals" }
+  { id: "bridging-the-philosophical-divide", text: "Bridging the philosophical divide" },
+  { id: "beyond-western-production-paradigms", text: "Beyond Western production paradigms" },
+  { id: "the-enduring-fundamentals", text: "The enduring fundamentals" }
 ];
 
 export function FindingsChapter13() {
@@ -33,14 +35,14 @@ export function FindingsChapter13() {
       <div className="hero-overlay"></div>
       <div className="container">
         <div className="hero-content">
-          <h1 className="hero-title">Chapter 13: Future Directions: The Evolving Pursuit of Heaviness</h1>
+          <h1 className="hero-title">Chapter 13: Future directions: the evolving pursuit of heaviness</h1>
           <p className="hero-text">Concluding thoughts and future horizons for heavy production.</p>
         </div>
       </div>
     </section>
     <div className="chapter-section-nav">
       <div className="container">
-        <h3>Navigate Chapters</h3>
+        <h3>Navigate chapters</h3>
         <div className="chapter-nav-buttons">
           <a href="./01-introduction.html" className="chapter-nav-button">Ch. 1</a>
           <a href="./02-producers.html" className="chapter-nav-button">Ch. 2</a>
@@ -61,22 +63,22 @@ export function FindingsChapter13() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'13'" } as Record<string, string>}>
-        <p>As metal production continues to develop, the philosophical divide between naturalistic and hyperreal approaches seems likely to persist; though it will be in increasingly nuanced forms. Several trends suggest where the pursuit of heaviness might lead in the coming years:</p>
+        <p>As metal music production continues to develop, the philosophical divide between naturalistic and hyperreal approaches seems likely to persist; though it will be in increasingly nuanced forms. Several trends suggest where the pursuit of heaviness might lead in the coming years:</p>
 
-        <h2 id="bridging-the-philosophical-divide">Bridging the Philosophical Divide</h2>
-        <p>While this research identified naturalistic and hyperreal schools, the most innovative producers already incorporate elements of both approaches. Middleton’s observation that ‘I always chase perfection in editing, but I know when it just sounds fake’ suggests an emerging hybrid philosophy that values technical precision without sacrificing emotional impact.</p>
+        <h2 id="bridging-the-philosophical-divide">Bridging the philosophical divide</h2>
+        <p>While this research identified naturalistic and hyperreal approaches, the most innovative producers already incorporate elements of both approaches. Middleton’s observation that ‘I always chase perfection in editing, but I know when it just sounds fake’ suggests an emerging hybrid philosophy that values technical precision without sacrificing emotional impact.</p>
         <p>This balanced approach seems particularly significant as metal continues to diversify. Technical subgenres may continue pushing the boundaries of precision and production complexity, while more traditional styles might rediscover the value of naturalistic production; with both approaches borrowing selective techniques from each other.</p>
 
-        <h2 id="beyond-western-production-paradigms">Beyond Western Production Paradigms</h2>
+        <h2 id="beyond-western-production-paradigms">Beyond Western production paradigms</h2>
         <p>A significant limitation of current metal production discourse is its focus on Western perspectives. As metal continues to flourish globally, from Asia to South America, and from India to the Middle East, new production aesthetics are emerging that challenge conventional Western approaches to heaviness.</p>
 
-        <h2 id="the-enduring-fundamentals">The Enduring Fundamentals</h2>
+        <h2 id="the-enduring-fundamentals">The enduring fundamentals</h2>
         <p>Despite the continuous advancement of technology and technique, the core insights from this research suggest certain fundamentals of heaviness will endure: the essential role of composition and performance, the importance of dynamic contrast, and the delicate balance between clarity and power. As Bogren noted, ‘You could get a heavy song... and shape it in a hundred different ways, and it could still be as heavy’.</p>
         <p>Perhaps the most valuable takeaway for the future of metal production is not any specific technique but the philosophical understanding that heaviness ultimately resides in the emotional impact of music, which relies on the enduring fundamentals of composition, performance, and dynamic contrast. Whether achieved through pristine hyperreal production or raw naturalistic capture, the pursuit of heaviness continues to drive metal’s sonic innovation, and it likely will for generations to come.</p>
-        <p><a className="read-more" href="../audio.html">Access the Full Dataset &rarr;</a></p>
+        <p><a className="read-more" href="../audio.html">Access the full dataset &rarr;</a></p>
 
         <aside className="sidebar-box">
-          <h3>Key Heuristics</h3>
+          <h3>Key heuristics</h3>
           <ul>
             <li>Treat current norms of heaviness as temporary waypoints, not final destinations; assume expectations will continue to shift.</li>
             <li>Experiment with new tools and formats (AI-assisted workflows, immersive audio, novel distortion and dynamics processing) but evaluate them against foundational principles of impact, clarity, and emotion.</li>
@@ -93,20 +95,20 @@ export function FindingsChapter13() {
         </aside>
         <div className="chapter-resources">
           <div className="container">
-            <h3>Explore the Research</h3>
+            <h3>Explore the research</h3>
             <div className="resource-buttons">
-              <a href="../audio.html" className="resource-button">Listen to Audio Examples</a>
-              <a href="../videos.html" className="resource-button">Watch Producer Videos</a>
-              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download Full Dataset</a>
-              <a href="../findings.html" className="resource-button">All Chapters</a>
+              <a href="../audio.html" className="resource-button">Listen to audio examples</a>
+              <a href="../videos.html" className="resource-button">Watch producer videos</a>
+              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download full dataset</a>
+              <a href="../findings.html" className="resource-button">All chapters</a>
             </div>
           </div>
         </div>
 
         <nav className="chapter-nav">
-          <a className="prev-chapter" href="./12-application.html">&larr; Prev: Ch. 12 Application Guide</a>
+          <a className="prev-chapter" href="./12-application.html">&larr; Prev: Ch. 12 Application guide</a>
           <a className="all-chapters" href="../findings.html">Return to All Findings</a>
-          <a className="next-chapter" href="./14-recommended-reading.html">Next: Ch. 14 Recommended Reading &rarr;</a>
+          <a className="next-chapter" href="./14-recommended-reading.html">Next: Ch. 14 Recommended reading &rarr;</a>
         </nav>
       </div>
     </section>

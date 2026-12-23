@@ -64,7 +64,7 @@ No additional AI-specific endpoints are required beyond this `llms.txt`. All pol
 ### Dataset Details:
 - **Primary Recording**: "In Solitude" - original composition for research purposes
 - **Performers**: Professional metal musicians (Ralf Scheepers, Aaron Stainthorpe, Rich Shaw, Luke Appleton, Dan Mullins, Mark Deeks)
-- **Producers**: Eight world-class metal producers (Jens Bogren, Mike Exeter, Adam 'Nolly' Getgood, Josh Middleton, Fredrik Nordström, Buster Odeholm, Dave Otero, Andrew Scheps)
+- **Producers**: Eight leading metal producers (Jens Bogren, Mike Exeter, Adam 'Nolly' Getgood, Josh Middleton, Fredrik Nordström, Buster Odeholm, Dave Otero, Andrew Scheps)
 - **Formats**: Multitracks, stems, final mixes, video interviews
 - **Repository**: https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur
 - **Dataset DOIs**: HiMMP 'In Solitude' Audio Comparison Dataset https://doi.org/10.34696/9s05-wv03; 'In Solitude' Multitrack https://doi.org/10.5281/zenodo.20607978; 'In Solitude' Producer Mixes and Stems https://doi.org/10.5281/zenodo.20608441

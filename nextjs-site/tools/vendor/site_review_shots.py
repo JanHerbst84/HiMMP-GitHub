@@ -62,8 +62,36 @@ def selected_routes(config, args):
 
 def full_shot(tab):
     size = tab.call("Page.getLayoutMetrics")["cssContentSize"]
-    return tab.screenshot_bytes(captureBeyondViewport=True,
-                                clip={"x": 0, "y": 0, "width": tab.width, "height": size["height"], "scale": 1})
+    clip = {"x": 0, "y": 0, "width": tab.width, "height": size["height"], "scale": 1}
+    details = screenshot_details(tab, clip=clip)
+    return tab.screenshot_bytes(captureBeyondViewport=True, clip=clip), details
+
+
+def screenshot_details(tab, *, clip=None):
+    return tab.eval(f"""(() => {{
+        const clip = {json.dumps(clip)};
+        const {{x, y, width, height}} = clip ?? {{x: 0, y: 0, width: innerWidth, height: innerHeight}};
+        const dx = clip ? scrollX : 0;
+        const dy = clip ? scrollY : 0;
+        const undecoded = [];
+        const loading = [];
+        for (const img of document.images) {{
+            // decode() may still be pending when the compositor can already paint the image.
+            if (img.complete && img.naturalWidth > 0) continue;
+            const box = img.getBoundingClientRect();
+            if (box.width <= 0 || box.height <= 0 ||
+                box.bottom + dy <= y || box.top + dy >= y + height ||
+                box.right + dx <= x || box.left + dx >= x + width ||
+                !img.checkVisibility({{visibilityProperty: true, opacityProperty: true}})) continue;
+            const detail = {{src: img.currentSrc || img.getAttribute('src'), id: img.id, alt: img.alt}};
+            (img.complete ? undecoded : loading).push(detail);
+        }}
+        return {{
+            scrollbar_gutter_px: innerWidth - document.documentElement.clientWidth,
+            undecoded_images: undecoded,
+            loading_images: loading,
+        }};
+    }})()""")
 
 
 def capture(args, config, url, selection, dest, prefix):
@@ -73,28 +101,39 @@ def capture(args, config, url, selection, dest, prefix):
         for index, (route, reasons) in enumerate(selection, 1):
             path = route["path"]
             specs = {name: spec for name, spec in config.get("dialogs", {}).items() if spec["route"] == path}
-            record = result[path] = {"template": route["template"], "reasons": reasons, "images": {}, "statuses": {}, "notes": []}
+            record = result[path] = {"template": route["template"], "reasons": reasons, "images": {}, "statuses": {},
+                                     "notes": [], "screenshot_details": {}}
             for width in sorted(set(config["widths"]) | set(FULL_WIDTHS)):
                 with closing(WebsiteTab(browser, width, config["height"])) as tab:
                     tab.open(url + path, route.get("wait") if not is_baseline else None)
                     record["statuses"][str(width)] = tab.status
 
-                    def save(kind, data, *, route_index=index, viewport=width, images=record["images"]):
+                    def save(kind, data, details, *, route_index=index, viewport=width,
+                             images=record["images"], metadata=record["screenshot_details"]):
                         filename = f"{prefix}-{route_index:03}-{viewport}-{len(images):03}.png"
                         (dest / filename).write_bytes(data)
                         images[f"{viewport} {kind}"] = filename
+                        metadata[filename] = details
 
                     if width in config["widths"]:
-                        save("fold", tab.screenshot_bytes())
+                        details = screenshot_details(tab)
+                        save("fold", tab.screenshot_bytes(), details)
                     if width not in FULL_WIDTHS:
                         continue
                     tab.load_images()
-                    save("full", full_shot(tab))
+                    data, details = full_shot(tab)
+                    save("full", data, details)
                     for name, spec in specs.items():
                         captures = []
-                        tab.dialog(spec, route_options(config, route, width), captures=captures)
-                        for state, data in zip(("closed", "open"), captures, strict=False):
-                            save(f"{name} {state}", data)
+                        details = []
+
+                        def capture_dialog(*, current_tab=tab, samples=details):
+                            samples.append(screenshot_details(current_tab))
+                            return current_tab.screenshot_bytes()
+
+                        tab.dialog(spec, route_options(config, route, width), captures=captures, capture=capture_dialog)
+                        for state, data, detail in zip(("closed", "open"), captures, details, strict=False):
+                            save(f"{name} {state}", data, detail)
                         if len(captures) != 2:
                             record["notes"].append(f"{width}: {name} dialog pair unavailable")
         return result, sorted(browser.blocked_images)
@@ -157,6 +196,7 @@ def records_for(candidate, baseline, dest):
         result = dict(route=route, template=record["template"], reasons=record["reasons"],
                       statuses={"after": record["statuses"], "before": before.get("statuses", {})},
                       notes=record["notes"] + ["Before: " + text for text in before.get("notes", [])],
+                      screenshot_details=before.get("screenshot_details", {}) | record["screenshot_details"],
                       images=[dict(label=key, files=value) for key, value in grouped.items()])
         if baseline:
             result["changed_pixels"] = score
@@ -164,6 +204,20 @@ def records_for(candidate, baseline, dest):
     if baseline:
         records.sort(key=lambda item: -item["changed_pixels"])
     return records
+
+
+def write_blind_packet(dest, candidate, prompt):
+    blind = dest / "blind"
+    blind.mkdir()
+    views = {}
+    for route, record in sorted(candidate.items()):
+        for view, filename in record["images"].items():
+            name = f"view-{len(views) + 1:03}.png"
+            shutil.copyfile(dest / filename, blind / name)
+            views[name] = dict(route=route, template=record["template"], view=view,
+                               screenshot_details=record["screenshot_details"][filename])
+    (blind / PROMPT_PATH.name).write_text(prompt, encoding="utf-8")
+    (blind / "manifest.json").write_text(json.dumps(views, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 def run(args):
@@ -177,6 +231,9 @@ def run(args):
         prompt = Path(__file__).resolve().parents[1] / PROMPT_PATH
     if not prompt.is_file():
         raise ValueError(f"missing review prompt: {args.repo / PROMPT_PATH}")
+    prompt_text = prompt.read_text(encoding="utf-8")
+    if any(line.strip().casefold() == "## calibration" for line in prompt_text.splitlines()):
+        raise ValueError(f"review prompt contains a calibration section: {prompt}; vendor the updated prompt")
     base_url = origin_url(parse_origin(args.base_url, loopback=True)) if args.base_url else None
     args.out.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix=".site-review-", dir=args.out.parent) as scratch:
@@ -185,7 +242,8 @@ def run(args):
         candidate, blocked_after = capture(args, config, config["base_url"], selection, dest, "after")
         baseline, blocked_before = capture(args, config, base_url, selection, dest, "before") if base_url else ({}, [])
         records = records_for(candidate, baseline, dest)
-        shutil.copyfile(prompt, dest / PROMPT_PATH.name)
+        (dest / PROMPT_PATH.name).write_text(prompt_text, encoding="utf-8")
+        write_blind_packet(dest, candidate, prompt_text)
         blocked_images = {"after": blocked_after, "before": blocked_before}
         manifest = dict(site=config["name"], base_url=base_url, candidate_url=config["base_url"],
                         routes=records, blocked_images=blocked_images)

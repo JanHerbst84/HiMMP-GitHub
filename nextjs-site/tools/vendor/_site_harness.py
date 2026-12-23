@@ -15,17 +15,22 @@ SCHEMA = Path(__file__).resolve().parents[1] / "docs" / "site-harness.schema.jso
 DIALOG_WIDTHS = (1024, 1440)
 
 
-def validate(value, spec, where):
+def validate(value, spec, where, definitions=None):
+    if definitions is None:
+        definitions = spec.get("$defs", {})
+    if reference := spec.get("$ref"):
+        validate(value, definitions[reference.removeprefix("#/$defs/")], where, definitions)
+        return
     if choices := spec.get("oneOf"):
         matches = 0
         for choice in choices:
             try:
-                validate(value, choice, where)
+                validate(value, choice, where, definitions)
             except ValueError:
                 continue
             matches += 1
         if matches != 1:
-            raise ValueError(f"{where}: expected exactly one supported source shape")
+            raise ValueError(f"{where}: expected exactly one supported shape")
         return
     if "enum" in spec and value not in spec["enum"]:
         raise ValueError(f"{where}: expected one of {spec['enum']}")
@@ -43,19 +48,20 @@ def validate(value, spec, where):
             rule = spec.get("properties", {}).get(key, spec.get("additionalProperties", False))
             if rule is False:
                 raise ValueError(f"{where}: unknown field {key}")
-            validate(item, rule, f"{where}.{key}")
+            validate(item, rule, f"{where}.{key}", definitions)
     elif kind == "array":
         if len(value) < spec.get("minItems", 0):
             raise ValueError(f"{where}: too few entries")
         for index, item in enumerate(value):
-            validate(item, spec["items"], f"{where}[{index}]")
+            validate(item, spec["items"], f"{where}[{index}]", definitions)
         if spec.get("uniqueItems") and len(set(value)) != len(value):
             raise ValueError(f"{where}: duplicate entries")
     elif kind == "integer":
         if value < spec.get("minimum", 1) or value > spec.get("maximum", float("inf")):
             raise ValueError(f"{where}: value outside permitted range")
     elif kind == "string":
-        if not value.strip() or ("pattern" in spec and not re.search(spec["pattern"], value)):
+        if (not value.strip() or len(value) < spec.get("minLength", 1)
+                or ("pattern" in spec and not re.search(spec["pattern"], value))):
             raise ValueError(f"{where}: invalid value {value!r}")
 
 
@@ -108,6 +114,28 @@ def load_config(path):
         if not re.fullmatch(r"[a-zA-Z0-9.-]+", host.strip(".")):
             raise ValueError(f"expected an analytics hostname: {host!r}")
     unique_index(config.get("freshness", []), "name")
+    unique_index(config.get("themes", []), "name")
+    states = [(state["route"], state["name"]) for state in config.get("states", [])]
+    if len(set(states)) != len(states) or any(path not in routes or name == "default" for path, name in states):
+        raise ValueError("states require unique non-default names on configured routes")
+    for theme in config.get("themes", []):
+        if not {"color_scheme", "storage", "wait"} & theme.keys():
+            raise ValueError(f"theme requires a preference, storage value or marker: {theme['name']}")
+    groups = [(config, {"default", *(name for _, name in states)})]
+    groups.extend((route, {"default", *(name for path, name in states if path == route["path"])}) for route in routes.values())
+    for group, known in groups:
+        for control in group.get("control_contrast", []):
+            if missing := set(control.get("states", [])) - known:
+                raise ValueError(f"control contrast names undeclared states: {', '.join(sorted(missing))}")
+    smoke = config.get("webkit_smoke", {})
+    if any(smoke[key]["route"] not in routes for key in ("menu", "dialog") if key in smoke):
+        raise ValueError("WebKit smoke entries must name configured routes")
+    sweep = config.get("width_sweep", {})
+    extent = sweep.get("max", 1920) - sweep.get("min", 320)
+    if not 0 <= extent <= 4000:
+        raise ValueError("width sweep requires an increasing range of at most 4000 CSS px")
+    if "live_schedule" in config and not {"live_url", "live_checks"} <= config.keys():
+        raise ValueError("live_schedule requires live_url and live_checks")
     if live := config.get("live_checks"):
         names = unique_index(live["pages"], "path")
         for path, page in names.items():
@@ -179,14 +207,35 @@ def parser(description, *, browser=False):
     return result
 
 
+def apply_known_console(findings, config):
+    """Downgrade console errors the config documents as known and harmless to advisories.
+
+    Each `known_console` entry names the browser log `source` (e.g. `security` for a CSP block), a substring
+    `match`, a `reason` and a `remove_when` condition, so an exemption cannot silently outlive its cause. Only
+    browser log entries from that source are affected: page exceptions and `console.error` calls, which come from the
+    site's own scripts, can never be exempted. Matching findings stay in the report as advisories.
+    """
+    known = config.get("known_console", [])
+    for item in findings:
+        if item["code"] != "console-error" or item.get("advisory"):
+            continue
+        for entry in known:
+            if item["element"] == entry["source"] and entry["match"] in str(item["measured"]):
+                item["advisory"] = True
+                item["limit"] = f"known console message: {entry['reason']} (remove when {entry['remove_when']})"
+                break
+    return findings
+
+
 def emit(findings, *, as_json=False, **extra):
     if as_json:
         print(json.dumps({"findings": findings, **extra}, indent=2, ensure_ascii=False))
     else:
         for item in findings:
             annotation = " [advisory]" if item.get("advisory") else ""
+            message = f" | {item['message']}" if item.get("message") else ""
             print(f"{item['code']}{annotation} | {item['route']} @ {item['width']} | {item['element']} | "
-                  f"{item['measured']} (limit {item['limit']})")
+                  f"{item['measured']} (limit {item['limit']}){message}")
         failures = sum(not item.get("advisory") for item in findings)
         print(f"{failures} finding(s), {len(findings) - failures} advisory.")
     return int(any(not item.get("advisory") for item in findings))

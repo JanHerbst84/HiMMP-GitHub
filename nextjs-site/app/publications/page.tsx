@@ -16,6 +16,10 @@ export async function generateMetadata() {
 
 export default function PublicationsRoute() {
   const content = getLegacyPageContent(SOURCE_FILE);
+  // Native <details> elements open the panels, so the legacy accordion script is dropped.
+  const bodyScripts = content.bodyScripts.filter((script) =>
+    !script.content.includes("var accordions = document.querySelectorAll('.accordion');")
+  );
 
   return (
     <>
@@ -28,7 +32,7 @@ export default function PublicationsRoute() {
         </div>
       </SiteShell>
       <script src="/assets/js/main.js" />
-      <LegacyScripts scripts={content.bodyScripts} />
+      <LegacyScripts scripts={bodyScripts} />
     </>
   );
 }

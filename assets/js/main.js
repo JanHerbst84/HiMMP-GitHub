@@ -25,27 +25,33 @@ function setupMobileNavigation() {
     const navLinks = document.querySelector('.nav-links');
     
     if (menuToggle && navLinks) {
+        function setMenuOpen(open) {
+            navLinks.classList.toggle('active', open);
+            menuToggle.classList.toggle('active', open);
+            menuToggle.setAttribute('aria-expanded', String(open));
+        }
+
         menuToggle.addEventListener('click', function() {
-            // Toggle the active class on the nav links
-            navLinks.classList.toggle('active');
-            
-            // Toggle the menu button appearance (hamburger to X)
-            this.classList.toggle('active');
-            
-            // Toggle aria-expanded for accessibility
-            const expanded = this.getAttribute('aria-expanded') === 'true' || false;
-            this.setAttribute('aria-expanded', !expanded);
+            setMenuOpen(!navLinks.classList.contains('active'));
         });
-        
-        // Close menu when clicking outside
+
         document.addEventListener('click', function(event) {
             const isClickInsideNav = navLinks.contains(event.target);
             const isClickOnMenuToggle = menuToggle.contains(event.target);
-            
+
             if (!isClickInsideNav && !isClickOnMenuToggle && navLinks.classList.contains('active')) {
-                navLinks.classList.remove('active');
-                menuToggle.classList.remove('active');
-                menuToggle.setAttribute('aria-expanded', false);
+                setMenuOpen(false);
+            }
+        });
+
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape' && !event.defaultPrevented && navLinks.classList.contains('active')
+                    && menuToggle.getClientRects().length) {
+                const active = document.activeElement;
+                setMenuOpen(false);
+                if (active === document.body || navLinks.contains(active) || active === menuToggle) {
+                    menuToggle.focus();
+                }
             }
         });
     }

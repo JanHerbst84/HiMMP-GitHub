@@ -24,12 +24,12 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter07Headings: FindingsChapterHeading[] = [
-  { id: "conventional-vs-meta-instrument-mixing", text: "Conventional vs. Meta-Instrument Mixing" },
-  { id: "technical-implementation", text: "Technical Implementation" },
-  { id: "the-physics-of-unity", text: "The Physics of Unity" },
-  { id: "spectral-and-spatial-distribution", text: "Spectral and Spatial Distribution" },
-  { id: "variations-across-production-philosophies", text: "Variations Across Production Philosophies" },
-  { id: "impact-on-heaviness", text: "Impact on Heaviness" }
+  { id: "conventional-vs-meta-instrument-mixing", text: "Conventional vs. meta-instrument mixing" },
+  { id: "technical-implementation", text: "Technical implementation" },
+  { id: "the-physics-of-unity", text: "The physics of unity" },
+  { id: "spectral-and-spatial-distribution", text: "Spectral and spatial distribution" },
+  { id: "variations-across-production-philosophies", text: "Variations across production philosophies" },
+  { id: "impact-on-heaviness", text: "Impact on heaviness" }
 ];
 
 export function FindingsChapter07() {
@@ -39,14 +39,14 @@ export function FindingsChapter07() {
       <div className="hero-overlay"></div>
       <div className="container">
         <div className="hero-content">
-          <h1 className="hero-title">Chapter 7: The "Meta-Instrument" Concept</h1>
+          <h1 className="hero-title">Chapter 7: The "meta-instrument" concept</h1>
           <p className="hero-text">Treating kick, bass, and guitars as a single, unified sonic entity.</p>
         </div>
       </div>
     </section>
     <div className="chapter-section-nav">
       <div className="container">
-        <h3>Navigate Chapters</h3>
+        <h3>Navigate chapters</h3>
         <div className="chapter-nav-buttons">
           <a href="./01-introduction.html" className="chapter-nav-button">Ch. 1</a>
           <a href="./02-producers.html" className="chapter-nav-button">Ch. 2</a>
@@ -67,18 +67,18 @@ export function FindingsChapter07() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'7'" } as Record<string, string>}>
-        <p>One of the most significant insights to result from the research was the concept of the <strong>"meta-instrument"</strong>: a production approach that reframes how instruments interact in heavy music. This concept, while particularly prominent in hyperreal production, has influenced metal mixing across the spectrum and represents a paradigm shift in how engineers conceptualize heaviness.</p>
+        <p>One of the most significant insights to result from the research was the concept of the <strong>meta-instrument</strong>: a production approach that reframes how instruments interact in heavy music. This concept, while particularly prominent in hyperreal production, has influenced metal mixing across the spectrum and represents a paradigm shift in how engineers conceptualise heaviness.</p>
 
-        <h2 id="conventional-vs-meta-instrument-mixing">Conventional vs. Meta-Instrument Mixing</h2>
+        <h2 id="conventional-vs-meta-instrument-mixing">Conventional vs. meta-instrument mixing</h2>
 
-        <p><strong>Traditional Approach: Each instrument as a separate entity.</strong></p>
+        <p><strong>Traditional approach: each instrument as a separate entity.</strong></p>
         <ul>
           <li>Each instrument occupies its own frequency space and stereo position.</li>
           <li>Clear separation between elements (kick handles sub-bass, bass guitar covers bass and low-mids, guitars dominate the midrange).</li>
           <li>Focus on distinction between elements for clarity.</li>
         </ul>
 
-        <p><strong>Meta-Instrument Approach: Instruments as components of a unified force.</strong></p>
+        <p><strong>Meta-instrument approach: instruments as components of a unified force.</strong></p>
         <ul>
           <li>Guitars, bass, and kick drum function as parts of a single massive sound.</li>
           <li>Intentional frequency overlap with careful phase relationships.</li>
@@ -86,19 +86,19 @@ export function FindingsChapter07() {
           <li>Focus on collective impact rather than individual clarity.</li>
         </ul>
 
-        <h2 id="technical-implementation">Technical Implementation</h2>
+        <h2 id="technical-implementation">Technical implementation</h2>
         <p>Implementing the meta-instrument approach requires specific technical strategies:</p>
         <ul>
-          <li><strong>Transient Alignment:</strong> The foundation of the meta-instrument concept is precise rhythmic alignment between instruments. In other words, the same kind of timing care that traditionally applied within the drum kit is now applied across kick, bass, and guitars. Odeholm's sample-level editing approach (detailed in <a href="./06-hyperreal.html">Chapter 6</a>) represents the extreme application of this principle. Even slightly more conservative producers like Getgood and Otero emphasize the importance of aligned attacks for maximum heaviness, though with less microscopic attention to waveform alignment.</li>
+          <li><strong>Transient Alignment:</strong> The foundation of the meta-instrument concept is precise rhythmic alignment between instruments. In other words, the same kind of timing care that traditionally applied within the drum kit is now applied across kick, bass, and guitars. Odeholm's sample-level editing approach (detailed in <a href="./06-hyperreal.html">Chapter 6</a>) represents the extreme application of this principle. Even slightly more conservative producers like Getgood and Otero emphasise the importance of aligned attacks for maximum heaviness, though with less microscopic attention to waveform alignment.</li>
           <li><strong>Complementary Frequency Allocation:</strong> Rather than assigning completely separate frequency ranges and spatial positions to each instrument, meta-instrument mixing creates intentional overlaps while ensuring phase coherence<sup id="ref-1"><a href="#endnote-1">1</a></sup>. Josh Middleton demonstrated this approach by high-passing guitars at just 70 Hz<sup id="ref-2"><a href="#endnote-2">2</a></sup>, which allows them to carry significant low-end energy. He simultaneously cut around 180 Hz and boosted the bass guitar at 190 Hz to create a complementary frequency relationship.</li>
-          <li><strong>Unified Dynamic Behaviour:</strong> Meta-instrument production often employs synchronized dynamics processing across multiple instruments. Odeholm's approach of sidechaining<sup id="ref-3"><a href="#endnote-3">3</a></sup> both bass and guitars to the kick drum ensures the entire instrument group "breathes" together, ducking<sup id="ref-4"><a href="#endnote-4">4</a></sup> in unison when the kick hits and swelling back collectively. This coordinated movement enhances the perception of a single entity rather than separate instruments.</li>
+          <li><strong>Unified Dynamic Behaviour:</strong> Meta-instrument production often employs synchronised dynamics processing across multiple instruments. Odeholm's approach of sidechaining<sup id="ref-3"><a href="#endnote-3">3</a></sup> both bass and guitars to the kick drum ensures the entire instrument group "breathes" together, ducking<sup id="ref-4"><a href="#endnote-4">4</a></sup> in unison when the kick hits and swelling back collectively. This coordinated movement enhances the perception of a single entity rather than separate instruments.</li>
           <li><strong>Interconnected Processing Chains:</strong> The approach often integrates signal paths between instruments that traditionally would be processed independently. For example, several producers mentioned using a send from the kick drum to trigger a specific distortion characteristic on the bass or linking compressors across instrument groups. These interconnections create a cohesive texture where instruments enhance rather than compete with each other.</li>
         </ul>
 
-        <h2 id="the-physics-of-unity">The Physics of Unity</h2>
+        <h2 id="the-physics-of-unity">The physics of unity</h2>
         <p>The meta-instrument concept has acoustic foundations: when waveforms align in phase, they create constructive interference and double their physical power. This matters in practice because the listener experiences that constructive interference as a tighter, more solid low-end ‘hit’ (i.e. a sensation of weight and punch) even if the overall meter level has not changed dramatically. When kick, bass, and guitar transients align perfectly, they create a pressure wave far greater than the sum of individual instruments.</p>
 
-        <h2 id="spectral-and-spatial-distribution">Spectral and Spatial Distribution</h2>
+        <h2 id="spectral-and-spatial-distribution">Spectral and spatial distribution</h2>
         <p>The meta-instrument concept manifests in unconventional approaches to both frequency allocation and stereo positioning:</p>
         <ul>
           <li><strong>Frequency Integration:</strong> While traditional mixing often high-passes guitars around 100 Hz to make room for bass, meta-instrument mixing might allow guitars to extend down to 60 Hz while carefully controlling their relationship with the bass guitar through phase alignment and dynamic processing. This creates an integrated spectrum where the listener cannot easily distinguish which instrument is generating specific low frequencies (Figures 7.1–7.3).</li>
@@ -129,7 +129,7 @@ export function FindingsChapter07() {
         </div>
 
         <div className="mix-comparison-embed" aria-label="Interactive Mix Comparison">
-          <h3>Interactive Mix Comparison</h3>
+          <h3>Interactive mix comparison</h3>
           <p className="embed-intro">Listen for the meta-instrument effect by switching producers mid-playback.</p>
           <MixComparisonEmbed note={"Tip: Switching preserves the current play position."} mixes={[
         { src: "../assets/audio/HiMMP.mp3", name: "HiMMP Team", label: "HiMMP" },
@@ -144,7 +144,7 @@ export function FindingsChapter07() {
       ]} waveformHeights={[69, 40, 59, 50, 46, 67, 62, 84, 62, 85, 76, 72, 90, 78, 73, 92, 78, 65, 92, 80, 92, 70, 92, 66, 88, 69, 81, 73, 69, 86, 68, 92, 83, 77, 89, 76, 62, 60, 74, 92, 51, 79, 59, 46, 79, 53, 78, 72]} />
         </div>
 
-        <h2 id="variations-across-production-philosophies">Variations Across Production Philosophies</h2>
+        <h2 id="variations-across-production-philosophies">Variations across production philosophies</h2>
         <p>Now that you have explored the interactive mix comparison, it is important to note that while the meta-instrument concept reaches its logical extreme in hyperreal production, elements of this approach appear across the philosophical spectrum:</p>
         <ul>
           <li><strong>Naturalistic Implementation:</strong> Even Exeter, the most traditional producer in the study, demonstrated meta-instrument thinking through his complementary EQ choices for guitar and bass and his strategic automation of elements to work together in specific sections. Rather than enforcing rigid alignment, he created natural cohesion through careful balancing and tonal matching.</li>
@@ -152,14 +152,14 @@ export function FindingsChapter07() {
           <li><strong>Full Integration:</strong> At the furthest extreme, Odeholm treated the entire instrument section as essentially one massive synthesizer, with each component carefully tuned to contribute to a singular sonic event rather than stand as individual instruments.</li>
         </ul>
 
-        <h2 id="impact-on-heaviness">Impact on Heaviness</h2>
+        <h2 id="impact-on-heaviness">Impact on heaviness</h2>
         <p>The meta-instrument concept addresses what many producers identified as essential to heaviness: the sensation of being confronted by an overwhelming force rather than discrete elements. By engineering instruments to function as a unified entity, producers create what Getgood describes as a mechanical yet musical quality: a sound that exceeds what humans could physically produce while maintaining musical coherence.</p>
         <p>This approach particularly excels at creating the 'freight train rolling over you' type of heaviness that Josh Middleton described. This is a sensation of density and weight that physically impacts the listener. When implemented effectively, the meta-instrument creates a sound that physically embodies heaviness rather than merely suggesting it.</p>
         <p>The meta-instrument concept raises questions about the nature of instrumental identity in modern production. While traditional approaches preserve the distinct character of each instrument, meta-instrument mixing deliberately blurs these boundaries in service of a greater sonic impact. This represents a fundamental shift from documenting a performance to engineering an experience. It is a development that continues to reshape how heaviness is conceived and created in contemporary metal.</p>
 
         <aside className="sidebar-box">
-          <strong>Sidebar: From Record to Performance</strong>
-          <p>The meta-instrument approach presents unique challenges for live performance. Bands employing these production techniques, including Odeholm-led Humanity's Last Breath, often use backing tracks, sample triggers, and synchronized lighting to recreate the unified impact of their recorded sound on stage.</p>
+          <strong>Sidebar: From record to performance</strong>
+          <p>The meta-instrument approach presents unique challenges for live performance. Bands employing these production techniques, including Odeholm-led Humanity's Last Breath, often use backing tracks, sample triggers, and synchronised lighting to recreate the unified impact of their recorded sound on stage.</p>
         </aside>
 
         <blockquote className="pull-quote">
@@ -193,12 +193,12 @@ export function FindingsChapter07() {
         </blockquote>
 
         <aside className="sidebar-box">
-          <strong>Call to Action</strong>
+          <strong>Call to action</strong>
           <p>Create three versions of the 'In Solitude' mix implementing different degrees of meta-instrument integration: one using traditional separation-focused techniques, another employing moderate meta-instrument concepts (primarily through frequency relationships), and a third fully embracing the hyperreal meta-instrument approach with complete transient alignment and unified processing.</p>
         </aside>
 
         <aside className="sidebar-box">
-          <h3>Key Heuristics</h3>
+          <h3>Key heuristics</h3>
           <ul>
             <li>Treat kick, bass, and rhythm guitars as one interlocking meta-instrument rather than three independent sources.</li>
             <li>Align timing and transients across the low-end elements first; only then adjust tone and effects.</li>
@@ -224,20 +224,20 @@ export function FindingsChapter07() {
         </aside>
         <div className="chapter-resources">
           <div className="container">
-            <h3>Explore the Research</h3>
+            <h3>Explore the research</h3>
             <div className="resource-buttons">
-              <a href="../audio.html" className="resource-button">Listen to Audio Examples</a>
-              <a href="../videos.html" className="resource-button">Watch Producer Videos</a>
-              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download Full Dataset</a>
-              <a href="../findings.html" className="resource-button">All Chapters</a>
+              <a href="../audio.html" className="resource-button">Listen to audio examples</a>
+              <a href="../videos.html" className="resource-button">Watch producer videos</a>
+              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download full dataset</a>
+              <a href="../findings.html" className="resource-button">All chapters</a>
             </div>
           </div>
         </div>
 
         <nav className="chapter-nav">
-          <a className="prev-chapter" href="./06-hyperreal.html">← Prev: Ch. 6 The Hyperreal School</a>
+          <a className="prev-chapter" href="./06-hyperreal.html">← Prev: Ch. 6 The hyperreal approach</a>
           <a className="all-chapters" href="../findings.html">Return to All Findings</a>
-          <a className="next-chapter" href="./08-drums.html">Next: Ch. 8 Drum Production →</a>
+          <a className="next-chapter" href="./08-drums.html">Next: Ch. 8 Drum production →</a>
         </nav>
       </div>
     </section>

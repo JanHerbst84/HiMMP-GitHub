@@ -46,7 +46,7 @@ export function watchSiteDiagnostics(page, origin) {
 
 export async function auditSitePage(page, options = {}) {
     if (options.wait) await page.locator(options.wait).first().waitFor({state: 'visible'});
-    await invoke(page, 'loadImages');
+    if (options.load_images !== false) await invoke(page, 'loadImages');
     const params = optionsFor(page, options);
     params.width ??= await page.evaluate(() => innerWidth);
     const cdp = await page.context().newCDPSession(page);

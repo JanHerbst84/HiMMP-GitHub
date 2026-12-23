@@ -21,10 +21,10 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter14Headings: FindingsChapterHeading[] = [
-  { id: "core-himmp-publications", text: "Core HiMMP Publications" },
-  { id: "foundational-journal-article", text: "Foundational Journal Article" },
-  { id: "professional-production-guide", text: "Professional Production Guide" },
-  { id: "further-himmp-project-outputs", text: "Further HiMMP Project Outputs" }
+  { id: "core-himmp-publications", text: "Core HiMMP publications" },
+  { id: "foundational-journal-article", text: "Foundational journal article" },
+  { id: "professional-production-guide", text: "Professional production guide" },
+  { id: "further-himmp-project-outputs", text: "Further HiMMP project outputs" }
 ];
 
 export function FindingsChapter14() {
@@ -34,14 +34,14 @@ export function FindingsChapter14() {
       <div className="hero-overlay"></div>
       <div className="container">
         <div className="hero-content">
-          <h1 className="hero-title">Chapter 14: Recommended Reading</h1>
+          <h1 className="hero-title">Chapter 14: Recommended reading</h1>
           <p className="hero-text">Essential reading on heaviness in metal music production.</p>
         </div>
       </div>
     </section>
     <div className="chapter-section-nav">
       <div className="container">
-        <h3>Navigate Chapters</h3>
+        <h3>Navigate chapters</h3>
         <div className="chapter-nav-buttons">
           <a href="./01-introduction.html" className="chapter-nav-button">Ch. 1</a>
           <a href="./02-producers.html" className="chapter-nav-button">Ch. 2</a>
@@ -62,31 +62,31 @@ export function FindingsChapter14() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'14'" } as Record<string, string>}>
-        <p>This guide has synthesized insights from the HiMMP research project to provide practical guidance on creating heaviness in metal production. For those seeking to deepen their understanding of the theoretical foundations, production techniques, and broader context of this research, we recommend the following essential reading.</p>
+        <p><em>Heaviness in Metal Music Production: A Practical Guide</em> has synthesised insights from the HiMMP research project to provide practical guidance on creating heaviness in metal music production. For those seeking to deepen their understanding of the theoretical foundations, production techniques, and broader context of this research, we recommend the following essential reading.</p>
 
-        <h2 id="core-himmp-publications">Core HiMMP Publications</h2>
-        <p>The comprehensive scholarly work underlying this practical guide is available in two complementary volumes published by Routledge:</p>
+        <h2 id="core-himmp-publications">Core HiMMP publications</h2>
+        <p>The comprehensive scholarly work underlying the practical guide is available in two complementary volumes published by Routledge:</p>
 
-        <h3>Volume 1: Theoretical Framework</h3>
+        <h3>Volume 1: Theoretical framework</h3>
         <p><strong>Herbst, Jan-Peter &amp; Mynett, Mark</strong> (2025). <em>Heaviness in Metal Music Production, Volume 1: How and Why It Works</em>. Abingdon: Routledge. DOI: <a href="https://doi.org/10.4324/9781003325727" target="_blank" rel="noopener noreferrer">10.4324/9781003325727</a></p>
-        <p>This volume provides the theoretical framework and empirical foundation for understanding heaviness in metal music production. It examines the sonic, performative, structural, and affective dimensions of heaviness through detailed analysis of professional production practices, thereby establishing the conceptual basis for the naturalistic and hyperreal production philosophies explored in this guide.</p>
+        <p>This volume provides the theoretical framework and empirical foundation for understanding heaviness in metal production. It examines the sonic, performative, structural, and affective dimensions of heaviness through detailed analysis of professional production practices, thereby establishing the conceptual basis for the naturalistic and hyperreal production philosophies explored in the practical guide.</p>
 
-        <h3>Volume 2: Producer Case Studies</h3>
+        <h3>Volume 2: Producer case studies</h3>
         <p><strong>Herbst, Jan-Peter &amp; Mynett, Mark</strong> (2025). <em>Heaviness in Metal Music Production, Volume 2: Learn from the Masters</em>. Abingdon: Routledge. DOI: <a href="https://doi.org/10.4324/9781003564089" target="_blank" rel="noopener noreferrer">10.4324/9781003564089</a></p>
-        <p>Volume 2 presents in-depth case studies of the eight world-class producers featured in the HiMMP research project. Through extended interviews and detailed technical analysis of their commissioned mixes, this volume offers unprecedented insight into how leading professionals conceptualize and create heaviness across the naturalistic-hyperreal spectrum.</p>
+        <p>Volume 2 presents in-depth case studies of the eight leading metal producers featured in the HiMMP research project. Through extended interviews and detailed technical analysis of their commissioned mixes, this volume offers unprecedented insight into how leading professionals conceptualise and create heaviness across the naturalistic-hyperreal spectrum.</p>
 
-        <h2 id="foundational-journal-article">Foundational Journal Article</h2>
+        <h2 id="foundational-journal-article">Foundational journal article</h2>
 
         <p><strong>Herbst, Jan-Peter &amp; Smialek, Eric</strong> (2025). "'Mixed' Results: An Introduction to Analyzing Metal Production through Eight Commissioned Metal Mixes". <em>Zeitschrift der Gesellschaft für Musiktheorie</em> (Journal of the German-Speaking Society for Music Theory), 22/1. DOI: <a href="https://doi.org/10.31751/1222" target="_blank" rel="noopener noreferrer">10.31751/1222</a></p>
-        <p>This peer-reviewed article introduces the methodological approach of the HiMMP project and explains how commissioned mixes from leading producers enable controlled analysis of production variables. The article demonstrates how this research method reveals the philosophical and technical diversity within professional metal production. It establishes the framework for understanding the naturalistic and hyperreal approaches detailed in this guide.</p>
+        <p>This peer-reviewed article introduces the methodological approach of the HiMMP project and explains how commissioned mixes from leading producers enable controlled analysis of production variables. The article demonstrates how this research method reveals the philosophical and technical diversity within professional metal production. It establishes the framework for understanding the naturalistic and hyperreal approaches detailed in the practical guide.</p>
 
-        <h2 id="professional-production-guide">Professional Production Guide</h2>
+        <h2 id="professional-production-guide">Professional production guide</h2>
 
         <p><strong>Mynett, Mark</strong> (2017). <em>Metal Music Manual: Producing, Engineering, Mixing, and Mastering Contemporary Heavy Music</em>. Abingdon: Routledge. DOI: <a href="https://doi.org/10.4324/9781315750071" target="_blank" rel="noopener noreferrer">10.4324/9781315750071</a></p>
-        <p>This comprehensive professional guide covers all aspects of metal music production, from pre-production through mastering. Written by HiMMP co-investigator Mark Mynett, the Manual provides detailed technical instruction alongside conceptual frameworks for understanding heavy music production. It serves as an essential companion to this guide and offers extensive practical guidance on implementing the techniques and approaches discussed throughout the HiMMP research.</p>
+        <p>This comprehensive professional guide covers all aspects of metal production, from pre-production through mastering. Written by HiMMP co-investigator Mark Mynett, the Manual provides detailed technical instruction alongside conceptual frameworks for understanding heavy music production. It serves as an essential companion to the practical guide and offers extensive practical guidance on implementing the techniques and approaches discussed throughout the HiMMP research.</p>
 
-        <h2 id="further-himmp-project-outputs">Further HiMMP Project Outputs</h2>
-        <p>The HiMMP project has generated a substantial body of research outputs including journal articles, book chapters, conference presentations, and industry publications. For a complete listing of project outputs and additional recommended reading on metal music production, heaviness, and related topics, please visit our <a href="../publications.html">Publications page</a>.</p>
+        <h2 id="further-himmp-project-outputs">Further HiMMP project outputs</h2>
+        <p>The HiMMP project has generated a substantial body of research outputs including journal articles, book chapters, conference presentations, and industry publications. For a complete listing of project outputs and additional recommended reading on metal production, heaviness, and related topics, please visit our <a href="../publications.html">Publications page</a>.</p>
         <p>The Publications page includes:</p>
         <ul>
           <li><strong>Academic Publications:</strong> Peer-reviewed articles exploring specific aspects of heaviness, production aesthetics, and methodological innovations</li>
@@ -96,7 +96,7 @@ export function FindingsChapter14() {
         </ul>
 
         <aside className="sidebar-box">
-          <strong>Open Access Commitment</strong>
+          <strong>Open access commitment</strong>
           <p>The HiMMP project is committed to making research accessible to both academic and professional communities. All core publications, including both Routledge volumes, are published under Creative Commons licences and are freely available for download. Visit our <a href="../publications.html">Publications page</a> for direct access to all project outputs.</p>
         </aside>
 
@@ -108,18 +108,18 @@ export function FindingsChapter14() {
         </aside>
         <div className="chapter-resources">
           <div className="container">
-            <h3>Explore the Research</h3>
+            <h3>Explore the research</h3>
             <div className="resource-buttons">
-              <a href="../audio.html" className="resource-button">Listen to Audio Examples</a>
-              <a href="../videos.html" className="resource-button">Watch Producer Videos</a>
-              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download Full Dataset</a>
-              <a href="../findings.html" className="resource-button">All Chapters</a>
+              <a href="../audio.html" className="resource-button">Listen to audio examples</a>
+              <a href="../videos.html" className="resource-button">Watch producer videos</a>
+              <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer" className="resource-button">Download full dataset</a>
+              <a href="../findings.html" className="resource-button">All chapters</a>
             </div>
           </div>
         </div>
 
         <nav className="chapter-nav">
-          <a className="prev-chapter" href="./13-future.html">← Prev: Ch. 13 Future Directions</a>
+          <a className="prev-chapter" href="./13-future.html">← Prev: Ch. 13 Future directions</a>
           <a className="all-chapters" href="../findings.html">Return to All Findings</a>
           <span className="next-chapter" style={{ color: "var(--medium-gray)" }}>Last Chapter</span>
         </nav>

@@ -10,7 +10,8 @@
  * to `/tmp/d9e-baseline.json` for triage.
  */
 
-import { test, expect } from "@playwright/test";
+import { expect } from "@playwright/test";
+import { test } from "./site-test";
 import { writeFileSync, readFileSync, existsSync } from "node:fs";
 import path from "node:path";
 

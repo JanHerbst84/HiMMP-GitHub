@@ -6,6 +6,11 @@ const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(scriptDir, '../..');
 const componentsDir = path.join(repoRoot, 'nextjs-site/src/site/components/pages/findings');
 
+// `--check` writes nothing and exits 1 when a committed component differs
+// from what this script would generate, so hand edits cannot go unnoticed.
+const checkOnly = process.argv.includes('--check');
+const stale = [];
+
 const chapters = [
   { slug: '01-introduction', component: 'FindingsChapter01' },
   { slug: '02-producers', component: 'FindingsChapter02' },
@@ -125,6 +130,18 @@ function injectH2Ids(html) {
       return `<h2${attrs} id="${slug}">${inner}</h2>`;
     }
   );
+}
+
+/*
+ * Corrections to the archived chapters, whose original bytes are frozen:
+ * - an <aside> placed directly in a list, between two items, is invalid;
+ *   it moves inside the item it follows, with its text and order unchanged;
+ * - two chapters carry a mis-encoded copyright sign.
+ */
+function correctSource(html) {
+  return html
+    .replace(/<\/li>(\s*<aside\b(?:(?!<\/aside>)[\s\S])*<\/aside>)(?=\s*(?:<li\b|<\/[uo]l>))/g, '$1\n          </li>')
+    .replaceAll('Â©', '©');
 }
 
 function convertMain(html) {
@@ -295,7 +312,11 @@ for (const { slug, component } of chapters) {
     throw new Error(`no main found in ${sourcePath}`);
   }
 
-  const body = mainMatch[1].trim();
+  const legacyBody = mainMatch[1].trim();
+  const body = correctSource(legacyBody);
+  const correctionNote = body === legacyBody ? '' : `
+ * This chapter also carries a markup correction from \`correctSource\`
+ * in that script.`;
   // Bake h2 IDs first so the headings list and the JSX share the same
   // ids. `injectH2Ids` runs again inside `convertMain` but it is
   // idempotent — pre-existing ids survive the second pass.
@@ -349,7 +370,7 @@ for (const { slug, component } of chapters) {
  * additionally replaced with \`<MixComparisonEmbed>\` React
  * component calls (D-3-a) so the chapter audio surfaces own their
  * markup and state. D-3-b retired the controller; nothing
- * DOM-walks chapter audio surfaces any more.
+ * DOM-walks chapter audio surfaces any more.${correctionNote}
  */
 ${importBlock}export type FindingsChapterHeading = { id: string; text: string };
 
@@ -371,6 +392,16 @@ ${jsx}
 `;
 
   const outPath = path.join(componentsDir, `${component}.tsx`);
+  if (checkOnly) {
+    if (readFileSync(outPath, 'utf8') !== out) stale.push(component);
+    continue;
+  }
   writeFileSync(outPath, out);
   console.log('wrote', outPath);
 }
+
+if (stale.length) {
+  console.error(`Differs from the generator output: ${stale.join(', ')}. Change the source or this script, then rerun it.`);
+  process.exit(1);
+}
+if (checkOnly) console.log(`${chapters.length} chapter components match the generator.`);
