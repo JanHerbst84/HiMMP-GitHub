@@ -242,20 +242,24 @@ test.describe("static export legacy route smoke", () => {
     // Index — exact match.
     await page.goto("/findings.html");
     await expect(page.locator(".nav-links a.active")).toHaveText("findings");
+    await expect(page.locator(".nav-links a.active")).toHaveAttribute("aria-current", "page");
 
     // Chapter — prefix match. The activePath is "/findings/<slug>"; without
     // prefix matching in SiteHeader, no nav link would carry the active class.
     await page.goto("/findings/01-introduction.html");
     await expect(page.locator(".nav-links a.active")).toHaveText("findings");
+    await expect(page.locator(".nav-links a.active")).toHaveAttribute("aria-current", "location");
 
     // Glossary — same sub-route family, should still highlight findings.
     await page.goto("/findings/glossary.html");
     await expect(page.locator(".nav-links a.active")).toHaveText("findings");
+    await expect(page.locator(".nav-links a.active")).toHaveAttribute("aria-current", "location");
 
     // Home should never match a sub-route — prefix-match guard prevents
     // "/" matching everything.
     await page.goto("/about.html");
     await expect(page.locator(".nav-links a.active")).toHaveText("about");
+    await expect(page.locator(".nav-links a.active")).toHaveAttribute("aria-current", "page");
 
     await waitForLocalResponses();
     expect(unexpectedFailures).toEqual([]);
@@ -274,6 +278,54 @@ test.describe("static export legacy route smoke", () => {
     await expect(menuToggle).toHaveAttribute("aria-expanded", "false");
     await waitForLocalResponses();
     expect(unexpectedFailures).toEqual([]);
+  });
+
+  test("Escape from a mobile navigation link returns focus to the menu button", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/");
+
+    const menuToggle = page.getByRole("button", { name: "Toggle navigation menu" });
+    const firstLink = page.getByRole("navigation", { name: "Main navigation" }).getByRole("link").first();
+    await menuToggle.focus();
+    await page.keyboard.press("Enter");
+    await expect(menuToggle).toHaveAttribute("aria-expanded", "true");
+    await page.keyboard.press("Tab");
+    await expect(firstLink).toBeFocused();
+    await page.keyboard.press("Escape");
+    await expect(menuToggle).toBeFocused({ timeout: 1000 });
+    await expect(menuToggle).toHaveAttribute("aria-expanded", "false");
+    await expect(firstLink).toBeHidden();
+  });
+
+  test("Escape outside the open mobile navigation leaves page focus in place", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/");
+
+    const menuToggle = page.getByRole("button", { name: "Toggle navigation menu" });
+    const mainLink = page.getByRole("main").getByRole("link").first();
+    await menuToggle.focus();
+    await page.keyboard.press("Enter");
+    await expect(menuToggle).toHaveAttribute("aria-expanded", "true");
+    await mainLink.focus();
+    await page.keyboard.press("Escape");
+    await expect(menuToggle).toHaveAttribute("aria-expanded", "false");
+    await expect(mainLink).toBeFocused();
+  });
+
+  test("the About page fits a 320px viewport after the funder logo loads", async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 844 });
+    await page.goto("/about.html");
+    const logo = page.locator(".funder-logo");
+    await logo.scrollIntoViewIfNeeded();
+    await expect.poll(() => logo.evaluate((image: HTMLImageElement) => image.naturalWidth)).toBeGreaterThan(0);
+    await page.evaluate(() => document.fonts.ready);
+    const { width, available, overflow } = await logo.evaluate((image) => ({
+      width: image.getBoundingClientRect().width,
+      available: image.parentElement!.getBoundingClientRect().width,
+      overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth
+    }));
+    expect(width).toBeLessThanOrEqual(available);
+    expect(overflow).toBeLessThanOrEqual(0);
   });
 
   test("mobile header keeps logo, theme toggle and hamburger from overlapping", async ({ page }) => {
