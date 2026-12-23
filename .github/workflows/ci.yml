@@ -96,7 +96,7 @@ jobs:
         run: npm run audit:token-coverage
 
       - name: Cache Playwright browsers
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         with:
           path: ${{ env.PLAYWRIGHT_BROWSERS_PATH }}
           key: ${{ runner.os }}-${{ runner.arch }}-ubuntu24-chromium-webkit-${{ hashFiles('nextjs-site/package-lock.json') }}
