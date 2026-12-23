@@ -119,12 +119,14 @@ fact checks against the export:
 python3 tools/vendor/site_copy_audit.py site-harness.json --html out --repo . --json
 ```
 
-The sentence check applies JPH’s C1 decision to prose and scopes the compact
-date allowance to the Publications year field. Native quotations and marked
-publication titles retain their wording. Exact footnote return exceptions
-cover only the shared return symbol. The published list is checked against
-both the export and sitemap. The grant reference is checked against the
-University of Huddersfield project record listed in the config.
+The sentence check applies JPH’s C1 decision to paragraphs and list items.
+It protects endnotes, native quotations, and marked publication titles and
+citation metadata. The compact date allowance applies to the Publications
+year field. Exact footnote return exceptions cover only the shared return
+symbol. The published list is checked against both the export and sitemap.
+The University of Huddersfield grant receipt supplies the expected reference
+for the About link, the Findings and Acknowledgements prose, and the JSON-LD
+on Home, About, Audio and Publications.
 
 The Findings charts are supplied as image figures. Their individual paint
 marks are outside the DOM contrast check and need the figure review in the

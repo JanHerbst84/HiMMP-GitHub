@@ -45,6 +45,7 @@ test("shared browser probes and WebKit smoke", async ({ playwright, channel }, t
     });
     const expected = config.themes.length * (routes.length + config.states.length);
     expect.soft(report.coverage).toHaveLength(expected);
+    expect.soft(report.findings.filter(({ code }) => code === "keyboard-budget")).toEqual([]);
     expect.soft(report.findings.filter(({ advisory }) => !advisory)).toEqual([]);
   } finally {
     await chromium.close();

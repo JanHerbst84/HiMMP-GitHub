@@ -508,7 +508,7 @@
   "accessibility": {
     "keyboard": {
       "required": "header .main-nav a, header .theme-toggle, .skip-to-content",
-      "max_tabs": 80
+      "max_tabs": 120
     },
     "names": {},
     "text_spacing": {},
@@ -724,6 +724,10 @@
           {
             "selector": "p",
             "kind": "prose"
+          },
+          {
+            "selector": "li",
+            "kind": "prose"
           }
         ],
         "routes": [
@@ -753,6 +757,9 @@
           "/findings/13-future.html",
           "/findings/14-recommended-reading.html",
           "/findings/glossary.html"
+        ],
+        "protect": [
+          ".endnotes"
         ]
       },
       {
@@ -760,6 +767,10 @@
         "fields": [
           {
             "selector": "p",
+            "kind": "prose"
+          },
+          {
+            "selector": "li",
             "kind": "prose"
           },
           {
@@ -771,7 +782,9 @@
           "/publications.html"
         ],
         "protect": [
-          ".publication-title"
+          ".publication-title",
+          ".publication-meta",
+          ".endnotes"
         ],
         "compact_dates": [
           ".publication-year"
