@@ -16,7 +16,17 @@
     {
       "path": "/",
       "template": "home",
-      "wait": "main#main-content"
+      "wait": "main#main-content",
+      "control_contrast": [
+        {
+          "selector": ".menu-toggle",
+          "cue": "focus",
+          "states": [
+            "mobile menu focus"
+          ],
+          "required": true
+        }
+      ]
     },
     {
       "path": "/about.html",
@@ -41,7 +51,17 @@
     {
       "path": "/findings.html",
       "template": "guide-index",
-      "wait": "main#main-content"
+      "wait": "main#main-content",
+      "selectors": {
+        "intro_aside": [
+          {
+            "scope": ".author-bio",
+            "intro": "p",
+            "aside": ".portrait",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "path": "/videos.html",
@@ -71,7 +91,14 @@
             "required": true
           }
         ]
-      }
+      },
+      "control_contrast": [
+        {
+          "selector": "form :is(input:not([type=hidden]),textarea)",
+          "cue": "boundary",
+          "required": true
+        }
+      ]
     },
     {
       "path": "/privacy.html",
@@ -86,7 +113,17 @@
     {
       "path": "/findings/01-introduction.html",
       "template": "guide-chapter",
-      "wait": "main#main-content"
+      "wait": "main#main-content",
+      "selectors": {
+        "intro_aside": [
+          {
+            "scope": ".pull-quote:has(.pull-quote-photo)",
+            "intro": ".pull-quote-content",
+            "aside": ".pull-quote-photo",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "path": "/findings/02-producers.html",
@@ -106,27 +143,77 @@
     {
       "path": "/findings/05-naturalistic.html",
       "template": "guide-chapter",
-      "wait": "main#main-content"
+      "wait": "main#main-content",
+      "selectors": {
+        "intro_aside": [
+          {
+            "scope": ".pull-quote:has(.pull-quote-photo)",
+            "intro": ".pull-quote-content",
+            "aside": ".pull-quote-photo",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "path": "/findings/06-hyperreal.html",
       "template": "guide-chapter",
-      "wait": "main#main-content"
+      "wait": "main#main-content",
+      "selectors": {
+        "intro_aside": [
+          {
+            "scope": ".pull-quote:has(.pull-quote-photo)",
+            "intro": ".pull-quote-content",
+            "aside": ".pull-quote-photo",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "path": "/findings/07-meta-instrument.html",
       "template": "guide-audio-chapter",
-      "wait": "main#main-content"
+      "wait": "main#main-content",
+      "selectors": {
+        "intro_aside": [
+          {
+            "scope": ".pull-quote:has(.pull-quote-photo)",
+            "intro": ".pull-quote-content",
+            "aside": ".pull-quote-photo",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "path": "/findings/08-drums.html",
       "template": "guide-audio-chapter",
-      "wait": "main#main-content"
+      "wait": "main#main-content",
+      "selectors": {
+        "intro_aside": [
+          {
+            "scope": ".pull-quote:has(.pull-quote-photo)",
+            "intro": ".pull-quote-content",
+            "aside": ".pull-quote-photo",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "path": "/findings/09-guitars-bass.html",
       "template": "guide-audio-chapter",
-      "wait": "main#main-content"
+      "wait": "main#main-content",
+      "selectors": {
+        "intro_aside": [
+          {
+            "scope": ".pull-quote:has(.pull-quote-photo)",
+            "intro": ".pull-quote-content",
+            "aside": ".pull-quote-photo",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "path": "/findings/10-spatial.html",
@@ -141,7 +228,17 @@
     {
       "path": "/findings/12-application.html",
       "template": "guide-chapter",
-      "wait": "main#main-content"
+      "wait": "main#main-content",
+      "selectors": {
+        "intro_aside": [
+          {
+            "scope": ".pull-quote:has(.pull-quote-photo)",
+            "intro": ".pull-quote-content",
+            "aside": ".pull-quote-photo",
+            "required": true
+          }
+        ]
+      }
     },
     {
       "path": "/findings/13-future.html",
@@ -326,5 +423,370 @@
   ],
   "screenshot_image_hosts": [
     "img.youtube.com"
-  ]
+  ],
+  "themes": [
+    {
+      "name": "light",
+      "color_scheme": "light",
+      "storage": {
+        "key": "himmp-theme",
+        "value": "light"
+      },
+      "wait": "html[data-theme=\"light\"]"
+    },
+    {
+      "name": "dark",
+      "color_scheme": "dark",
+      "storage": {
+        "key": "himmp-theme",
+        "value": "dark"
+      },
+      "wait": "html[data-theme=\"dark\"]"
+    }
+  ],
+  "width_sweep": {
+    "breakpoints": [
+      640,
+      768,
+      1024
+    ],
+    "within": "header nav",
+    "items": "a[href], button",
+    "wrapping": "header nav a",
+    "refinements": 4
+  },
+  "states": [
+    {
+      "route": "/",
+      "name": "mobile menu",
+      "width": 390,
+      "height": 844,
+      "steps": [
+        {
+          "action": "focus-visible",
+          "selector": ".menu-toggle"
+        },
+        {
+          "action": "key",
+          "key": "Enter"
+        },
+        {
+          "action": "key",
+          "key": "Tab"
+        }
+      ],
+      "wait": ".nav-links.active",
+      "expanded": ".menu-toggle",
+      "return_focus": ".menu-toggle",
+      "close_wait": ".nav-links.active"
+    },
+    {
+      "route": "/",
+      "name": "mobile menu focus",
+      "width": 390,
+      "height": 844,
+      "steps": [
+        {
+          "action": "focus-visible",
+          "selector": ".menu-toggle"
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "name": "home action hover",
+      "steps": [
+        {
+          "action": "hover",
+          "selector": "main .read-more"
+        }
+      ]
+    },
+    {
+      "route": "/publications.html",
+      "name": "publication disclosure",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "#herbst-publications > summary"
+        }
+      ],
+      "wait": "#herbst-publications[open] .publication-title"
+    }
+  ],
+  "accessibility": {
+    "keyboard": {
+      "required": "header .main-nav a, header .theme-toggle, .skip-to-content",
+      "max_tabs": 80
+    },
+    "names": {},
+    "text_spacing": {},
+    "text_resize": {},
+    "reduced_motion": {}
+  },
+  "webkit_smoke": {
+    "menu": {
+      "route": "/",
+      "opener": ".menu-toggle",
+      "wait": ".nav-links.active",
+      "expanded": ".menu-toggle",
+      "return_focus": ".menu-toggle",
+      "close_wait": ".nav-links.active"
+    }
+  },
+  "copy_checks": {
+    "navigation": [
+      {
+        "name": "Main navigation",
+        "selector": "nav[aria-label=\"Main navigation\"]",
+        "routes": [
+          "/",
+          "/about.html",
+          "/approach.html",
+          "/team.html",
+          "/publications.html",
+          "/findings.html",
+          "/videos.html",
+          "/audio.html",
+          "/faq.html",
+          "/contact.html",
+          "/privacy.html",
+          "/acknowledgements.html",
+          "/findings/01-introduction.html",
+          "/findings/02-producers.html",
+          "/findings/03-methodology.html",
+          "/findings/04-foundations.html",
+          "/findings/05-naturalistic.html",
+          "/findings/06-hyperreal.html",
+          "/findings/07-meta-instrument.html",
+          "/findings/08-drums.html",
+          "/findings/09-guitars-bass.html",
+          "/findings/10-spatial.html",
+          "/findings/11-subjective.html",
+          "/findings/12-application.html",
+          "/findings/13-future.html",
+          "/findings/14-recommended-reading.html",
+          "/findings/glossary.html"
+        ],
+        "current_selector": "a.active",
+        "current": {
+          "/findings/01-introduction.html": "/findings.html",
+          "/findings/02-producers.html": "/findings.html",
+          "/findings/03-methodology.html": "/findings.html",
+          "/findings/04-foundations.html": "/findings.html",
+          "/findings/05-naturalistic.html": "/findings.html",
+          "/findings/06-hyperreal.html": "/findings.html",
+          "/findings/07-meta-instrument.html": "/findings.html",
+          "/findings/08-drums.html": "/findings.html",
+          "/findings/09-guitars-bass.html": "/findings.html",
+          "/findings/10-spatial.html": "/findings.html",
+          "/findings/11-subjective.html": "/findings.html",
+          "/findings/12-application.html": "/findings.html",
+          "/findings/13-future.html": "/findings.html",
+          "/findings/14-recommended-reading.html": "/findings.html",
+          "/findings/glossary.html": "/findings.html"
+        },
+        "labels": {
+          "/about.html": [
+            "about"
+          ],
+          "/approach.html": [
+            "approach"
+          ],
+          "/team.html": [
+            "team"
+          ],
+          "/publications.html": [
+            "publications"
+          ],
+          "/findings.html": [
+            "findings"
+          ],
+          "/videos.html": [
+            "videos"
+          ],
+          "/faq.html": [
+            "faq"
+          ],
+          "/contact.html": [
+            "contact"
+          ],
+          "/": [
+            "home"
+          ]
+        }
+      }
+    ],
+    "coverage": {
+      "published": [
+        "/",
+        "/about.html",
+        "/approach.html",
+        "/team.html",
+        "/publications.html",
+        "/findings.html",
+        "/videos.html",
+        "/audio.html",
+        "/faq.html",
+        "/contact.html",
+        "/privacy.html",
+        "/acknowledgements.html",
+        "/findings/01-introduction.html",
+        "/findings/02-producers.html",
+        "/findings/03-methodology.html",
+        "/findings/04-foundations.html",
+        "/findings/05-naturalistic.html",
+        "/findings/06-hyperreal.html",
+        "/findings/07-meta-instrument.html",
+        "/findings/08-drums.html",
+        "/findings/09-guitars-bass.html",
+        "/findings/10-spatial.html",
+        "/findings/11-subjective.html",
+        "/findings/12-application.html",
+        "/findings/13-future.html",
+        "/findings/14-recommended-reading.html",
+        "/findings/glossary.html"
+      ],
+      "entry": [
+        "/"
+      ],
+      "sitemaps": [
+        "sitemap.xml"
+      ]
+    },
+    "duplicate_exceptions": [
+      {
+        "route": "/findings/01-introduction.html",
+        "selector": "a.backref",
+        "label": "↩",
+        "reason": "Generated footnote return links share a symbol and the layout audit checks each fragment target."
+      },
+      {
+        "route": "/findings/03-methodology.html",
+        "selector": "a.backref",
+        "label": "↩",
+        "reason": "Generated footnote return links share a symbol and the layout audit checks each fragment target."
+      },
+      {
+        "route": "/findings/04-foundations.html",
+        "selector": "a.backref",
+        "label": "↩",
+        "reason": "Generated footnote return links share a symbol and the layout audit checks each fragment target."
+      },
+      {
+        "route": "/findings/05-naturalistic.html",
+        "selector": "a.backref",
+        "label": "↩",
+        "reason": "Generated footnote return links share a symbol and the layout audit checks each fragment target."
+      },
+      {
+        "route": "/findings/06-hyperreal.html",
+        "selector": "a.backref",
+        "label": "↩",
+        "reason": "Generated footnote return links share a symbol and the layout audit checks each fragment target."
+      },
+      {
+        "route": "/findings/07-meta-instrument.html",
+        "selector": "a.backref",
+        "label": "↩",
+        "reason": "Generated footnote return links share a symbol and the layout audit checks each fragment target."
+      },
+      {
+        "route": "/findings/08-drums.html",
+        "selector": "a.backref",
+        "label": "↩",
+        "reason": "Generated footnote return links share a symbol and the layout audit checks each fragment target."
+      },
+      {
+        "route": "/findings/09-guitars-bass.html",
+        "selector": "a.backref",
+        "label": "↩",
+        "reason": "Generated footnote return links share a symbol and the layout audit checks each fragment target."
+      },
+      {
+        "route": "/findings/10-spatial.html",
+        "selector": "a.backref",
+        "label": "↩",
+        "reason": "Generated footnote return links share a symbol and the layout audit checks each fragment target."
+      }
+    ],
+    "facts": [
+      {
+        "id": "himmp-ahrc-award",
+        "field": "grant reference",
+        "scope": "HiMMP project funding",
+        "as_of": "2026-12-23",
+        "source": "University of Huddersfield project record. https://research.hud.ac.uk/institutes-centres/centres/crmt/projects/himmp/",
+        "value": "AH/T010991/1",
+        "pages": [
+          {
+            "route": "/about.html",
+            "selector": "a[href=\"https://gtr.ukri.org/projects?ref=AH%2FT010991%2F1\"]"
+          }
+        ]
+      }
+    ],
+    "sentence_html": [
+      {
+        "language": "en",
+        "fields": [
+          {
+            "selector": "p",
+            "kind": "prose"
+          }
+        ],
+        "routes": [
+          "/",
+          "/about.html",
+          "/approach.html",
+          "/team.html",
+          "/findings.html",
+          "/videos.html",
+          "/audio.html",
+          "/faq.html",
+          "/contact.html",
+          "/privacy.html",
+          "/acknowledgements.html",
+          "/findings/01-introduction.html",
+          "/findings/02-producers.html",
+          "/findings/03-methodology.html",
+          "/findings/04-foundations.html",
+          "/findings/05-naturalistic.html",
+          "/findings/06-hyperreal.html",
+          "/findings/07-meta-instrument.html",
+          "/findings/08-drums.html",
+          "/findings/09-guitars-bass.html",
+          "/findings/10-spatial.html",
+          "/findings/11-subjective.html",
+          "/findings/12-application.html",
+          "/findings/13-future.html",
+          "/findings/14-recommended-reading.html",
+          "/findings/glossary.html"
+        ]
+      },
+      {
+        "language": "en",
+        "fields": [
+          {
+            "selector": "p",
+            "kind": "prose"
+          },
+          {
+            "selector": ".publication-year",
+            "kind": "metadata"
+          }
+        ],
+        "routes": [
+          "/publications.html"
+        ],
+        "protect": [
+          ".publication-title"
+        ],
+        "compact_dates": [
+          ".publication-year"
+        ]
+      }
+    ],
+    "validated_export": true
+  }
 }
