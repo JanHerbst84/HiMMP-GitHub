@@ -191,6 +191,8 @@ Checked live over HTTPS on 2026-12-22 after release `/var/www/himmp-site/release
 
 Checked live over HTTPS on 2026-12-23 after release `/var/www/himmp-site/releases/20261223-011504-af80b9b` (rollback target `releases/20261222-215218-057a8a2`; no Nginx or PHP change; `nginx -t` passed), built with `npm run build:audio` from `af80b9b` (PR #22: focus-indicator contrast, light-theme menu ring 1.82:1 to at least 16:1), synced with `rsync --link-dest` and switched atomically. Preflight passed for 27 routes with 45 MP3 files. Home, about, publications, videos, chapter 8 and `HiMMP.mp3` returned 200; an unknown URL 404. `audit:seo:live`: 27 routes, no failures or warnings; `audit:csp:live`: no problems; `site_live_check.py`: 0 findings.
 
+Checked live over HTTPS on 2026-12-23 after release `/var/www/himmp-site/releases/20261223-093340-a06076d` (rollback target `releases/20261223-011504-af80b9b`; no Nginx or PHP change; `nginx -t` passed), built with `npm run build:audio` from `a06076d` (PR #24: refreshed shared website harness; navigation announces the current page or Findings section, Escape closes the mobile menu, About funder logo fits narrow phones), synced with `rsync --link-dest` and switched atomically. Preflight passed for 27 routes with 45 MP3 files. Home, about, publications, videos, chapter 8 and `HiMMP.mp3` returned 200; an unknown URL 404. `audit:seo:live`: 27 routes, no failures or warnings; `audit:csp:live`: no problems; `site_live_check.py`: 0 findings.
+
 ## Remaining Before Production Cutover
 
 - Keep `/var/www/himmp-site/php/config.local.php` out of git and preserve `root:www-data` / `640` permissions when rotating credentials.
