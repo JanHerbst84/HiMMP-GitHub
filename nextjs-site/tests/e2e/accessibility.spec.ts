@@ -651,6 +651,17 @@ for (const theme of themes) {
     await expect(frame.contentFrame().getByRole("button", { name: "Play video" })).toBeVisible();
     await expectPaintedFocus(page, frame.locator(".."), "activated video frame");
   });
+
+  test(`mouse activation leaves the video container without an outline in ${theme}`, async ({ page }) => {
+    await page.route("https://www.youtube-nocookie.com/embed/**", (route) =>
+      route.fulfill({ contentType: "text/html", body: "<button>Play video</button>" }));
+    await visit(page, "/", theme);
+    await page.locator(".lazy-video-trigger").first().click();
+    const frame = page.locator(".lazy-video-frame").first();
+    await expect(frame).toBeFocused();
+    await expect(frame.contentFrame().getByRole("button", { name: "Play video" })).toBeVisible();
+    await expect(frame.locator("..")).toHaveCSS("outline-style", "none");
+  });
 }
 
 test("focus contrast follows the system dark theme", async ({ page }) => {

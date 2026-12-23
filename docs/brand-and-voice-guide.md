@@ -37,7 +37,7 @@ Sources: **D1, D2, D3** = JPH's decisions of 22 December 2026 (date ranges; this
   `navigation.ts:7-17`).
 - **Sentence case** for page and section headings, table titles and calls to action, as on JPH's other sites (D3). Current title-case
   headings such as "Shared Foundations of Heaviness" are converted; published titles keep their own capitals.
-- *Adopted from current pages (D3):* capitals by styling only, for short labels such as statistics (`globals.css:4374-4378`). "//" is a
+- *Adopted from current pages (D3):* capitals by styling only, for short labels such as statistics (`globals.css:4482-4490`). "//" is a
   house separator (`ApproachPage:152`, `SiteFooter:90`); do not extend it to running prose.
 
 ## Links and calls to action
@@ -46,8 +46,8 @@ Sources: **D1, D2, D3** = JPH's decisions of 22 December 2026 (date ranges; this
   (adopted 26 September 2026 by Claude and Sol, OI:58,73; `HomeMain:109`). The findings pages still use title case ("Read Full Acknowledgements →",
   `FindingsIndexPage:208`).
 - Filled mint is for primary actions, outlined mint for secondary ones (`docs/nextjs-phase-3-fresh-eyes-review-todos.md:181-189`,
-  FRESH-7; `globals.css:2130-2136,2163-2178`). *Scope narrowed:* Text links in content sections and chapters use a mint underline
-  by default and a foreground-colour underline on hover (`globals.css:160-170`).
+  FRESH-7; `globals.css:2166-2177,2199-2224`). *Scope narrowed:* Text links in content sections and chapters use a mint underline
+  by default and a foreground-colour underline on hover (`globals.css:171-181`).
 - Never "Read more", "here" or "Learn more" alone (WC §4). The publications page still uses "here" as link text (`PublicationsPage:702,941`).
 
 ## Numbers, dates and units
@@ -87,12 +87,12 @@ there still a hypothesis; the palette was then accepted by JPH in FG2:5 and 19).
 
 | Token (`tokens.css:16-89`) | Value | Role |
 |---|---|---|
-| `--color-graphite` | `#111418` | Text in light theme, page in dark theme (`tokens.css:213-222`), text on mint and sulfur |
-| `--color-bone` | `#f2efe8` | Page in light theme, text in dark theme (`tokens.css:213-222`) |
-| `--color-paper` | `#f6f3ec` (fallback) | Cards and panels in light theme. Modern browsers use a colour mix (`tokens.css:275-278`). |
+| `--color-graphite` | `#111418` | Text in light theme, page in dark theme (`tokens.css:213-215`), text on mint and sulfur |
+| `--color-bone` | `#f2efe8` | Page in light theme, text in dark theme (`tokens.css:213-215`) |
+| `--color-paper` | `#f6f3ec` (fallback) | Cards and panels in light theme. Modern browsers use a colour mix (`tokens.css:275-280`). |
 | `--color-mint` | `#5dc69f` | Accent: rules, underlines, buttons; not text on light surfaces |
-| `--color-mint-deep` | `#2e6e55` | *Scope narrowed:* Intended for mint text in light theme only (`tokens.css:32-41`). The explicit-dark ghost CTA override currently fails to match (`globals.css:2190-2193,2921-2924`; `layout.tsx:17-25`). |
-| `--color-sulfur` | `#e8c547` | Active audio, audio focus and errors only (`globals.css:1301-1309,1338-1339`) |
+| `--color-mint-deep` | `#2e6e55` | *Scope narrowed:* Intended for mint text in light theme only (`tokens.css:32-41`). The explicit-dark ghost CTA override currently fails to match (`globals.css:2226-2230`; `layout.tsx:17-25`). |
+| `--color-sulfur` | `#e8c547` | Active audio, audio focus and errors only (`globals.css:1316-1325,1353-1355`) |
 
 - **Colour.** *Scope narrowed:* Use semantic tokens in new component CSS (`--color-bg`, `--color-fg`, `--color-surface`) and
   avoid introducing literal colour values. The stylesheet audit allows only whitelisted literal colours, and legacy inline page styles are tracked separately
@@ -100,11 +100,11 @@ there still a hypothesis; the palette was then accepted by JPH in FG2:5 and 19).
   pill-button text on mint, and playing-state text on sulfur (FG3:129-131). The broader contrast audit uses 4.5:1 for normal text and
   3:1 for large text (`nextjs-site/tests/contrast-audit-oneoff.spec.ts:68-71`).
 - **Type** (`fonts.ts`). Use Fraunces for headings and display numerals, Inter Tight for text and interface, and JetBrains Mono for small
-  technical labels (`globals.css:23-51,64-70,1321-1335,4348-4350`). *Scope narrowed:* The `--type-*` tokens define the shared
-  scale (`tokens.css:91-98`). Home statistics use a separate `clamp()` size for display numerals (`globals.css:4348-4350`).
+  technical labels (`globals.css:23-39,75-83,1336-1351,4457-4470`). *Scope narrowed:* The `--type-*` tokens define the shared
+  scale (`tokens.css:91-98`). Home statistics use a separate `clamp()` size for display numerals (`globals.css:4457-4470`).
 - **Themes:** light and dark share type, spacing and layout (FG3:61-62). Dark is the default until a visitor chooses
   (`layout.tsx:10-16`, which supersedes FG3:71).
-- **Imagery:** page heroes set text over a darkened photograph (`HomeHero:35`, `globals.css:615-623,754-773,2237-2245,3695-3707`);
+- **Imagery:** page heroes set text over a darkened photograph (`HomeHero:35`, `globals.css:630-638,769-788,2273-2281,3739-3751`);
   heights are settled (OI:127). The
   waveform strip is decorative, not data (future-scope file, D-6). Chapter figures link to the full-size original
   (`ChapterFigure.tsx:45-59`).

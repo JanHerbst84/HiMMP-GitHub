@@ -1789,7 +1789,7 @@ a {
 
 /* Keep the ring outside the thumbnail and the container's clipping edge.
    Apply the same ring when the loaded iframe itself receives focus. */
-.lazy-video-container:has(> :is(.lazy-video-trigger:focus-visible, .lazy-video-frame:focus-within)) {
+.lazy-video-container:has(> :is(.lazy-video-trigger:focus-visible, .lazy-video-frame:focus-visible)) {
   outline: 3px solid var(--color-fg);
   outline-offset: 2px;
 }
@@ -3218,7 +3218,7 @@ html .mix-comparison-embed .mix-button:focus-visible {
 }
 
 html .mix-comparison-embed .mix-button:focus-visible {
-  outline: 2px solid var(--color-focus-accent);
+  outline: 2px solid var(--color-fg);
   outline-offset: 2px;
 }
 
@@ -3851,7 +3851,7 @@ html .theme-toggle:focus-visible {
 }
 
 html .theme-toggle:focus-visible {
-  outline: 2px solid var(--color-focus-accent);
+  outline: 2px solid var(--color-fg);
   outline-offset: 2px;
 }
 
@@ -4667,7 +4667,7 @@ html .menu-toggle {
 }
 
 html .menu-toggle:focus-visible {
-  outline: 2px solid var(--color-focus-accent);
+  outline: 2px solid var(--color-fg);
   outline-offset: 2px;
 }
 
