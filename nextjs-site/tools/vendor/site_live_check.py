@@ -2,6 +2,7 @@
 
 import datetime as dt
 import json
+import re
 import sys
 from contextlib import closing
 from pathlib import Path
@@ -41,8 +42,13 @@ def verify_live(config, args):
                     if expected_status != 200:
                         continue
                     options = route_options(config, route, width)
-                    if args.expect_release and tab.headers.get(release_header.lower()) != args.expect_release:
-                        add("release-header", release_header, tab.headers.get(release_header.lower()), args.expect_release)
+                    if args.expect_release:
+                        actual_release = tab.headers.get(release_header.lower())
+                        if not (
+                            re.fullmatch(r"[0-9a-fA-F]+", actual_release or "")
+                            and actual_release.lower().startswith(args.expect_release.lower())
+                        ):
+                            add("release-header", release_header, actual_release, args.expect_release)
                     text = tab.eval("document.body.innerText.replace(/\\s+/g, ' ').trim()").casefold()
                     for expected in page["text"]:
                         if " ".join(expected.split()).casefold() not in text:
@@ -87,6 +93,8 @@ def schedule_plan(config, args):
 
 
 def run(args):
+    if args.expect_release is not None and not re.fullmatch(r"[0-9a-fA-F]{7,40}", args.expect_release):
+        raise ValueError("--expect-release requires a hexadecimal Git SHA-1 or prefix (7–40 characters)")
     config = load_config(args.config)
     if args.schedule_plan:
         print(json.dumps(schedule_plan(config, args), indent=2))
@@ -99,7 +107,7 @@ def run(args):
 def main(argv=None):
     ap = parser(__doc__, browser=True)
     ap.add_argument("--repo", type=Path, default=Path.cwd())
-    ap.add_argument("--expect-release")
+    ap.add_argument("--expect-release", metavar="SHA", help="expected hexadecimal Git SHA-1 or prefix (7–40 characters)")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--schedule-plan", action="store_true", help="print live and link scheduler hooks as JSON")
     ap.add_argument("--link-register", type=Path, default=Path.home() / "github/general-tools/tools/link_register.py")
