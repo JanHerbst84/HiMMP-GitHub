@@ -13,10 +13,11 @@ This records the Hostinger VPS layout for the migrated HiMMP website.
 - Rate-limit cleanup command: `/var/www/himmp-site/php/cleanup-contact-rate-limits.php`
 - Rate-limit cleanup schedule: `/etc/cron.d/himmp-rate-limit-cleanup`
 - Nginx site config: `/etc/nginx/sites-available/himmp.net`
-- Release retention (2026-12-05): Neither `/usr/local/bin/prune-releases.sh`
-  nor `/etc/cron.d/prune-releases` exists on the server. The directory
-  `/var/www/himmp-site/releases/` holds 50 releases (28 GB). Retention is
-  pending an operator decision on using general-tools `static_release.py prune`.
+- Release retention (since 2026-12-24): a daily server job
+  (`/usr/local/bin/prune-releases.sh` via `/etc/cron.d/prune-releases`) keeps
+  the newest 3 releases and never removes the active one. Older rollback
+  targets named below no longer exist on the server. Source:
+  `agent-instructions/tools/vps/prune-releases.sh`.
 
 ## Serving Model
 
