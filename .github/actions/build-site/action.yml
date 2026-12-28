@@ -1,0 +1,19 @@
+name: Build the static export
+description: Install the dependencies and build the production export with audio. Needs a checkout with full history (inventory dates).
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v7
+      with:
+        node-version: 24.24.0
+        cache: npm
+        cache-dependency-path: nextjs-site/package-lock.json
+    - shell: bash
+      working-directory: nextjs-site
+      env:
+        NEXT_TELEMETRY_DISABLED: 1
+        CIRCLE_NODE_TOTAL: 3 # Next.js reserves one CPU when sizing its worker pool.
+      run: |
+        npm ci
+        npm run inventory
+        npm run build:audio

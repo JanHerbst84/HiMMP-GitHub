@@ -14,40 +14,28 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # The three jobs below build the same export (seconds) and then run side by side.
   export:
-    name: Static export and browser QA
+    name: Static export, parity, and audits
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 10
     defaults:
       run:
         working-directory: nextjs-site
-    env:
-      NEXT_TELEMETRY_DISABLED: 1
-      CIRCLE_NODE_TOTAL: 3 # Next.js reserves one CPU when sizing its worker pool.
-      HIMMP_PLAYWRIGHT_CHANNEL: chromium
-      PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/.playwright-browsers
 
     steps:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 24.24.0
-          cache: npm
-          cache-dependency-path: nextjs-site/package-lock.json
-      - run: npm ci
+      - uses: ./.github/actions/build-site
       - run: npm run typecheck
 
       - name: Audit production dependencies
         run: npm audit --omit=dev
 
-      - name: Build the production export with audio
-        run: |
-          npm run inventory
-          npm run build:audio
-          npm run preflight:deploy
+      - name: Check the deployment preflight
+        run: npm run preflight:deploy
 
       - name: Check built copy, navigation, coverage, and fact receipts
         env:
@@ -95,6 +83,28 @@ jobs:
         continue-on-error: true
         run: npm run audit:token-coverage
 
+  browser:
+    name: Browser tests (${{ matrix.shard }} of 3)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3]
+    defaults:
+      run:
+        working-directory: nextjs-site
+    env:
+      HIMMP_PLAYWRIGHT_CHANNEL: chromium
+      PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/.playwright-browsers
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: ./.github/actions/build-site
+
       - name: Cache Playwright browsers
         uses: actions/cache@v6
         with:
@@ -104,8 +114,32 @@ jobs:
       - name: Install Chromium, WebKit, and operating-system dependencies
         run: npx --no-install playwright install --with-deps --no-shell chromium webkit
 
-      - name: Run the full Playwright suite against the production export
-        run: npx --no-install playwright test --workers=2
+      - name: Run this third of the Playwright suite against the production export
+        run: npx --no-install playwright test --workers=2 --shard=${{ matrix.shard }}/3
+
+      - name: Upload QA failure evidence
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: himmp-browser-failure-${{ matrix.shard }}-${{ github.run_attempt }}
+          path: nextjs-site/test-results/
+          if-no-files-found: ignore
+          retention-days: 7
+
+  site-audit:
+    name: Rendered site audit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: nextjs-site
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: ./.github/actions/build-site
 
       - name: Run the vendored site audit
         # CI2 in docs/reviews/2026-12-22-ci/visual-ledger.md.
@@ -146,9 +180,8 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@v7
         with:
-          name: himmp-qa-failure-${{ github.run_attempt }}
+          name: himmp-audit-failure-${{ github.run_attempt }}
           path: |
-            nextjs-site/test-results/
             ${{ runner.temp }}/himmp-audit-server.log
             ${{ runner.temp }}/site-audit.json
           if-no-files-found: ignore

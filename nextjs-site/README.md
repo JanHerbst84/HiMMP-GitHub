@@ -58,11 +58,13 @@ checks the exported sitemap after `npm run build`.
 GitHub Actions runs on pull requests and on pushes to `main`, using Node
 24.24.0 and a clean `npm ci` install. The proposed required checks are:
 
-- **Static export and browser QA** builds the production static export with the
-  45 MP3s tracked in Git. It runs the deployment preflight locally on the
+- **Static export, parity, and audits** builds the production static export with
+  the 45 MP3s tracked in Git. It runs the deployment preflight locally on the
   runner, all five export parity gates, contrast, JSON-LD, inline-style checks,
-  the production dependency audit, and the full Playwright suite with
-  Playwright-managed Chromium.
+  the copy audit, and the production dependency audit.
+- **Browser tests (1 to 3 of 3)** each run a third of the full Playwright suite
+  with Playwright-managed Chromium and WebKit. All three must pass.
+- **Rendered site audit** runs the vendored standalone audit in the runner's Chrome.
 - **Vendor, visual ledger, and PHP hardening** checks the vendored tools
   offline, validates the review ledger against the PR base or previous
   `main` commit, and runs the sitemap, audit-equivalence, and PHP hardening
@@ -71,6 +73,8 @@ GitHub Actions runs on pull requests and on pushes to `main`, using Node
 The [CI audit ledger](../docs/reviews/2026-12-22-ci/visual-ledger.md) explains the
 advisory token-coverage and standalone site-audit findings. The Playwright
 layout regression checks and standalone audit tool errors remain blocking.
+The jobs run side by side, and each builds the export itself through
+`.github/actions/build-site` because the build takes only seconds.
 The workflow has read-only repository permissions.
 Deployments are manual. Dependabot checks npm and GitHub Actions weekly
 and groups minor and patch updates by ecosystem.
