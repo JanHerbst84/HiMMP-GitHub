@@ -6,6 +6,7 @@ const { hostname, port } = new URL(baseURL);
 
 export default defineConfig({
   testDir: "./tests",
+  fullyParallel: true, // CI splits single tests, not whole files, across its browser jobs.
   reporter: "list",
   use: {
     baseURL,
