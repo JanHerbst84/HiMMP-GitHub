@@ -3040,6 +3040,45 @@ html .glossary dd {
   margin: 0 0 .75rem 0;
 }
 
+nav.glossary-letters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-block: var(--space-4);
+}
+
+.glossary-letters a {
+  display: inline-grid;
+  place-items: center;
+  min-inline-size: 32px;
+  min-block-size: 32px;
+  border: 1px solid var(--color-fg-muted);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-fg);
+  text-decoration: none;
+}
+
+.glossary-letters a:hover {
+  text-decoration: underline;
+}
+
+.glossary-letters a:focus-visible {
+  outline: 2px solid var(--color-fg);
+  outline-offset: 2px;
+}
+
+dl.glossary dt[id] {
+  scroll-margin-top: calc(var(--site-header-height) + var(--space-3));
+}
+
+@media (width < 700px) {
+  .glossary-letters a {
+    min-inline-size: 44px;
+    min-block-size: 44px;
+  }
+}
+
 /* Portrait callout (inline chapter bio photo) */
 html .portrait {
   max-width: 220px;
@@ -3216,7 +3255,7 @@ html .mix-comparison-embed .mix-button {
 }
 
 html .mix-comparison-embed .mix-button:hover,
-html .mix-comparison-embed .mix-button:focus-visible {
+html .mix-comparison-player[data-mix-comparison-embed] .mix-button:focus-visible {
   background-color: var(--color-bone);
   border-color: var(--color-mint-hairline);
 }
@@ -4855,6 +4894,391 @@ html .section-grid.output-grid {
 
 @media (max-width: 599px) {
   html .section-grid.output-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Guide listening examples and whole-song controls */
+.listening-example {
+  margin-block: var(--space-6);
+  padding: var(--space-4);
+  border: 1px solid var(--color-rule);
+  border-inline-start: var(--space-1) solid var(--color-mint);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-fg);
+  overflow-wrap: anywhere;
+}
+
+.listening-example fieldset {
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.listening-example legend {
+  padding: 0;
+  font-weight: 600;
+}
+
+.guide-audio-buttons,
+.listening-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.listening-example .guide-audio-buttons + .guide-audio-buttons,
+.mix-song-controls,
+.mix-song-controls .guide-audio-buttons + button,
+.listening-blind,
+.listening-blind fieldset + fieldset {
+  margin-block-start: var(--space-3);
+}
+
+.listening-example button,
+.mix-song-controls button {
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  max-inline-size: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-fg-muted);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-fg);
+  font: inherit;
+  font-size: var(--type-sm);
+  cursor: pointer;
+}
+
+.listening-example :is(button[aria-pressed="true"], button[aria-checked="true"]),
+.mix-song-controls :is(button[aria-pressed="true"], button[aria-checked="true"]) {
+  background: var(--color-mint);
+  border-color: var(--color-mint);
+  color: var(--color-graphite);
+}
+
+.listening-example .listening-play {
+  min-inline-size: 5rem;
+  background: var(--color-mint);
+  border-color: var(--color-mint);
+  color: var(--color-graphite);
+}
+
+.listening-example button:disabled,
+.mix-song-controls button:disabled {
+  cursor: default;
+  opacity: 0.65;
+}
+
+.listening-example :is(button, input, summary):focus-visible,
+.mix-song-controls button:focus-visible,
+.listening-options label:has(input:focus-visible) {
+  outline: 2px solid var(--color-fg);
+  outline-offset: 2px;
+}
+
+.listening-options label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  padding-inline: var(--space-2);
+  overflow-wrap: normal;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.listening-options input {
+  flex: none;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  min-block-size: 0;
+  margin: 0;
+  padding: 0;
+  accent-color: var(--color-mint);
+}
+
+.listening-example .listening-status {
+  min-block-size: 1lh;
+  margin: var(--space-2) 0 0;
+  font-size: var(--type-sm);
+}
+
+.listening-example .listening-note {
+  margin-block-end: var(--space-2);
+  color: var(--color-fg-muted);
+  font-size: var(--type-sm);
+}
+
+.listening-example summary {
+  min-block-size: 44px;
+  align-content: center;
+  cursor: pointer;
+}
+
+.listening-plain-clip {
+  display: grid;
+  gap: var(--space-1);
+  margin-block-end: var(--space-3);
+}
+
+.listening-plain-clip audio {
+  width: 100%;
+  min-inline-size: 0;
+  color-scheme: light dark;
+}
+
+.listening-answer {
+  margin-block-start: var(--space-2);
+  border-block-start: 1px solid var(--color-rule);
+}
+
+.listening-names dt {
+  font-weight: 600;
+}
+
+html .mix-comparison-player[data-mix-comparison-embed] .enhanced-audio-status {
+  display: block;
+  min-block-size: 2lh;
+  margin-block-start: var(--space-2);
+  border-inline-start-color: var(--color-mint);
+  background: var(--color-surface);
+  color: var(--color-fg);
+  font-size: var(--type-sm);
+}
+
+html .mix-comparison-player[data-mix-comparison-embed] .enhanced-audio-status[data-state="error"] {
+  border-inline-start-color: var(--color-sulfur);
+}
+
+@media (max-width: 720px) {
+  .mix-comparison-player[data-mix-comparison-embed] .mix-button {
+    min-block-size: 44px;
+    min-inline-size: 44px;
+  }
+
+  html .mix-comparison-player[data-mix-comparison-embed] .enhanced-audio-status {
+    min-block-size: 3lh;
+  }
+}
+
+.listening-example > :is(h2, h3, h4):first-child,
+[data-page="findings"] .mix-comparison-embed > :is(h2, h3, h4):first-child {
+  margin-block-start: 0;
+}
+
+/* In the guide, mix buttons match the section buttons below them. */
+[data-page="findings"] .mix-comparison-embed .mix-button:not(.active) {
+  background-color: var(--color-surface);
+  border-color: var(--color-fg-muted);
+  color: var(--color-fg);
+}
+
+[data-page="findings"] .mix-comparison-embed .mix-button:not(.active):hover {
+  border-color: var(--color-mint);
+}
+
+/* Guide layout: one centred text column of about 65 characters per line.
+   Players, tables and soundstages may use the wider content area. */
+[data-page="findings"] #main-content :is(p, li, dd):not(:where(.chapters-grid *)) {
+  max-inline-size: 54ch;
+}
+
+.enhanced-findings-shell #main-content .chapter-content {
+  --guide-column: 33.5rem;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+.enhanced-findings-shell #main-content .chapter-content :is(p, li) {
+  line-height: 1.7;
+}
+
+.enhanced-findings-shell #main-content .chapter-content > * :is(p, li, dd) {
+  max-inline-size: var(--guide-column);
+}
+
+.enhanced-findings-shell #main-content .chapter-content > :not(.table-wrapper, .mix-comparison-embed, .soundstage-grid, .figure) {
+  max-inline-size: var(--guide-column);
+  margin-inline: auto;
+}
+
+/* Space inside a group stays smaller than the space between groups. */
+.enhanced-findings-shell #main-content .chapter-content > :is(p, ul, ol, dl):not(.endnotes) {
+  margin-block: 0 1.25rem;
+}
+
+.enhanced-findings-shell #main-content .chapter-content li + li {
+  margin-block-start: 0.5rem;
+}
+
+.enhanced-findings-shell #main-content .chapter-content > h2:not(:first-of-type) {
+  margin-block: 3.25rem 0.875rem;
+}
+
+.enhanced-findings-shell #main-content .chapter-content > h3 {
+  margin-block: 2.25rem 0.625rem;
+}
+
+.enhanced-findings-shell #main-content .chapter-content > :is(.pull-quote, .sidebar-box, .listening-example, .mix-comparison-embed, .table-wrapper, .soundstage-grid) {
+  margin-block: 2.25rem;
+}
+
+.enhanced-findings-shell #main-content .chapter-content > .sidebar-box > :is(h2, h3):first-child {
+  margin-block-start: 0;
+}
+
+.enhanced-findings-shell #main-content .chapter-content > .sidebar-box > :is(p, ul):last-child {
+  margin-block-end: 0;
+}
+
+.enhanced-findings-shell #main-content .chapter-content :is(.listening-question, .listening-answer, .sidebar-box) p {
+  margin-block-end: 1rem;
+}
+
+.enhanced-findings-shell #main-content .chapter-content table {
+  font-size: var(--type-sm);
+  line-height: 1.5;
+}
+
+.enhanced-findings-shell #main-content .chapter-content caption {
+  inline-size: min(100%, calc(100vw - 2rem));
+  padding-block-end: 0.75rem;
+  text-align: start;
+}
+
+.enhanced-findings-shell #main-content .chapter-content .sidebar-box li strong {
+  display: inline;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  letter-spacing: inherit;
+}
+
+/* A producer's words are set in the display face, with the portrait beside them. */
+[data-page="findings"] #main-content .pull-quote {
+  align-items: center;
+  padding-inline: 0;
+}
+
+[data-page="findings"] #main-content .pull-quote-photo {
+  order: -1;
+  inline-size: 84px;
+  block-size: 84px;
+  margin-block-end: 0;
+}
+
+[data-page="findings"] #main-content .pull-quote-content p {
+  font-family: var(--font-display), Georgia, "Times New Roman", serif;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+[data-page="findings"] #main-content .pull-quote footer {
+  color: var(--color-fg-muted);
+  font-size: var(--type-sm);
+}
+
+@media (width < 480px) {
+  [data-page="findings"] #main-content .pull-quote {
+    align-items: flex-start;
+  }
+
+  [data-page="findings"] #main-content .pull-quote-photo {
+    inline-size: 56px;
+    block-size: 56px;
+  }
+}
+
+@media (width < 768px) {
+  [data-page="findings"] #main-content .pull-quote {
+    flex-direction: row;
+    text-align: start;
+  }
+}
+
+[data-page="findings"] #main-content .citation-box {
+  padding-inline: 0;
+}
+
+.enhanced-findings-shell #main-content .chapter-resources {
+  margin-block: var(--spacing-lg) 0;
+  padding-block: var(--spacing-md) 0;
+}
+
+.enhanced-findings-shell #main-content .chapter-resources .container {
+  padding-inline: 0;
+}
+
+.enhanced-findings-shell #main-content .resource-buttons {
+  justify-content: flex-start;
+}
+
+[data-page="findings"] #main-content:not(.enhanced-findings-shell *) > .content-section {
+  padding-block: 2.5rem;
+}
+
+/* Guide home: the cover stands beside the introduction on wide screens. */
+@media (width >= 1000px) {
+  [data-page="findings"] .guide-cover-figure {
+    float: inline-end;
+    inline-size: min(46%, 30rem);
+  }
+
+  [data-page="findings"] .chapters-grid,
+  [data-page="findings"] .guide-cover-figure ~ h2 {
+    clear: both;
+  }
+}
+
+[data-page="findings"] .chapter-card > h3:first-child {
+  margin-block-start: 0;
+}
+
+[data-page="findings"] .author-bio {
+  max-inline-size: 48rem;
+}
+
+[data-page="findings"] .guide-cover-figure {
+  margin-block-start: 1rem;
+}
+
+[data-page="findings"] .guide-audio-callout {
+  text-align: center;
+}
+
+[data-page="findings"] .guide-audio-callout p {
+  margin-inline: auto;
+}
+
+.soundstage-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.soundstage-name {
+  margin-block-end: var(--space-1);
+  color: var(--color-fg-muted);
+  font-size: var(--type-sm);
+  font-weight: 600;
+}
+
+.soundstage picture,
+.soundstage img {
+  display: block;
+  inline-size: 100%;
+}
+
+.soundstage img {
+  block-size: auto;
+}
+
+@media (width < 700px) {
+  .soundstage-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }

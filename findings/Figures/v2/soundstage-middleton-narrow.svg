@@ -1,0 +1,64 @@
+<svg width="350" height="592" role="img" aria-labelledby="figure-name" viewBox="0 0 350 592" xmlns="http://www.w3.org/2000/svg" data-production-profile="custom">
+  <title id="figure-name">Soundstage of the Middleton mix</title>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#111111"/></marker></defs>
+  <rect width="350" height="592" fill="#f6f3ec"/>
+  <polygon points="46,35 304,35 335,490 15,490" fill="#ffffff" stroke="#666666" stroke-width="1.4"/>
+  <text x="175.0" y="25" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">back</text>
+  <text x="22" y="513" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">left</text>
+  <text x="175.0" y="513" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">front</text>
+  <text x="328" y="513" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">right</text>
+  <line x1="74.87" y1="113.547" x2="160.279" y2="113.547" stroke="#666666" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="180.279" y1="113.547" x2="265.842" y2="113.547" stroke="#666666" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="74.87" y1="110.547" x2="74.87" y2="116.547" stroke="#666666" stroke-width="1"/>
+  <line x1="265.842" y1="110.547" x2="265.842" y2="116.547" stroke="#666666" stroke-width="1"/>
+  <polygon points="87.038,174.449 90.642,174.449 92.24,177.407 90.642,180.365 87.038,180.365 85.44,177.407" fill="#e0e0e0" stroke="#111111" stroke-width="0.9"/>
+  <text x="132.771" y="181.887" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Synth pad</text>
+  <polygon points="249.072,174.449 252.676,174.449 254.274,177.407 252.676,180.365 249.072,180.365 247.474,177.407" fill="#e0e0e0" stroke="#111111" stroke-width="0.9"/>
+  <text x="206.943" y="181.887" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Synth pad</text>
+  <line x1="170.279" y1="117.107" x2="170.279" y2="124.107" stroke="#666666" stroke-width="1"/>
+  <circle cx="170.279" cy="113.707" r="3.4" fill="#257de0" stroke="#111111" stroke-width="0.9"/>
+  <text x="170.279" y="138.087" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Cymbals</text>
+  <text x="170.279" y="154.087" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">(overheads)</text>
+  <circle cx="113.019" cy="292.674" r="3.4" fill="#257de0" stroke="#111111" stroke-width="0.9"/>
+  <text x="83.892" y="297.154" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Toms</text>
+  <line x1="151.167" y1="289.274" x2="151.167" y2="282.274" stroke="#666666" stroke-width="1"/>
+  <circle cx="151.167" cy="292.674" r="3.4" fill="#257de0" stroke="#111111" stroke-width="0.9"/>
+  <text x="151.167" y="277.254" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Toms</text>
+  <line x1="191.66799999999998" y1="289.72951362713286" x2="195.16799999999998" y2="283.6673358006418" stroke="#666666" stroke-width="1"/>
+  <circle cx="189.968" cy="292.674" r="3.4" fill="#257de0" stroke="#111111" stroke-width="0.9"/>
+  <text x="200.73" y="278.513" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Toms</text>
+  <circle cx="222.282" cy="291.716" r="3.4" fill="#257de0" stroke="#111111" stroke-width="0.9"/>
+  <text x="251.409" y="296.196" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Toms</text>
+  <line x1="175.844" y1="329.505" x2="175.844" y2="322.505" stroke="#666666" stroke-width="1"/>
+  <rect x="172.444" y="329.505" width="6.8" height="6.8" rx="0" fill="#333333" stroke="#111111" stroke-width="0.9"/>
+  <text x="175.844" y="317.485" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Bass</text>
+  <circle cx="175.461" cy="384.153" r="3.4" fill="#257de0" stroke="#111111" stroke-width="0.9"/>
+  <text x="149.838" y="388.633" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Kick</text>
+  <line x1="178.86548637286708" y1="357.75399999999996" x2="191.85586742963366" y2="365.25399999999996" stroke="#666666" stroke-width="1"/>
+  <circle cx="175.921" cy="356.054" r="3.4" fill="#257de0" stroke="#111111" stroke-width="0.9"/>
+  <text x="209.176" y="379.734" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Snare</text>
+  <polygon points="175.461,420.984 178.861,427.274 172.061,427.274" fill="#00a884" stroke="#111111" stroke-width="0.9"/>
+  <text x="225.228" y="428.864" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Lead vocals</text>
+  <polygon points="134.511,327.27 137.911,333.56 131.111,333.56" fill="#00a884" stroke="#111111" stroke-width="0.9"/>
+  <text x="82.81" y="327.15" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Harmonising</text>
+  <text x="82.81" y="343.15" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">vocals</text>
+  <polygon points="216.948,328.547 220.348,334.837 213.548,334.837" fill="#00a884" stroke="#111111" stroke-width="0.9"/>
+  <text x="268.649" y="328.427" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Harmonising</text>
+  <text x="268.649" y="344.427" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">vocals</text>
+  <polygon points="75.945,365.746 79.345,369.146 75.945,372.546 72.545,369.146" fill="#f47230" stroke="#111111" stroke-width="0.9"/>
+  <text x="107.411" y="373.626" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Guitar</text>
+  <line x1="273.211" y1="372.226" x2="273.211" y2="379.226" stroke="#666666" stroke-width="1"/>
+  <polygon points="273.211,365.426 276.611,368.826 273.211,372.226 269.811,368.826" fill="#f47230" stroke="#111111" stroke-width="0.9"/>
+  <text x="273.211" y="393.206" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Guitar</text>
+  <line x1="18" y1="533" x2="332" y2="533" stroke="#e0e0e0" stroke-width="1"/>
+  <circle cx="36" cy="552" r="3.4" fill="#257de0" stroke="#111111" stroke-width="0.9"/>
+  <text x="46.4" y="557" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Drums</text>
+  <rect x="133.6" y="548.6" width="6.8" height="6.8" rx="0" fill="#333333" stroke="#111111" stroke-width="0.9"/>
+  <text x="147.4" y="557" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Bass</text>
+  <polygon points="237.0,548.6 240.4,552.0 237.0,555.4 233.6,552.0" fill="#f47230" stroke="#111111" stroke-width="0.9"/>
+  <text x="247.4" y="557" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Guitars</text>
+  <polygon points="36.0,571.6 39.4,577.89 32.6,577.89" fill="#00a884" stroke="#111111" stroke-width="0.9"/>
+  <text x="46.4" y="580" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Voices</text>
+  <polygon points="135.198,572.042 138.802,572.042 140.4,575.0 138.802,577.958 135.198,577.958 133.6,575.0" fill="#e0e0e0" stroke="#111111" stroke-width="0.9"/>
+  <text x="147.4" y="580" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="normal" fill="#111111">Synths</text>
+</svg>

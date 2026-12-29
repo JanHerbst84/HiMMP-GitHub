@@ -1,0 +1,57 @@
+<svg width="350" height="1196" role="img" aria-labelledby="figure-name" viewBox="0 0 350 1196" xmlns="http://www.w3.org/2000/svg" data-production-profile="custom">
+  <title id="figure-name">Sonic, cultural and emotional dimensions of heaviness</title>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#111111"/></marker></defs>
+  <rect width="350" height="1196" fill="#f6f3ec"/>
+  <line x1="25" y1="51" x2="25" y2="837" stroke="#666666" stroke-width="1.4"/>
+  <line x1="25" y1="99" x2="38" y2="99" stroke="#666666" stroke-width="1.4"/>
+  <line x1="25" y1="468" x2="38" y2="468" stroke="#666666" stroke-width="1.4"/>
+  <line x1="25" y1="837" x2="38" y2="837" stroke="#666666" stroke-width="1.4"/>
+  <rect x="16" y="17" width="122" height="34" rx="5" fill="#111111"/>
+  <text x="77.0" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#ffffff">Heaviness</text>
+  <rect x="38" y="77" width="296" height="354" rx="7" fill="#ffffff" stroke="#e0e0e0" stroke-width="1.2"/>
+  <text x="52" y="105" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#111111">Sonic</text>
+  <line x1="52" y1="114" x2="320" y2="114" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="52" y="136" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Dynamic control</text>
+  <text x="52" y="154" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(compression and loudness)</text>
+  <text x="52" y="182" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Transient definition</text>
+  <text x="52" y="200" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(attack clarity)</text>
+  <text x="52" y="228" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Distortion density</text>
+  <text x="52" y="246" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(harmonics and saturation)</text>
+  <text x="52" y="274" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Tonal balance</text>
+  <text x="52" y="292" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(frequency distribution)</text>
+  <text x="52" y="320" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Low-frequency impact</text>
+  <text x="52" y="338" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(20 to 100 Hz physical sensation)</text>
+  <text x="52" y="366" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Spatial dimensions</text>
+  <text x="52" y="384" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(width, depth, immersion)</text>
+  <rect x="38" y="446" width="296" height="354" rx="7" fill="#ffffff" stroke="#e0e0e0" stroke-width="1.2"/>
+  <text x="52" y="474" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#111111">Cultural</text>
+  <line x1="52" y1="483" x2="320" y2="483" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="52" y="505" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Genre expectations</text>
+  <text x="52" y="523" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(subgenre-specific qualities)</text>
+  <text x="52" y="551" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Historical context</text>
+  <text x="52" y="569" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(evolution of “heavy” sound)</text>
+  <text x="52" y="597" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Technological innovation</text>
+  <text x="52" y="615" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(new sounds/techniques)</text>
+  <text x="52" y="643" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Performance virtuosity</text>
+  <text x="52" y="661" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(technical impressiveness)</text>
+  <text x="52" y="689" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Tribal recognition</text>
+  <text x="52" y="707" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(insider acknowledgement</text>
+  <text x="52" y="725" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">of heaviness)</text>
+  <text x="52" y="745" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Compositional traditions</text>
+  <text x="52" y="763" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(breakdown structures, etc.)</text>
+  <rect x="38" y="815" width="296" height="354" rx="7" fill="#ffffff" stroke="#e0e0e0" stroke-width="1.2"/>
+  <text x="52" y="843" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" fill="#111111">Emotional</text>
+  <line x1="52" y1="852" x2="320" y2="852" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="52" y="874" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Aggression/intensity</text>
+  <text x="52" y="892" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(confrontational quality)</text>
+  <text x="52" y="920" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Dread/darkness</text>
+  <text x="52" y="938" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(psychological weight)</text>
+  <text x="52" y="966" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Tension/release</text>
+  <text x="52" y="984" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(compositional contrast)</text>
+  <text x="52" y="1012" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Catharsis</text>
+  <text x="52" y="1030" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(emotional release)</text>
+  <text x="52" y="1058" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Surprise/novelty</text>
+  <text x="52" y="1076" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(unexpected elements)</text>
+  <text x="52" y="1104" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#111111">Power/dominance</text>
+  <text x="52" y="1122" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" fill="#333333">(overwhelming sensation)</text>
+</svg>

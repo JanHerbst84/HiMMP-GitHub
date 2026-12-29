@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { fillGuideMarkers, readGuideVersion } from './check-guide-version.mjs';
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(scriptDir, '../..');
@@ -9,7 +10,12 @@ const source = readFileSync(path.join(repoRoot, 'findings.html'), 'utf8');
 const mainMatch = source.match(/<main\b[^>]*id="main-content"[^>]*>([\s\S]*?)<\/main>/i);
 if (!mainMatch) throw new Error('no main found');
 
-let body = mainMatch[1];
+const guide = readGuideVersion();
+const body = fillGuideMarkers(mainMatch[1], guide);
+
+// The hero text comes from findings.html; only the hero's frame is fixed below.
+const heroText = body.match(/<p class="hero-text">([\s\S]*?)<\/p>/i);
+if (!heroText) throw new Error('no hero text found');
 
 const heroOpenRe = /<section class="hero"[^>]*>/i;
 const heroOpen = body.match(heroOpenRe);
@@ -55,6 +61,8 @@ function cssToJsxStyle(decl) {
 }
 
 let jsx = afterHero
+  .replace('<div class="figure" style="margin-top: 1rem;">', '<div class="figure guide-cover-figure">')
+  .replace('<div class="container" style="text-align: center;">', '<div class="container guide-audio-callout">')
   .replace(/\bclass=/g, 'className=')
   .replace(/\bfor=/g, 'htmlFor=')
   .replace(/<br>/gi, '<br />')
@@ -114,7 +122,7 @@ export function FindingsIndexPage() {
         <div className="container">
           <div className="hero-content">
             <h1 className="hero-title">Heaviness in Metal Music Production: A Practical Guide</h1>
-            <p className="hero-text"><strong><em>Primarily written for metal producers, mix engineers, and advanced home recordists working in heavy music.</em></strong><br />This is where our research becomes your practical toolkit. Drawing on the 'Heaviness in Metal Music Production' (HiMMP) project, it distils our findings into an applied guide for contemporary metal production. You can read it on its own or alongside the project’s full dataset, videos, and publications at <a href="https://www.himmp.net">www.himmp.net</a>. Go hands-on with the core philosophies and technical analyses from our study; audio examples are provided throughout.</p>
+            <p className="hero-text">${heroText[1].trim()}</p>
           </div>
         </div>
       </section>
@@ -124,5 +132,14 @@ ${jsx.trimEnd()}
 }
 `;
 
-writeFileSync(path.join(repoRoot, 'nextjs-site/src/site/components/pages/FindingsIndexPage.tsx'), out);
-console.log('wrote FindingsIndexPage.tsx (' + out.split('\n').length + ' lines)');
+const target = path.join(repoRoot, 'nextjs-site/src/site/components/pages/FindingsIndexPage.tsx');
+if (process.argv.includes('--check')) {
+  if (readFileSync(target, 'utf8') !== out) {
+    console.error('FindingsIndexPage.tsx differs from the generator output. Change findings.html, then run this script.');
+    process.exit(1);
+  }
+  console.log('FindingsIndexPage.tsx matches findings.html.');
+} else {
+  writeFileSync(target, out);
+  console.log('wrote FindingsIndexPage.tsx (' + out.split('\n').length + ' lines)');
+}

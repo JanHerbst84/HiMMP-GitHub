@@ -1,0 +1,70 @@
+{
+ "source": "Discogs API, read 28 December 2026",
+ "rule": "earliest dated production or technical credit; performer credits do not count",
+ "credits": [
+  {
+   "name": "Andrew Scheps",
+   "year": 1987,
+   "release": "KRU, One",
+   "role": "Engineer",
+   "discogs_release": 12913020,
+   "note": ""
+  },
+  {
+   "name": "Fredrik Nordström",
+   "year": 1992,
+   "release": "Plain Good, Plain Good",
+   "role": "Producer",
+   "discogs_release": 17682373,
+   "note": ""
+  },
+  {
+   "name": "Mike Exeter",
+   "year": 1994,
+   "release": "Sahotas, The Right Time (UK)",
+   "role": "Recorded By [Backing Vocals]",
+   "discogs_release": 7391669,
+   "note": "Release 22353868 (1993, Rochester, New York) also names a Mike Exeter as engineer. Left out as a probable namesake."
+  },
+  {
+   "name": "Jens Bogren",
+   "year": 2000,
+   "release": "Boogie Blues Jazz Band, Boogie Blues Jazz Band med Margot Smulders",
+   "role": "Mixed By",
+   "discogs_release": 36876550,
+   "note": ""
+  },
+  {
+   "name": "Dave Otero",
+   "year": 2001,
+   "release": "Serberus, Our Dying Grace",
+   "role": "Engineer, Producer",
+   "discogs_release": 1759060,
+   "note": "Listed in 1999 as guitarist and vocalist (release 1793715)."
+  },
+  {
+   "name": "Josh Middleton",
+   "year": 2006,
+   "release": "Sylosis, Casting Shadows",
+   "role": "Producer, Mixed By",
+   "discogs_release": 3863817,
+   "note": ""
+  },
+  {
+   "name": "Adam Getgood",
+   "year": 2011,
+   "release": "Periphery, Icarus EP",
+   "role": "Mixed By, Mastered By",
+   "discogs_release": null,
+   "note": "Discogs master 333342. Listed in 2010 as guest guitarist (master 331786)."
+  },
+  {
+   "name": "Buster Odeholm",
+   "year": 2013,
+   "release": "Humanity's Last Breath, Humanity's Last Breath",
+   "role": "Producer, Mixed By",
+   "discogs_release": null,
+   "note": "Discogs master 865990."
+  }
+ ]
+}

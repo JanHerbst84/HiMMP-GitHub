@@ -1,3 +1,4 @@
+import guideVersion from "./guide-version.json";
 import type { LegacyScript } from "@/src/site/legacy-content";
 import { reuseVideos, userVideos } from "@/src/site/components/pages/VideosPage";
 
@@ -20,7 +21,7 @@ type JsonObject = { [key: string]: Json };
 
 const SITE = "https://himmp.net";
 const GUIDE_BOOK_ID = `${SITE}/findings.html#practical-guide`;
-const GUIDE_TITLE = "Heaviness in Metal Music Production: A Practical Guide";
+
 
 function isObject(value: Json | undefined): value is JsonObject {
   return typeof value === "object" && value !== null && !Array.isArray(value);
@@ -359,18 +360,43 @@ function patchPublications(block: JsonObject): JsonObject {
   return { ...block, itemListElement: [...items, ...additions] };
 }
 
+function applyGuideVersion(node: JsonObject): JsonObject {
+  node.version = guideVersion.version;
+  if (guideVersion.date) node.dateModified = guideVersion.date;
+  else delete node.dateModified;
+  return node;
+}
+
 function patchFindingsIndex(block: JsonObject): JsonObject {
   const patched = JSON.parse(JSON.stringify(block)) as JsonObject;
   for (const node of findAll(patched, (candidate) => candidate["@type"] === "CollectionPage")) {
-    node.name = GUIDE_TITLE;
-    node.headline = GUIDE_TITLE;
+    node.name = guideVersion.title;
+    node.headline = guideVersion.title;
+    applyGuideVersion(node);
+  }
+  for (const book of findAll(patched, (candidate) => candidate["@id"] === GUIDE_BOOK_ID)) {
+    applyGuideVersion(book);
+    book.name = guideVersion.title;
+    const people = Array.isArray(book.author) ? book.author.filter(isObject) : [];
+    book.author = guideVersion.authors.map((name) => people.find((person) => person.name === name)
+      ?? { "@type": "Person", name });
+    if (guideVersion.date) book.datePublished = guideVersion.date;
+    else delete book.datePublished;
+    const guideDoi = guideVersion.doi ?? guideVersion.conceptDoi;
+    if (guideDoi) {
+      book.identifier = doi(guideDoi);
+      if (Array.isArray(book.sameAs)) {
+        book.sameAs = book.sameAs.map((entry) => typeof entry === "string" && entry.startsWith("https://doi.org/")
+          ? `https://doi.org/${guideDoi}` : entry);
+      }
+    }
   }
   return patched;
 }
 
 function patchChapter(block: JsonObject): JsonObject {
   if (block["@type"] !== "TechArticle") return block;
-  return { ...block, isPartOf: { "@id": GUIDE_BOOK_ID } };
+  return applyGuideVersion({ ...block, isPartOf: { "@id": GUIDE_BOOK_ID } });
 }
 
 function patchVideos(block: JsonObject): JsonObject {
@@ -399,6 +425,7 @@ function patchVideos(block: JsonObject): JsonObject {
 const pagePatches: Record<string, (block: JsonObject) => JsonObject> = {
   "publications.html": patchPublications,
   "findings.html": patchFindingsIndex,
+  "findings/glossary.html": (block) => block["@type"] === "WebPage" ? applyGuideVersion(block) : block,
   "videos.html": patchVideos
 };
 

@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "padSeconds": 0.1,
+  "examples": {
+    "ch01-place": {
+      "mode": "parallel",
+      "loudness": "matched",
+      "bars": [
+        5,
+        17
+      ],
+      "songStart": 6.606125,
+      "durationSeconds": 14.4,
+      "versions": [
+        {
+          "id": "exeter",
+          "label": "Mike Exeter",
+          "clips": {
+            "default": "assets/audio/examples/ch01-place/exeter.mp3"
+          }
+        },
+        {
+          "id": "odeholm",
+          "label": "Buster Odeholm",
+          "clips": {
+            "default": "assets/audio/examples/ch01-place/odeholm.mp3"
+          }
+        }
+      ]
+    },
+    "ch04-space": {
+      "mode": "sections",
+      "loudness": "balance",
+      "bars": [
+        29,
+        37
+      ],
+      "songStart": 35.406125,
+      "versions": [
+        {
+          "id": "blast",
+          "label": "Blast beat",
+          "clips": {
+            "default": "assets/audio/examples/ch04-space/blast.mp3"
+          },
+          "durationSeconds": 4.8,
+          "songStart": 35.406125
+        },
+        {
+          "id": "halftime",
+          "label": "Half time",
+          "clips": {
+            "default": "assets/audio/examples/ch04-space/halftime.mp3"
+          },
+          "durationSeconds": 4.8,
+          "songStart": 40.206125
+        }
+      ]
+    },
+    "ch05-drums": {
+      "mode": "parallel",
+      "loudness": "matched",
+      "bars": [
+        45,
+        53
+      ],
+      "songStart": 54.606125,
+      "durationSeconds": 9.6,
+      "versions": [
+        {
+          "id": "nordstrom",
+          "label": "Fredrik Nordström",
+          "clips": {
+            "default": "assets/audio/examples/ch05-drums/nordstrom.mp3"
+          }
+        },
+        {
+          "id": "middleton",
+          "label": "Josh Middleton",
+          "clips": {
+            "default": "assets/audio/examples/ch05-drums/middleton.mp3"
+          }
+        }
+      ]
+    },
+    "ch06-loudness": {
+      "mode": "parallel",
+      "loudness": "playback",
+      "bars": [
+        37,
+        45
+      ],
+      "songStart": 45.006125,
+      "durationSeconds": 9.6,
+      "versions": [
+        {
+          "id": "quiet",
+          "label": "Quieter",
+          "clips": {
+            "default": "assets/audio/examples/ch06-loudness/quiet.mp3"
+          }
+        },
+        {
+          "id": "loud",
+          "label": "Louder",
+          "clips": {
+            "default": "assets/audio/examples/ch06-loudness/loud.mp3"
+          }
+        }
+      ]
+    },
+    "ch07-lowend": {
+      "mode": "parallel",
+      "loudness": "balance",
+      "bars": [
+        5,
+        13
+      ],
+      "songStart": 6.606125,
+      "durationSeconds": 9.6,
+      "versions": [
+        {
+          "id": "getgood",
+          "label": "Adam ‘Nolly’ Getgood",
+          "clips": {
+            "together": "assets/audio/examples/ch07-lowend/getgood-together.mp3",
+            "bass": "assets/audio/examples/ch07-lowend/getgood-bass.mp3",
+            "guitars": "assets/audio/examples/ch07-lowend/getgood-guitars.mp3"
+          }
+        },
+        {
+          "id": "exeter",
+          "label": "Mike Exeter",
+          "clips": {
+            "together": "assets/audio/examples/ch07-lowend/exeter-together.mp3",
+            "bass": "assets/audio/examples/ch07-lowend/exeter-bass.mp3",
+            "guitars": "assets/audio/examples/ch07-lowend/exeter-guitars.mp3"
+          }
+        }
+      ],
+      "layers": [
+        {
+          "id": "together",
+          "label": "Bass and guitars"
+        },
+        {
+          "id": "bass",
+          "label": "Bass"
+        },
+        {
+          "id": "guitars",
+          "label": "Guitars"
+        }
+      ]
+    },
+    "ch08-toms": {
+      "mode": "parallel",
+      "loudness": "matched",
+      "bars": [
+        53,
+        65
+      ],
+      "songStart": 64.206125,
+      "durationSeconds": 14.4,
+      "versions": [
+        {
+          "id": "getgood",
+          "label": "Adam ‘Nolly’ Getgood",
+          "clips": {
+            "default": "assets/audio/examples/ch08-toms/getgood.mp3"
+          }
+        },
+        {
+          "id": "exeter",
+          "label": "Mike Exeter",
+          "clips": {
+            "default": "assets/audio/examples/ch08-toms/exeter.mp3"
+          }
+        }
+      ]
+    },
+    "ch09-palm": {
+      "mode": "parallel",
+      "loudness": "matched",
+      "bars": [
+        45,
+        53
+      ],
+      "songStart": 54.606125,
+      "durationSeconds": 9.6,
+      "versions": [
+        {
+          "id": "middleton",
+          "label": "Josh Middleton",
+          "clips": {
+            "guitars": "assets/audio/examples/ch09-palm/middleton-guitars.mp3",
+            "mix": "assets/audio/examples/ch09-palm/middleton-mix.mp3"
+          }
+        },
+        {
+          "id": "otero",
+          "label": "Dave Otero",
+          "clips": {
+            "guitars": "assets/audio/examples/ch09-palm/otero-guitars.mp3",
+            "mix": "assets/audio/examples/ch09-palm/otero-mix.mp3"
+          }
+        }
+      ],
+      "layers": [
+        {
+          "id": "guitars",
+          "label": "Guitars"
+        },
+        {
+          "id": "mix",
+          "label": "All stems together"
+        }
+      ]
+    },
+    "ch09-bass": {
+      "mode": "parallel",
+      "loudness": "balance",
+      "bars": [
+        5,
+        13
+      ],
+      "songStart": 6.606125,
+      "durationSeconds": 9.6,
+      "versions": [
+        {
+          "id": "exeter",
+          "label": "Mike Exeter",
+          "clips": {
+            "bass": "assets/audio/examples/ch09-bass/exeter-bass.mp3",
+            "mix": "assets/audio/examples/ch09-bass/exeter-mix.mp3"
+          }
+        },
+        {
+          "id": "odeholm",
+          "label": "Buster Odeholm",
+          "clips": {
+            "bass": "assets/audio/examples/ch09-bass/odeholm-bass.mp3",
+            "mix": "assets/audio/examples/ch09-bass/odeholm-mix.mp3"
+          }
+        }
+      ],
+      "layers": [
+        {
+          "id": "bass",
+          "label": "Bass"
+        },
+        {
+          "id": "mix",
+          "label": "All stems together"
+        }
+      ]
+    },
+    "ch10-depth": {
+      "mode": "parallel",
+      "loudness": "matched",
+      "bars": [
+        37,
+        49
+      ],
+      "songStart": 45.006125,
+      "durationSeconds": 14.4,
+      "versions": [
+        {
+          "id": "scheps",
+          "label": "Andrew Scheps",
+          "clips": {
+            "stereo": "assets/audio/examples/ch10-depth/scheps-stereo.mp3",
+            "mono": "assets/audio/examples/ch10-depth/scheps-mono.mp3"
+          }
+        },
+        {
+          "id": "odeholm",
+          "label": "Buster Odeholm",
+          "clips": {
+            "stereo": "assets/audio/examples/ch10-depth/odeholm-stereo.mp3",
+            "mono": "assets/audio/examples/ch10-depth/odeholm-mono.mp3"
+          }
+        }
+      ],
+      "layers": [
+        {
+          "id": "stereo",
+          "label": "Stereo"
+        },
+        {
+          "id": "mono",
+          "label": "Mono"
+        }
+      ]
+    },
+    "ch10-orchestra": {
+      "mode": "parallel",
+      "loudness": "matched",
+      "bars": [
+        145,
+        161
+      ],
+      "songStart": 171.406125,
+      "durationSeconds": 16.0,
+      "versions": [
+        {
+          "id": "bogren",
+          "label": "Jens Bogren",
+          "clips": {
+            "default": "assets/audio/examples/ch10-orchestra/bogren.mp3"
+          }
+        },
+        {
+          "id": "nordstrom",
+          "label": "Fredrik Nordström",
+          "clips": {
+            "default": "assets/audio/examples/ch10-orchestra/nordstrom.mp3"
+          }
+        }
+      ]
+    },
+    "ch11-blind": {
+      "mode": "blind",
+      "loudness": "matched",
+      "bars": [
+        81,
+        93
+      ],
+      "songStart": 97.806125,
+      "durationSeconds": 14.4,
+      "versions": [
+        {
+          "id": "a",
+          "label": "Mix A",
+          "clips": {
+            "default": "assets/audio/examples/ch11-blind/a.mp3"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Mix B",
+          "clips": {
+            "default": "assets/audio/examples/ch11-blind/b.mp3"
+          }
+        },
+        {
+          "id": "c",
+          "label": "Mix C",
+          "clips": {
+            "default": "assets/audio/examples/ch11-blind/c.mp3"
+          }
+        }
+      ],
+      "reveal": {
+        "a": "Adam ‘Nolly’ Getgood",
+        "b": "Andrew Scheps",
+        "c": "Jens Bogren"
+      }
+    }
+  }
+}

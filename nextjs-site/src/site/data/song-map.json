@@ -1,0 +1,548 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "verse-1",
+      "label": "Verse 1",
+      "start": 4.8,
+      "end": 24.0
+    },
+    {
+      "id": "pre-chorus-1",
+      "label": "Pre-chorus 1",
+      "start": 33.6,
+      "end": 43.2
+    },
+    {
+      "id": "chorus-1",
+      "label": "Chorus 1",
+      "start": 43.2,
+      "end": 62.4
+    },
+    {
+      "id": "post-chorus",
+      "label": "Post-chorus",
+      "start": 62.4,
+      "end": 76.8
+    },
+    {
+      "id": "verse-2",
+      "label": "Verse 2",
+      "start": 76.8,
+      "end": 96.0
+    },
+    {
+      "id": "pre-chorus-2",
+      "label": "Pre-chorus 2",
+      "start": 105.6,
+      "end": 115.2
+    },
+    {
+      "id": "chorus-2",
+      "label": "Chorus 2",
+      "start": 115.2,
+      "end": 144.0
+    },
+    {
+      "id": "piano-link",
+      "label": "Piano link",
+      "start": 144.0,
+      "end": 153.6
+    },
+    {
+      "id": "breakdown",
+      "label": "Breakdown",
+      "start": 153.6,
+      "end": 231.6
+    },
+    {
+      "id": "last-chorus",
+      "label": "Last chorus",
+      "start": 241.2,
+      "end": 279.6
+    },
+    {
+      "id": "outro",
+      "label": "Outro",
+      "start": 279.6,
+      "end": 289.2
+    }
+  ],
+  "files": {
+    "assets/audio/stems/drums/himmp.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.755
+        }
+      ],
+      "alignmentResidualMs": 0.25
+    },
+    "assets/audio/stems/bass/himmp.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 0.183875
+        }
+      ],
+      "alignmentResidualMs": 0.25
+    },
+    "assets/audio/stems/guitars/himmp.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 282.8365,
+          "fileStart": 0.0755
+        }
+      ],
+      "alignmentResidualMs": 0.25
+    },
+    "assets/audio/stems/vocals/himmp.mp3": {
+      "segments": [
+        {
+          "commonStart": 4.560875,
+          "commonEnd": 289.2,
+          "fileStart": 0.0
+        }
+      ],
+      "alignmentResidualMs": 0.25
+    },
+    "assets/audio/HiMMP.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.806125
+        }
+      ],
+      "alignmentResidualMs": 0.25
+    },
+    "assets/audio/stems/drums/bogren.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.754125
+        }
+      ],
+      "alignmentResidualMs": 0.375
+    },
+    "assets/audio/stems/bass/bogren.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 0.152625
+        }
+      ],
+      "alignmentResidualMs": 0.25
+    },
+    "assets/audio/stems/guitars/bogren.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 282.828375,
+          "fileStart": 0.083625
+        }
+      ],
+      "alignmentResidualMs": 0.25
+    },
+    "assets/audio/stems/vocals/bogren.mp3": {
+      "segments": [
+        {
+          "commonStart": 4.572375,
+          "commonEnd": 289.2,
+          "fileStart": 0.0
+        }
+      ],
+      "alignmentResidualMs": 0.25
+    },
+    "assets/audio/Bogren.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.806125
+        }
+      ],
+      "alignmentResidualMs": 0.25
+    },
+    "assets/audio/stems/drums/exeter.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.78975
+        }
+      ],
+      "alignmentResidualMs": 0.5
+    },
+    "assets/audio/stems/bass/exeter.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 0.15225
+        }
+      ],
+      "alignmentResidualMs": 0.5
+    },
+    "assets/audio/stems/guitars/exeter.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 282.8275,
+          "fileStart": 0.0845
+        }
+      ],
+      "alignmentResidualMs": 0.5
+    },
+    "assets/audio/stems/vocals/exeter.mp3": {
+      "segments": [
+        {
+          "commonStart": 4.58125,
+          "commonEnd": 289.2,
+          "fileStart": 0.0
+        }
+      ],
+      "alignmentResidualMs": 0.5
+    },
+    "assets/audio/Exeter.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.810125
+        }
+      ],
+      "alignmentResidualMs": 0.625
+    },
+    "assets/audio/stems/drums/getgood.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.75575
+        }
+      ],
+      "alignmentResidualMs": 0.125
+    },
+    "assets/audio/stems/bass/getgood.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 0.15275
+        }
+      ],
+      "alignmentResidualMs": 0.125
+    },
+    "assets/audio/stems/guitars/getgood.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 282.831875,
+          "fileStart": 0.080125
+        }
+      ],
+      "alignmentResidualMs": 0.125
+    },
+    "assets/audio/stems/vocals/getgood.mp3": {
+      "segments": [
+        {
+          "commonStart": 4.570125,
+          "commonEnd": 289.2,
+          "fileStart": 0.0
+        }
+      ],
+      "alignmentResidualMs": 0.125
+    },
+    "assets/audio/Getgood.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.805625
+        }
+      ],
+      "alignmentResidualMs": 0.125
+    },
+    "assets/audio/stems/drums/middleton.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.75275
+        }
+      ],
+      "alignmentResidualMs": 1.125
+    },
+    "assets/audio/stems/bass/middleton.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 0.152125
+        }
+      ],
+      "alignmentResidualMs": 1.125
+    },
+    "assets/audio/stems/guitars/middleton.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 282.864,
+          "fileStart": 0.048
+        }
+      ],
+      "alignmentResidualMs": 1.125
+    },
+    "assets/audio/stems/vocals/middleton.mp3": {
+      "segments": [
+        {
+          "commonStart": 4.5595,
+          "commonEnd": 289.2,
+          "fileStart": 0.0
+        }
+      ],
+      "alignmentResidualMs": 3.0
+    },
+    "assets/audio/Middleton.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.806125
+        }
+      ],
+      "alignmentResidualMs": 1.125
+    },
+    "assets/audio/stems/drums/nordstrom.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.752875
+        }
+      ],
+      "alignmentResidualMs": 0.625
+    },
+    "assets/audio/stems/bass/nordstrom.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 0.153
+        }
+      ],
+      "alignmentResidualMs": 0.625
+    },
+    "assets/audio/stems/guitars/nordstrom.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 282.82875,
+          "fileStart": 0.08325
+        }
+      ],
+      "alignmentResidualMs": 0.625
+    },
+    "assets/audio/stems/vocals/nordstrom.mp3": {
+      "segments": [
+        {
+          "commonStart": 4.559375,
+          "commonEnd": 289.2,
+          "fileStart": 0.0
+        }
+      ],
+      "alignmentResidualMs": 2.5
+    },
+    "assets/audio/Nordstrom.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.805875
+        }
+      ],
+      "alignmentResidualMs": 0.625
+    },
+    "assets/audio/stems/drums/odeholm.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.7555
+        }
+      ],
+      "alignmentResidualMs": 0.125
+    },
+    "assets/audio/stems/bass/odeholm.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 0.14825
+        }
+      ],
+      "alignmentResidualMs": 0.125
+    },
+    "assets/audio/stems/guitars/odeholm.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 282.79875,
+          "fileStart": 0.11325
+        }
+      ],
+      "alignmentResidualMs": 0.125
+    },
+    "assets/audio/stems/vocals/odeholm.mp3": {
+      "segments": [
+        {
+          "commonStart": 4.57,
+          "commonEnd": 289.2,
+          "fileStart": 0.0
+        }
+      ],
+      "alignmentResidualMs": 0.125
+    },
+    "assets/audio/Odeholm.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.80525
+        }
+      ],
+      "alignmentResidualMs": 0.25
+    },
+    "assets/audio/stems/drums/otero.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.753125
+        }
+      ],
+      "alignmentResidualMs": 4.875
+    },
+    "assets/audio/stems/bass/otero.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 0.150625
+        }
+      ],
+      "alignmentResidualMs": 4.75
+    },
+    "assets/audio/stems/guitars/otero.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 282.841,
+          "fileStart": 0.07675
+        }
+      ],
+      "alignmentResidualMs": 4.75
+    },
+    "assets/audio/stems/vocals/otero.mp3": {
+      "segments": [
+        {
+          "commonStart": 4.561125,
+          "commonEnd": 289.2,
+          "fileStart": 0.0
+        }
+      ],
+      "alignmentResidualMs": 4.75
+    },
+    "assets/audio/Otero.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "fileStart": 1.792
+        }
+      ],
+      "alignmentResidualMs": 4.875
+    },
+    "assets/audio/stems/drums/scheps.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 134.4,
+          "fileStart": 1.74325
+        },
+        {
+          "commonStart": 144,
+          "commonEnd": 289.2,
+          "fileStart": 136.14325
+        }
+      ],
+      "alignmentResidualMs": 0.125
+    },
+    "assets/audio/stems/bass/scheps.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 134.4,
+          "fileStart": 0.152625
+        },
+        {
+          "commonStart": 144,
+          "commonEnd": 289.2,
+          "fileStart": 134.552625
+        }
+      ],
+      "alignmentResidualMs": 0.125
+    },
+    "assets/audio/stems/guitars/scheps.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 134.4,
+          "fileStart": 0.083
+        },
+        {
+          "commonStart": 144,
+          "commonEnd": 289.2,
+          "fileStart": 134.483
+        }
+      ],
+      "alignmentResidualMs": 0.125
+    },
+    "assets/audio/stems/vocals/scheps.mp3": {
+      "segments": [
+        {
+          "commonStart": 4.560625,
+          "commonEnd": 134.4,
+          "fileStart": 0.0
+        },
+        {
+          "commonStart": 144,
+          "commonEnd": 289.2,
+          "fileStart": 129.839375
+        }
+      ],
+      "alignmentResidualMs": 2.0
+    },
+    "assets/audio/Scheps.mp3": {
+      "segments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 134.4,
+          "fileStart": 1.80575
+        },
+        {
+          "commonStart": 144,
+          "commonEnd": 289.2,
+          "fileStart": 136.20575
+        }
+      ],
+      "alignmentResidualMs": 4.0
+    }
+  }
+}

@@ -1,5 +1,6 @@
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
+import { listeningExampleOpening } from "./lib/listening-example-markup.mjs";
 
 const appRoot = process.cwd();
 const inventoryPath = path.join(appRoot, ".migration/current-site-inventory.json");
@@ -37,6 +38,7 @@ const inventory = JSON.parse(readFileSync(inventoryPath, "utf8"));
 // Deliberate title/description changes are governed by the metadata
 // overrides; the frozen legacy inventory stays the default expectation.
 const overrides = JSON.parse(readFileSync(path.join(appRoot, "src/site/metadata-overrides.json"), "utf8"));
+const { examples } = JSON.parse(readFileSync(path.join(appRoot, "src/site/data/listening-examples.json"), "utf8"));
 const findings = [];
 
 for (const page of inventory.pages) {
@@ -86,8 +88,19 @@ for (const page of inventory.pages) {
     findings.push(`${page.path}: iframe count ${iframeCount} != ${page.iframeCount}`);
   }
 
-  if (audioCount !== page.audioCount) {
-    findings.push(`${page.path}: audio count ${audioCount} != ${page.audioCount}`);
+  const source = readFileSync(path.join(appRoot, "..", page.path), "utf8");
+  let expectedAudioCount = page.audioCount;
+  for (const [, id] of source.matchAll(new RegExp(listeningExampleOpening, "gi"))) {
+    if (!Object.hasOwn(examples, id)) {
+      findings.push(`${page.path}: listening example "${id}" is missing from the audio manifest`);
+      continue;
+    }
+    for (const { clips } of examples[id].versions) {
+      expectedAudioCount += Object.keys(clips).length;
+    }
+  }
+  if (audioCount !== expectedAudioCount) {
+    findings.push(`${page.path}: audio count ${audioCount} != ${expectedAudioCount}`);
   }
 }
 

@@ -21,11 +21,12 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter12Headings: FindingsChapterHeading[] = [
-  { id: "assessing-musical-context", text: "Assessing musical context" },
-  { id: "balancing-philosophy-and-practicality", text: "Balancing philosophy and practicality" },
-  { id: "hybrid-implementation-strategies", text: "Hybrid implementation strategies" },
-  { id: "workflow-considerations", text: "Workflow considerations" },
-  { id: "future-proofing-your-approach", text: "Future-proofing your approach" }
+  { id: "begin-with-the-music", text: "Begin with the music" },
+  { id: "weigh-the-practical-side", text: "Weigh the practical side" },
+  { id: "combine-both-approaches", text: "Combine both approaches" },
+  { id: "plan-the-workflow", text: "Plan the workflow" },
+  { id: "listen-then-decide", text: "Listen, then decide" },
+  { id: "keep-developing", text: "Keep developing" }
 ];
 
 export function FindingsChapter12() {
@@ -36,7 +37,7 @@ export function FindingsChapter12() {
       <div className="container">
         <div className="hero-content">
           <h1 className="hero-title">Chapter 12: Application guide: choosing your approach</h1>
-          <p className="hero-text">A practical framework for selecting techniques to suit context.</p>
+          <p className="hero-text">How to choose techniques that suit the song, the performers, and the time you have.</p>
         </div>
       </div>
     </section>
@@ -63,130 +64,76 @@ export function FindingsChapter12() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'12'" } as Record<string, string>}>
-        <p>The research presented in <em>Heaviness in Metal Music Production: A Practical Guide</em> documents multiple valid paths to achieving heaviness in metal music production. These findings provide a framework for producers to make informed choices based on both musical context and technical resources, as well as artistic intent, rather than prescribing a single “correct” methodology. This section offers practical guidance for applying these insights to your own productions.</p>
-
-        <h2 id="assessing-musical-context">Assessing musical context</h2>
-        <p>The first step in selecting appropriate production techniques is analysing the compositional and performance characteristics of the material:</p>
-
-        <h3>Subgenre considerations</h3>
-        <p>Different metal subgenres carry distinct production expectations.</p>
-        <h4>Table 12.1: Tendential genre aesthetics</h4>
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">Subgenre</th>
-              <th scope="col">Typical approach</th>
-              <th scope="col">Key characteristics</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>Traditional Heavy Metal</td><td>Naturalistic</td><td>Performance dynamics, room sound, moderate editing</td></tr>
-            <tr><td>Doom/Stoner Metal</td><td>Naturalistic</td><td>Preserved dynamics, natural ambience, analogue warmth</td></tr>
-            <tr><td>Thrash Metal</td><td>Mixed</td><td>Aggressive transients, controlled but present dynamics</td></tr>
-            <tr><td>Death Metal</td><td>Mixed to Hyperreal</td><td>Clear articulation in fast sections, powerful impact</td></tr>
-            <tr><td>Technical Death Metal</td><td>Hyperreal</td><td>Maximum clarity, precise articulation, controlled dynamics</td></tr>
-            <tr><td>Progressive Metal</td><td>Context-dependent</td><td>Varying approach based on song section and intensity</td></tr>
-            <tr><td>Djent/Modern Metal</td><td>Hyperreal</td><td>Perfect rhythmic alignment, meta-instrument integration</td></tr>
-          </tbody>
-        </table>
-        <p><em>Note: These are tendencies, not hard and fast rules.</em></p>
-
-        <h3>Performance capability</h3>
-        <ul>
-          <li>Exceptional musicians may benefit from naturalistic approaches that showcase their abilities.</li>
-          <li>Developing performers or extremely technical material may require more editing intervention.</li>
-          <li>Consider whether precise timing is central to the composition’s effectiveness.</li>
-        </ul>
-
-        <h3>Compositional intent</h3>
-        <ul>
-          <li>Music featuring dynamic contrasts and mood shifts often benefits from naturalistic approaches.</li>
-          <li>Material built around rhythmic precision and technical synchronisation may be better served by hyperreal techniques.</li>
-          <li>Consider whether heaviness derives from emotional intensity or technical precision in each section.</li>
-        </ul>
-
-        <h2 id="balancing-philosophy-and-practicality">Balancing philosophy and practicality</h2>
-        <p>Musical considerations aside, practical factors influence which approaches are most appropriate for a given project:</p>
-        <ul>
-          <li><strong>Technical Resources:</strong> Not all productions have access to the extensive tools employed by elite producers. However, the research demonstrates that the philosophical approach matters more than specific equipment. Mike Exeter achieved competitive results through minimal but strategic processing, proving that sophisticated outcomes do not necessarily require complex signal chains.</li>
-          <li><strong>Time Constraints:</strong> Hyperreal techniques often require significant time investment, particularly for phase alignment and detailed editing. Productions with limited timeframes may benefit from more naturalistic approaches that preserve performance elements while enhancing key characteristics through focused processing.</li>
-          <li><strong>Long-Term Sustainability:</strong> Consider whether the production approach will serve the artist beyond the immediate project. Heavily edited productions may create expectations that cannot be met in live performances, while more natural approaches might better prepare listeners for the band's genuine sound.</li>
-        </ul>
-
-        <aside className="sidebar-box">
-          <strong>Sidebar 1: Production approach decision factors</strong>
-          <p>Consider these key factors when choosing your production philosophy:</p>
-          <ul>
-            <li>Musical Style: Traditional metal often benefits from naturalistic approaches, while technical/extreme subgenres may require hyperreal techniques</li>
-            <li>Performance Quality: Both approaches need strong performances but with different emphases: naturalistic approaches showcase the original performance, while hyperreal techniques can enhance and augment solid foundations.</li>
-            <li>Available Resources: Time constraints may limit extensive editing options</li>
-            <li>Live Replication: Consider whether the band needs to recreate the sound live</li>
-            <li>Artistic Intent: Does the music aim to capture human emotion or create superhuman impact?</li>
-          </ul>
-        </aside>
-
-        <h2 id="hybrid-implementation-strategies">Hybrid implementation strategies</h2>
-        <p>Most real-world productions benefit from strategic hybridisation of naturalistic and hyperreal techniques, rather than adopting purist approaches:</p>
-        <ul>
-          <li><strong>Element-Specific Application:</strong> Apply different philosophies to different instruments based on their role and characteristics. For example, drums might benefit from hyperreal precision to provide a solid foundation, while guitars maintain more natural dynamics to preserve expressive qualities.</li>
-          <li><strong>Section-Based Adaptation:</strong> Vary production approaches throughout the composition. Technical verses might employ hyperreal techniques for clarity, while atmospheric bridges maintain naturalistic qualities for emotional depth. Breakdowns might benefit from meta-instrument alignment for maximum impact, while solos preserve performance nuances.</li>
-          <li><strong>Selective Enhancement:</strong> Target specific aspects of the performance for enhancement rather than applying processing universally. A naturalistic base with strategic hyperreal moments often creates more engaging results than consistently processed material.</li>
-        </ul>
-
-        <h2 id="workflow-considerations">Workflow considerations</h2>
-        <p>Implementing these approaches effectively requires thoughtful workflow design:</p>
-        <ul>
-          <li><strong>Early Decision-Making:</strong> Determine core production philosophy during pre-production rather than mixing. Recording decisions significantly impact which options remain available during later stages. For example, capturing multiple microphone positions provides flexibility for spatial approaches, while careful performance editing during tracking facilitates meta-instrument implementation.</li>
-          <li><strong>Reference Selection:</strong> Choose reference tracks that align with your intended production approach. Analysing productions by Exeter or Nordström provides guidance for naturalistic approaches, while Odeholm, Middleton, or Getgood references inform hyperreal implementations. Using multiple references can help identify which elements benefit from each philosophy.</li>
-          <li><strong>Contextual Evaluation:</strong> Always evaluate processing decisions in the context of the full mix rather than in isolation. As Jens Bogren emphasised, ‘If you start to isolate things too much, it’s not going to work’. Processing that sounds extreme or, conversely, unspectacular in solo may function perfectly within the overall balance.</li>
-        </ul>
-
-        <h2 id="future-proofing-your-approach">Future-proofing your approach</h2>
-        <p>As metal production continues to develop, developing a sustainable approach requires balancing innovation with fundamental principles:</p>
-        <ul>
-          <li><strong>Evolving Standards:</strong> What constitutes “heavy” continues to shift with audience expectations and technological capabilities. Maintaining awareness of current production trends helps inform when to embrace new techniques and when to prioritise timeless qualities.</li>
-          <li><strong>Technical Foundation:</strong> Regardless of the philosophical approach, developing solid technical skills remains essential. Understanding phase relationships, frequency management, and dynamic control provides the foundation for implementing any production philosophy effectively.</li>
-          <li><strong>Artistic Identity:</strong> Perhaps most importantly, the production approach should serve artistic identity rather than technical perfection. Both naturalistic and hyperreal approaches have produced landmark metal albums, demonstrating that philosophical consistency matters more than specific techniques.</li>
-        </ul>
-
-        <p>The ultimate measure of successful metal production is emotional resonance, not just technical implementation. Whether through the organic power of naturalistic production or the engineered precision of hyperreal approaches, effective production serves the music's fundamental goal: creating an experience of heaviness that resonates with listeners.</p>
-
-        <aside className="sidebar-box">
-          <strong>Sidebar 2: Selecting your philosophy</strong>
-          <p>The naturalistic approach excels when working with exceptional musicians whose performances already embody the desired heaviness, allowing their natural energy and expression to shine through with minimal intervention. The hyperreal approach proves effective when facing technical challenges (extremely fast performances, complex arrangements) or when seeking to create an intentionally larger-than-life sound. Many successful productions use a hybrid approach: naturalistic for emotional sections and hyperreal for technical passages.</p>
-        </aside>
-
-
-
-        <blockquote className="pull-quote">
-          <div className="pull-quote-content">
-            <p>'Building tension in the composition is like one of the best ways to then lead up to something because if you have loads of great riffs and they just all come in, and there's not much dynamics to the songwriting, you get a bit numb to it'.</p>
-            <footer>— Josh Middleton</footer>
-          </div>
-          <div className="pull-quote-photo">
-            <img src="../assets/images/people/Middleton.jpg" alt="Josh Middleton" loading="lazy" />
-          </div>
-        </blockquote>
-
-        <aside className="sidebar-box">
-          <strong>Call to action</strong>
-          <p><a href="../audio.html">Download the full 'In Solitude' multitracks</a> and create three distinct versions: one prioritising emotional impact through performance preservation, another emphasising technical precision through modern editing techniques, and a third balancing both approaches based on song sections. This exercise will help you develop instincts about when each approach serves the music best.</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <h3>Key heuristics</h3>
-          <ul>
-            <li>Start with musical context and artist identity, not with plug-ins: let genre, performance level, and aesthetic goals drive technical choices.</li>
-            <li>Place each project deliberately on the naturalistic–hyperreal spectrum, and refer back to that placement when making editing and processing decisions.</li>
-            <li>Align production decisions with what the band can credibly reproduce live, or consciously decide to exceed live capability as part of the aesthetic.</li>
-            <li>Focus on a small number of core priorities (e.g. intelligible riffs, vocal impact, drum power) and prevent secondary tweaks from undermining these.</li>
-            <li>Reassess your approach if you find yourself fighting the material: persistent friction often signals a mismatch between production philosophy and musical content.</li>
-          </ul>
-        </aside>
-
-        <aside className="citation-box" aria-label="Citation and Licence">
+<p>The previous chapters described how eight producers mixed one song. For your own productions, the question is which of their ideas fit the music in front of you. This chapter turns our findings into a sequence of decisions that leads from the song to the mix. As the producers often solved the same problem in different ways, treat their techniques as starting points and not as rules.</p>
+<h2 id="begin-with-the-music">Begin with the music</h2>
+<p>Before you choose any tools, consider what the song needs. Its subgenre, the players, and the intentions behind the composition all point to an approach.</p>
+<h3>Subgenre</h3>
+<p>Because listeners bring expectations to every style of metal, Table 12.1 gives a rough impression of common tendencies. It is based on our experience and the interviews, not on a count of productions, and many celebrated records do something else.</p>
+<div className="table-wrapper"><table><caption>Table 12.1: Common tendencies by subgenre, as starting points</caption><thead><tr><th scope="col">Subgenre</th><th scope="col">Approach to try first</th><th scope="col">What to pay attention to</th></tr></thead><tbody><tr><th scope="row">Traditional heavy metal</th><td>Naturalistic</td><td>Performance dynamics, room sound, moderate editing</td></tr><tr><th scope="row">Doom and stoner metal</th><td>Naturalistic</td><td>Long decay, natural ambience, warm distortion</td></tr><tr><th scope="row">Thrash metal</th><td>Mixed</td><td>Clear attacks, tight but lively dynamics</td></tr><tr><th scope="row">Death metal</th><td>Mixed to hyperreal</td><td>Articulation in fast passages, weight in slow ones</td></tr><tr><th scope="row">Technical death metal</th><td>Hyperreal</td><td>Precision, controlled dynamics</td></tr><tr><th scope="row">Progressive metal</th><td>Depends on the song</td><td>Changes between sections</td></tr><tr><th scope="row">Djent and related styles</th><td>Hyperreal</td><td>Rhythmic alignment, guitars and bass as one sound</td></tr></tbody></table></div>
+<h3>Performance</h3>
+<p>Listen to the recordings before you decide how much to edit. A strong performance may lose character through tight editing, whereas an uneven one can become clearer. Ask the band whether a loose passage is intentional. Getgood does so before he tightens anything because he regards himself as serving someone else’s musical vision.</p>
+<h3>Compositional intent</h3>
+<p>Consider what makes the song heavy in the first place. Where it depends on contrast and changes of mood, preserve the dynamics that carry them. Where interlocking rhythms make it heavy, precision may be the more important quality. Many songs contain both, and the answer can change from one section to the next.</p>
+<blockquote className="pull-quote">
+<div className="pull-quote-content">
+<p>‘Building tension in the composition is like one of the best ways to then lead up to something because if you have loads of great riffs and they just all come in, and there’s not much dynamics to the songwriting, you get a bit numb to it.’</p>
+<footer>Josh Middleton</footer>
+</div>
+<div className="pull-quote-photo">
+<img src="../assets/images/people/Middleton.jpg" alt="Josh Middleton" loading="lazy" />
+</div>
+</blockquote>
+<h2 id="weigh-the-practical-side">Weigh the practical side</h2>
+<p>Practical circumstances influence the choice as much as taste does:</p>
+<ul>
+<li><strong>Resources:</strong> expensive equipment is no precondition. Several producers in our study worked entirely on a computer, and Exeter reached his result with short signal chains and careful automation. A clear idea of the sound helps more than another plugin.</li>
+<li><strong>Time:</strong> alignment, detailed editing, and layered samples take many hours. If time is short, concentrate on balance, automation, and the few elements that define the song.</li>
+<li><strong>The stage:</strong> a production can promise a precision that the band cannot reproduce in concert. Some bands accept the gap or close it with technology, while others prefer a record that sounds like them live. Discuss this before you begin editing.</li>
+</ul>
+<h2 id="combine-both-approaches">Combine both approaches</h2>
+<p>Naturalistic and hyperreal are two ends of a spectrum, and most productions lie somewhere between them. You can mix the approaches in at least three ways:</p>
+<ul>
+<li><strong>By instrument:</strong> precise drums can support guitars that keep their natural movement. Otero combined heavily layered kick and snare sounds with toms that contain no samples.</li>
+<li><strong>By section:</strong> a technical verse may need more control than an atmospheric bridge, and a breakdown may gain from a stronger blend of kick, bass, and guitars. Exeter’s changing sample levels show how far such adjustments can go. A solo can also keep its expressive phrasing while the rhythm section is edited more tightly.</li>
+<li><strong>By moment:</strong> a natural mix can include a few larger-than-life events, such as a synthesised low note or an additional sample on a single hit.</li>
+</ul>
+<h2 id="plan-the-workflow">Plan the workflow</h2>
+<p>If you can, decide on a direction before recording because early decisions determine what remains possible later. Room microphones, for example, keep the option of using the kit’s own ambience, and clean DI signals allow new guitar tones. Hyperreal low-end alignment is much easier when performances were tight from the beginning.</p>
+<p>Choose references that match this direction, and use several of them. The mixes by Exeter and Scheps suit a naturalistic aim, and those by Odeholm, Middleton, and Getgood a hyperreal one. While one reference informs the drums, another can guide the space or the low end, provided that you match their loudness before you compare.</p>
+<p>Judge your decisions in the complete mix and not in solo. Bogren warned that ‘if you start to isolate things too much, it’s not going to work’, and most of the producers mixed with some master processing already active. A sound that seems extreme or dull in solo may be exactly right with everything playing.</p>
+<h2 id="listen-then-decide">Listen, then decide</h2>
+<p>Table 12.2 collects problems that came up in the study, together with what to listen for and a first experiment. Most of the experiments go back to what one or more producers did, and some apply the same idea to another situation. Try one change at a time, match the loudness, and undo it if the song does not improve.</p>
+<div className="table-wrapper"><table><caption>Table 12.2: From a problem to a first experiment</caption><thead><tr><th scope="col">What you notice</th><th scope="col">Listen for</th><th scope="col">A first experiment</th></tr></thead><tbody><tr><th scope="row">The snare disappears behind the guitars</th><td>Is the attack missing, or the body?</td><td>Add a short, bright sample for attack or an ambient one for length (<a href="./08-drums.html">Chapter 8</a>)</td></tr><tr><th scope="row">Fast kick patterns blur</th><td>Do single hits remain separate?</td><td>Keep the acoustic attack and use an even low end below it (<a href="./08-drums.html">Chapter 8</a>)</td></tr><tr><th scope="row">Palm mutes boom</th><td>Does the low end jump from note to note?</td><td>Compress only the low band in which the palm mutes build up, by a few dB (<a href="./09-guitars-bass.html">Chapter 9</a>)</td></tr><tr><th scope="row">Bass and guitars fight</th><td>Can you follow both, and do you need to?</td><td>Separate their ranges, or distort the bass so that they blend (<a href="./07-meta-instrument.html">Chapter 7</a>)</td></tr><tr><th scope="row">The low end feels weak</th><td>Does it change when you flip the polarity of the kick or the bass?</td><td>Check phase and timing before you add EQ (<a href="./07-meta-instrument.html">Chapter 7</a>)</td></tr><tr><th scope="row">The mix sounds flat</th><td>Is every sound equally close?</td><td>Move cymbals or backing vocals back with level, tone, and reverb (<a href="./10-spatial.html">Chapter 10</a>)</td></tr><tr><th scope="row">The breakdown fails to hit</th><td>What happens in the bars before it?</td><td>Reduce level, width, or density before the breakdown (<a href="./04-foundations.html">Chapter 4</a>)</td></tr></tbody></table></div>
+<h2 id="keep-developing">Keep developing</h2>
+<p>Ideas of heaviness change, and so do the tools with which we create it. Knowing current productions helps you to decide when a new technique is worth learning. A solid understanding of phase, frequency balance, and dynamics remains useful whatever approach you choose.</p>
+<p>Above all, a production should bring out what is particular about the artist. Both approaches have led to outstanding metal records, and both can go wrong when technique becomes an end in itself. Whether the result moves its listeners is a better test than technical perfection.</p>
+<aside className="sidebar-box">
+<h3>Questions before you begin</h3>
+<ul>
+<li><strong>Style:</strong> what will listeners of this subgenre expect, and do we want to meet or challenge it?</li>
+<li><strong>Performance:</strong> which passages should keep their looseness, and which need to be tight?</li>
+<li><strong>Resources:</strong> how much time do we have, and where will it make the greatest difference?</li>
+<li><strong>Stage:</strong> does the band need to recreate this sound live?</li>
+<li><strong>Intent:</strong> should listeners notice the people playing or a force beyond them?</li>
+</ul>
+</aside>
+<aside className="sidebar-box">
+<h3>Try this</h3>
+<p>Mix ‘In Solitude’ three times from the <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">HiMMP Research Dataset</a>. Preserve the performance as much as possible in the first version, and make precision your aim in the second. In the third, choose an approach for each section. Then decide which version you would send to the band, and explain why.</p>
+</aside>
+<aside className="sidebar-box">
+<h3>Rules of thumb</h3>
+<ul>
+<li>Start with the music and the artist, and choose tools afterwards.</li>
+<li>Place each project on the spectrum between naturalistic and hyperreal, and return to this decision when you are unsure.</li>
+<li>Name two or three priorities, such as intelligible riffs or powerful drums, and protect them from minor changes.</li>
+<li>If you keep struggling with the material, ask whether the approach suits the song.</li>
+</ul>
+</aside>
+<aside className="citation-box" aria-label="Citation and Licence">
           <strong>Citation</strong>
-          <p>Please cite as: Jan-Peter Herbst &amp; Mark Mynett (2025). <em>Heaviness in Metal Music Production: A Practical Guide</em>. Self-Published, <a href="https://himmp.net" target="_blank" rel="noopener noreferrer">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608064" target="_blank" rel="noopener noreferrer">10.5281/zenodo.17608064</a>.</p>
+          <p><span data-guide-version-line="">Version 2.0, 29 December 2026</span></p>
+          <p>Please cite as: <span data-guide-citation="">Jan-Peter Herbst &amp; Mark Mynett (2026). <em>Heaviness in Metal Music Production: A Practical Guide</em> (Version 2.0). Self-published, <a href="https://himmp.net">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608063">10.5281/zenodo.17608063</a>.</span></p>
           <strong>Copyright &amp; Licence</strong>
           <p>© 2025 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
         </aside>

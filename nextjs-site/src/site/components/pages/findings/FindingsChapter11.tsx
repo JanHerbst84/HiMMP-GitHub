@@ -14,6 +14,8 @@
  * This chapter also carries a markup correction from `correctSource`
  * in that script.
  */
+import { ListeningExample } from "@/src/site/components/ListeningExample";
+
 export type FindingsChapterHeading = { id: string; text: string };
 
 /*
@@ -23,11 +25,11 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter11Headings: FindingsChapterHeading[] = [
-  { id: "beyond-technical-definitions", text: "Beyond technical definitions" },
-  { id: "the-perception-framework", text: "The perception framework" },
-  { id: "the-personal-history-effect", text: "The personal history effect" },
-  { id: "building-your-own-heaviness-reference-library", text: "Building your own heaviness reference library" },
-  { id: "balancing-act", text: "Balancing act" }
+  { id: "heaviness-as-an-experience", text: "Heaviness as an experience" },
+  { id: "what-shapes-the-impression", text: "What shapes the impression" },
+  { id: "the-role-of-personal-history", text: "The role of personal history" },
+  { id: "building-your-own-reference-library", text: "Building your own reference library" },
+  { id: "trade-offs-without-a-single-answer", text: "Trade-offs without a single answer" }
 ];
 
 export function FindingsChapter11() {
@@ -38,7 +40,7 @@ export function FindingsChapter11() {
       <div className="container">
         <div className="hero-content">
           <h1 className="hero-title">Chapter 11: Subjective dimensions of heaviness</h1>
-          <p className="hero-text">How personal history and context shape heavy listening.</p>
+          <p className="hero-text">Why the same mix can feel heavy to one listener and not to another.</p>
         </div>
       </div>
     </section>
@@ -65,62 +67,51 @@ export function FindingsChapter11() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'11'" } as Record<string, string>}>
-        <p>Moving past technical implementation, this section examines how heaviness functions as a perceptual experience: one that varies between listeners based on their musical background, listening environment, and cultural context. The eight producers’ distinct interpretations of ‘In Solitude’ clearly demonstrate heaviness as a subjective rather than purely objective quality.</p>
-
-        <h2 id="beyond-technical-definitions">Beyond technical definitions</h2>
-        <p>Despite identifying common technical elements that contribute to heaviness, our research suggested that listeners do not always agree on which production approach sounds “heaviest”. Some find maximum impact in hyperreal techniques with perfect alignment and enhanced clarity and sonic weight, while others connect more with the organic power of naturalistic approaches that preserve performance energy. This divergence is not about right or wrong; it is about different pathways to creating powerful musical experiences. Dave Otero described heaviness as ‘that thing that washes over you and makes you feel such undeniable weight’, which highlights how it operates as an emotional and physical experience rather than just a technical achievement.</p>
-
-        <h2 id="the-perception-framework">The perception framework</h2>
-        <p>Our perception of heaviness is influenced by several factors, such as:</p>
-        <ul>
-          <li><strong>Listening History</strong>: Previous exposure to metal creates reference points that shape expectations.</li>
-          <li><strong>Listening Environment</strong>: The same mix sounds remarkably different through headphones versus speakers, in a car versus a quiet room, or at different volume levels. Certain production approaches excel in specific environments; hyperreal productions often shine in headphone listening, while naturalistic approaches may better translate to physical spaces.</li>
-          <li><strong>Evolving Standards</strong>: What once sounded impossibly heavy becomes normalised over time. Andrew Scheps noted that heaviness often comes from novelty: 'You get used to something, and it’s no longer heavy... When you hear it the tenth time, it’s not as heavy’. This explains metal’s constant evolution toward greater extremity.</li>
-        </ul>
-        <p>The perception of heaviness is not limited to purely sonic elements but also includes visual and contextual dimensions. Album artwork, band image, and cultural associations all contribute to how we experience heaviness.</p>
-
-        <h2 id="the-personal-history-effect">The personal history effect</h2>
-        <p>Our individual musical journeys significantly influence our perception of heaviness. A listener raised on 1980s thrash might find Nordström's production style authentically heavy, while someone who discovered metal through modern djent might connect more deeply with Odeholm's hyperreal approach. Even within the same subgenre, our formative listening experiences, such as which albums introduced us to metal or which bands defined "heaviness" during our most impressionable years, create powerful reference points that colour all future listening experiences.</p>
-
-        <h2 id="building-your-own-heaviness-reference-library">Building your own heaviness reference library</h2>
-        <p>Recognising heaviness as a subjective experience does not mean abandoning standards; it means making them explicit. One practical way to do this is to build your own reference library of 'heavy for me' tracks across eras and subgenres.</p>
-        <p>Start by choosing recordings that once felt overwhelmingly heavy when you first encountered them – not only current favourites, but also albums that defined heaviness at different points in your listening life. Include both more naturalistic, 'band in a room' productions and more hyperreal, engineered examples.</p>
-        <p>For each track, ask yourself:</p>
-        <ul>
-          <li>What makes this feel heavy to me – composition, performance, production, or a particular combination?</li>
-          <li>Where would I place it on the naturalistic–hyperreal spectrum introduced earlier in <em>Heaviness in Metal Music Production: A Practical Guide</em>?</li>
-          <li>In which listening situations (headphones, car, small speakers, live-level playback) does this mix feel heaviest?</li>
-        </ul>
-        <p>Over time, this curated library becomes a personal calibration tool. Returning to it while you mix helps you anchor decisions about tone, dynamics, and balance in a set of references that are historically and emotionally meaningful to you, rather than in abstract ideals.</p>
-
-        <h2 id="balancing-act">Balancing act</h2>
-        <p>The most effective approaches to creating heaviness recognise and work with these subjective dimensions. Rather than pursuing technical ideals in isolation, producers balance several perceptual trade-offs:</p>
-        <ul>
-          <li><strong>Clarity vs. Density</strong>: Finding the right balance between clear definition and overwhelming sonic mass.</li>
-          <li><strong>Precision vs. Expression</strong>: Determining how much human feel should remain versus engineered perfection.</li>
-          <li><strong>Modern vs. Traditional</strong>: Connecting to metal’s sonic heritage or pushing toward new sonic possibilities.</li>
-        </ul>
-        <p>Understanding the subjective nature of heaviness does not diminish its importance; it enriches our appreciation of the craft involved in creating it. The diversity of approaches demonstrated in the ‘In Solitude’ experiment shows multiple valid paths to creating heavy productions that resonate with different listeners in different contexts.</p>
-
-        <aside className="sidebar-box">
-          <strong>Call to action</strong>
-          <p>Conduct your own subjective heaviness experiment by reflecting on your personal metal journey while listening to the eight mixes of 'In Solitude'. Consider which approaches resonate most with your instinctive sense of heaviness and how this might connect to your listening biography. As you do so, begin a playlist or folder of ‘heavy for me’ tracks, including these mixes and key albums from different phases of your listening history, and note where you would place each one on the naturalistic–hyperreal spectrum.</p>
-          <p>Then share the mixes with friends whose metal backgrounds differ from yours: perhaps someone who entered through a different subgenre or generation of metal. Compare their impressions with your own and add contrasting choices to your reference library. Over time, revisiting this collection will help you calibrate both your ears and your production decisions against a consciously articulated sense of what heaviness means to you</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <h3>Key heuristics</h3>
-          <ul>
-            <li>Recognise that your sense of "heavy" is shaped by listening history, subgenre socialisation, and playback systems; it is not universal.</li>
-            <li>Test mixes on multiple systems and with different listeners to see how stable your intended heaviness really is.</li>
-            <li>Be aware of perceptual adaptation: constant exposure to extreme productions can make you over-process; take breaks and reset your ears.</li>
-            <li>Use reference tracks consciously, asking "heavy for whom, in which scene, and on what systems?" rather than assuming one-size-fits-all standards.</li>
-          </ul>
-        </aside>
-
-        <aside className="citation-box" aria-label="Citation and Licence">
+<p>Earlier chapters described what producers do. Whether the result feels heavy also depends on the person who listens. The eight versions of ‘In Solitude’ show that even experts who receive the same recordings imagine a heavy mix differently, and every listener brings experiences of their own to the music.</p>
+<h2 id="heaviness-as-an-experience">Heaviness as an experience</h2>
+<p>Common ingredients of heavy music can be named, as we did in <a href="./04-foundations.html">Chapter 4</a>, but they do not guarantee the same reaction in everyone. Some listeners may prefer the precision and density of a hyperreal mix, while others respond more strongly to a performance that sounds human. Otero’s description of heaviness as ‘that thing that washes over you’ captures this well, since it speaks of an effect on the listener and not of a property of the sound.</p>
+<p>Our study compared producers and their mixes but did not test how audiences respond, so the following factors draw on the interviews and on existing research about listening. They are meant as prompts for your own observations.</p>
+<h2 id="what-shapes-the-impression">What shapes the impression</h2>
+<p>At least four factors influence how heavy a mix may seem:</p>
+<ul>
+<li><strong>Listening history:</strong> the music we grew up with and the albums we know best shape what we expect from the next one.</li>
+<li><strong>Playback:</strong> the same mix changes with headphones, loudspeakers, the room, and the volume. On small speakers, for example, most of the low end is missing.</li>
+<li><strong>Changing standards:</strong> repeated listening can reduce the effect of a sound, as Scheps observed. ‘When you hear it the tenth time, it’s not as heavy’, he said. Familiarity can also work in the other direction, when a riff gains weight because we know what is about to happen.</li>
+<li><strong>Context:</strong> album artwork, the image of a band, lyrics, and scene membership all influence what we expect to hear.</li>
+</ul>
+<h2 id="the-role-of-personal-history">The role of personal history</h2>
+<p>Our musical biographies leave traces in how we hear, even among people who all love metal. Someone who grew up with 1980s thrash metal may expect a different snare and less polish than a listener who discovered metal through djent. Even within one subgenre, the albums that first introduced us to it can become standards by which we judge later productions.</p>
+<p>For producers, this has a practical consequence. A client’s idea of heaviness may rest on records you hardly know, so words such as ‘crushing’ or ‘brutal’ often tell you less than two or three examples and the moments in them that matter.</p>
+<ListeningExample example="ch11-blind" question={<><p>Here are three versions of the same passage after the second verse, matched in loudness and without names. Choose the one that feels heaviest to you, and write down a reason. Only then reveal who mixed them.</p></>} answer={<><p>No choice is correct or wrong. If you chose a version for its impact, its space, or the feel of the performance, you have learned something about your own idea of heaviness. Try the same clips with a friend who listens to other kinds of metal.</p></>}><h3>Listen: which mix feels heaviest to you?</h3></ListeningExample>
+<h2 id="building-your-own-reference-library">Building your own reference library</h2>
+<p>If heaviness is subjective, it helps to know your own standards. A small library of recordings that feel heavy to you can make them explicit. Begin with recordings that once overwhelmed you, even if you hear them differently now. Then add current favourites, and make sure that naturalistic and hyperreal productions are both represented.</p>
+<p>Ask three questions about each recording:</p>
+<ul>
+<li>What makes it feel heavy to you, the composition, the performance, the production, or a combination of them?</li>
+<li>Where would you place it between the naturalistic and the hyperreal approach?</li>
+<li>In which situation does it feel heaviest, for instance on headphones, in a car, or loud on large speakers?</li>
+</ul>
+<p>Return to this library when you mix, as it connects your decisions about tone, dynamics, and balance with music that means something to you, and it shows when your ears have adapted to an extreme sound.</p>
+<h2 id="trade-offs-without-a-single-answer">Trade-offs without a single answer</h2>
+<p>Producers face the same three choices again and again when they weigh clarity against density, precision against expression, and metal’s sonic heritage against new possibilities. The interviews suggest that good decisions depend on the band and the song more than on a general ideal.</p>
+<p>Heaviness may be subjective, yet the craft is far from arbitrary. Once you know whom a mix is for and which experience it should create, you can choose the techniques that serve this aim.</p>
+<aside className="sidebar-box">
+<h3>Try this</h3>
+<p>Listen to the eight mixes of ‘In Solitude’ and note which one feels heaviest and why. Then ask friends with different metal backgrounds to do the same, without telling them your choice. Compare the reasons, not only the rankings, and add the most surprising suggestions to your reference library.</p>
+</aside>
+<aside className="sidebar-box">
+<h3>Rules of thumb</h3>
+<ul>
+<li>Remember that your sense of heavy has a history, and that other listeners have theirs.</li>
+<li>Test mixes on several systems and with different people to find out how stable the intended effect is.</li>
+<li>Take breaks because ears adapt to extreme sounds and may lead you to process too much.</li>
+<li>When you choose a reference, ask for whom it is heavy, in which scene, and on which system.</li>
+</ul>
+</aside>
+<aside className="citation-box" aria-label="Citation and Licence">
           <strong>Citation</strong>
-          <p>Please cite as: Jan-Peter Herbst &amp; Mark Mynett (2025). <em>Heaviness in Metal Music Production: A Practical Guide</em>. Self-Published, <a href="https://himmp.net" target="_blank" rel="noopener noreferrer">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608064" target="_blank" rel="noopener noreferrer">10.5281/zenodo.17608064</a>.</p>
+          <p><span data-guide-version-line="">Version 2.0, 29 December 2026</span></p>
+          <p>Please cite as: <span data-guide-citation="">Jan-Peter Herbst &amp; Mark Mynett (2026). <em>Heaviness in Metal Music Production: A Practical Guide</em> (Version 2.0). Self-published, <a href="https://himmp.net">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608063">10.5281/zenodo.17608063</a>.</span></p>
           <strong>Copyright &amp; Licence</strong>
           <p>© 2025 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
         </aside>

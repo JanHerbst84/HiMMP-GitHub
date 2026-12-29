@@ -12,7 +12,7 @@
  * markup and state. D-3-b retired the controller; nothing
  * DOM-walks chapter audio surfaces any more.
  */
-import { ChapterFigure } from "@/src/site/components/ChapterFigure";
+import { ListeningExample } from "@/src/site/components/ListeningExample";
 
 export type FindingsChapterHeading = { id: string; text: string };
 
@@ -23,10 +23,10 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter04Headings: FindingsChapterHeading[] = [
-  { id: "heaviness-a-holistic-quality", text: "Heaviness: a holistic quality" },
-  { id: "the-multidimensional-nature-of-heaviness", text: "The multidimensional nature of heaviness" },
-  { id: "foundations-in-performance-and-composition", text: "Foundations in performance and composition" },
-  { id: "a-simple-formula-slow-low-and-dense", text: "A simple formula: slow, low, and dense" }
+  { id: "heaviness-involves-more-than-sound", text: "Heaviness involves more than sound" },
+  { id: "many-ways-of-being-heavy", text: "Many ways of being heavy" },
+  { id: "performance-and-composition-come-first", text: "Performance and composition come first" },
+  { id: "slow-low-and-dense", text: "Slow, low, and dense" }
 ];
 
 export function FindingsChapter04() {
@@ -37,7 +37,7 @@ export function FindingsChapter04() {
       <div className="container">
         <div className="hero-content">
           <h1 className="hero-title">Chapter 4: Shared foundations of heaviness</h1>
-          <p className="hero-text">Common ground across producers, including the "Slow, Low, and Dense" formula.</p>
+          <p className="hero-text">What the eight producers agree on, including the idea that metal is heaviest when it is slow, low, and dense.</p>
         </div>
       </div>
     </section>
@@ -64,52 +64,49 @@ export function FindingsChapter04() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'4'" } as Record<string, string>}>
-        <p>Despite different production philosophies, all producers share a foundational consensus on the nature of heaviness in metal:</p>
-
-        <h2 id="heaviness-a-holistic-quality">Heaviness: a holistic quality</h2>
-        <p>While production techniques contribute considerably, the producers emphasised that heaviness transcends pure sonics. Heavy music creates a physical reaction (body) and an emotional response (mind) through a combination of composition and performance, enhanced by production. This holistic quality explains why records like Black Sabbath's debut album remain heavy (to some listeners, at least) despite primitive production technology, while some technically perfect modern productions lack emotional impact (for some).</p>
-
-        <h2 id="the-multidimensional-nature-of-heaviness">The multidimensional nature of heaviness</h2>
-        <p>While the introduction established heaviness as metal's defining quality, the research captured producers' shared understanding of its complex nature. This complexity explains why diverse subgenres, such as the brutal intensity of death metal and the lo-fi abrasiveness of black metal, can all be perceived as "heavy" despite considerable sonic differences.</p>
-
-        <p>The producers emphasised that heaviness is a moving target, continually developing as audiences become accustomed to previously extreme sounds. This perceptual adaptation drives metal's constant innovation; what was very heavy in the 1970s might sound tame by today's standards. Heaviness tends to have the strongest effect when it either surprises the listener or breaks conventional rules, especially when performances exceed current artistic standards. For this reason, the pursuit of greater heaviness has been a constant driver of metal's development.</p>
-
-        <h2 id="foundations-in-performance-and-composition">Foundations in performance and composition</h2>
-        <p>The producers unanimously emphasised that high-quality performance forms the bedrock of any heavy production. Strong performances are essential for maximising impact and punch<sup id="ref-1"><a href="#endnote-1">1</a></sup>, while weak or sloppy execution becomes more evident in clear productions, which negatively affects the listening experience. As all producers highlighted, good performances are required for achieving natural-sounding productions that maintain emotional expression and resonance.</p>
-        <p>Similarly, songwriting and arrangement were considered fundamental. Several producers argued that a heavy song, if performed expressively, could retain its heaviness regardless of how it is produced. This aligns with the observation that musical progression and contrast, such as dynamic peaks and troughs, tempo variations, and rhythmic shifts, are essential to creating effective heaviness through "sonic storytelling".</p>
-
-        <h2 id="a-simple-formula-slow-low-and-dense">A simple formula: slow, low, and dense</h2>
-        <p>Setting aside subjectivity and subgenre variations, most producers agreed on a rough formula for what they considered heavy: metal is at its heaviest when it is slow, low, and dense (see also Figure 4.1). This is the mechanism behind effective breakdowns, which typically feature half-time tempos and open space for low-end frequencies<sup id="ref-2"><a href="#endnote-2">2</a></sup> to bloom. As Andrew Scheps noted regarding the breakdown in 'In Solitude': 'That's when the track just drops and gets really heavy because you have the room in the mix'.</p>
-        <p>Across all production philosophies, all producers agreed that metal requires a balance between technical precision and emotional expression, as well as between clarity and density. They also stressed the need to balance individual instrument identity with collective impact. Finding the right balance for each production remains both the challenge and the art of creating effective heaviness in metal.</p>
-        <div className="figure figure-numbered">
-          <ChapterFigure src="Figures/Fig4.1_Heaviness_Framework.png" alt="A visual breakdown of the multidimensional nature of heaviness" />
-          <div className="figure-caption">A visual breakdown of the multidimensional nature of heaviness.</div>
-        </div>
-
-        <aside className="sidebar-box">
-          <strong>Call to action</strong>
-          <p>Before examining the various production philosophies, take time to analyse your favourite metal albums with fresh ears. Listen for how they balance the fundamental elements of heaviness, such as sonic weight, emotional intensity, performance energy, and compositional dynamics. Understanding this shared foundation will provide valuable context for appreciating the diverse approaches explored in the following chapters.</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <h3>Key heuristics</h3>
-          <ul>
-            <li>Think of heaviness as holistic: it must work physically (body), emotionally (mind), and structurally (song and performance).</li>
-            <li>Use the 'Slow, Low, and Dense' triad as a checklist, but always balance it against clarity, articulation, and musical intent.</li>
-            <li>Aim for a dynamic balance between density and definition: too much of either undermines perceived heaviness.</li>
-            <li>Remember that heaviness often comes from contrast (sections that hit harder against something lighter), not from maxing out intensity at all times.</li>
-          </ul>
-        </aside>
-
-        <h2 id="endnotes">Endnotes</h2>
-        <ol className="endnotes">
-          <li id="endnote-1">Characterised by clear transients and a pronounced attack phase that conveys a feeling of energy. <a className="backref" href="#ref-1">↩</a></li>
-          <li id="endnote-2">The bass area of the frequency spectrum. <a className="backref" href="#ref-2">↩</a></li>
-        </ol>
-
-        <aside className="citation-box" aria-label="Citation and Licence">
+<p>Whatever their approach to production, the eight producers share several ideas about what makes metal heavy.</p>
+<h2 id="heaviness-involves-more-than-sound">Heaviness involves more than sound</h2>
+<p>Production contributes a great deal, but the producers did not reduce heaviness to sound. They described music that the body feels and the mind responds to, and they located its origin in composition and performance, which production then enhances. Such a broad view helps to explain why Black Sabbath’s debut album can still sound heavy despite the simple technology of its time, while a technically perfect modern production may leave some listeners cold.</p>
+<h2 id="many-ways-of-being-heavy">Many ways of being heavy</h2>
+<p>Heaviness takes many forms because it has several sources. The brutal intensity of death metal and the abrasive lo-fi sound of black metal differ considerably, yet both can be called heavy. Figure 4.1 brings together the sonic, cultural, and emotional dimensions that we found in our research.</p>
+<div className="figure figure-numbered">
+<picture>
+<source srcSet="Figures/v2/Fig4.1_Heaviness_Framework-narrow.svg" media="(max-width: 600px)" />
+<img src="Figures/v2/Fig4.1_Heaviness_Framework.svg" alt="Diagram that divides heaviness into sonic, cultural, and emotional dimensions, each with a list of contributing elements." loading="lazy" />
+</picture>
+<div className="figure-caption"><strong>Figure 4.1:</strong> Dimensions of heaviness in metal music.</div>
+</div>
+<p>As listeners get used to a sound, its heaviness also changes, which Andrew Scheps illustrated with a memory from his youth. When AC/DC’s ‘Back in Black’ (1980) came out, it was the heaviest thing he could imagine, whereas to him it now sounds like a pop record. ‘You get used to something, and it’s no longer heavy’, he said. Surprise is therefore part of the effect, and the search for something heavier than before may be one reason why metal has kept developing. Dave Otero, by contrast, finds early Black Sabbath songs as heavy as ever and sees newer forms of heaviness as having grown from their roots.</p>
+<h2 id="performance-and-composition-come-first">Performance and composition come first</h2>
+<p>All eight producers agreed that a good mix depends on a good performance. Strong playing gives a production impact and punch<sup id="ref-1"><a href="#endnote-1">1</a></sup>, and it allows a more natural sound that keeps the expression of the musicians. Weak playing, by contrast, becomes more obvious the clearer the production is.</p>
+<p>Songwriting and arrangement matter just as much as the performance. For Jens Bogren, a song written to be heavy could be shaped ‘in a hundred different ways’ and still be as heavy. Several producers also pointed to contrast, as changes in dynamics, tempo, and rhythm prepare the listener for the heaviest moments. A film builds towards a climax in much the same way, and we call such shaping <em>sonic storytelling</em>.</p>
+<h2 id="slow-low-and-dense">Slow, low, and dense</h2>
+<p>If subgenres and personal taste are set aside, nearly all producers agreed on a rough formula, according to which metal is heaviest when it is slow, low, and dense. <em>Slow</em> leaves time for each hit, <em>low</em> refers to the bass end of the spectrum, and <em>dense</em> describes a full frequency spectrum rather than many notes. Breakdowns show how the three work together. Their half-time feel leaves room for low frequencies<sup id="ref-2"><a href="#endnote-2">2</a></sup> to bloom, while guitars and bass fill the spectrum.</p>
+<p>On tempo, the clearest statement came from Buster Odeholm, who said that ‘if you’re talking about being as heavy as possible, then slower is definitely the way to go’. Scheps heard the same effect in ‘In Solitude’ where the drums drop to half-time, ‘That’s, to me, when the track just drops and gets really heavy because, again, you have the room in the mix’. He added that the slower section also releases the tension built up before it, so contrast is at work as well as tempo. Otero, on the other hand, finds that ‘the most extreme blast of the song’ can also be its heaviest moment, provided that the song leads up to it.</p>
+<ListeningExample example="ch04-space" question={<><p>Both clips come from the first pre-chorus in Fredrik Nordström’s mix. The guitars play similar parts, first over a blast beat and then in half-time. Which part sounds heavier to you, and what do you notice about the kick and the low end?</p></>} answer={<><p>With fewer hits, each kick and snare has time to sound out before the next one follows, so attack and decay are easier to hear. The arrangement changes as well and is part of the effect. We find the half-time part heavier, although the blast beat feels more frantic. You may hear it differently.</p></>}><h3>Listen: what changes when the hits have more space?</h3></ListeningExample>
+<p>Across the interviews, mixing metal came down to finding a balance. Producers weigh technical precision against emotional expression, clarity against density, and the identity of each instrument against the impact of the whole band. The right balance is different for every production, and finding it is both the challenge and the art of heavy mixing.</p>
+<aside className="sidebar-box">
+<h3>Try this</h3>
+<p>Before you read about the individual approaches, choose two or three of your favourite metal albums and find the heaviest moment on each. Is it slow, low, and dense? What comes before it? Note how sonic weight, emotional intensity, performance, and song structure contribute, and keep your notes for the chapters that follow.</p>
+</aside>
+<aside className="sidebar-box">
+<h3>Rules of thumb</h3>
+<ul>
+<li>Think of heaviness as something that works on the body and the mind, and that depends on the song and the performance as much as on sound.</li>
+<li>Use <em>slow, low, and dense</em> as a checklist, and weigh it against clarity, articulation, and what the music wants to say.</li>
+<li>Look for a balance between density and definition, because too much of either can weaken the impression of heaviness.</li>
+<li>Create contrast. A section hits harder after something lighter than after constant intensity.</li>
+</ul>
+</aside>
+<h2 id="endnotes">Endnotes</h2>
+<ol className="endnotes">
+<li id="endnote-1">The perceived force of an attack, helped by clear transients. In this guide, <em>punch</em> refers to the attack of a sound and <em>weight</em> to its low-frequency mass. <a className="backref" href="#ref-1">↩</a></li>
+<li id="endnote-2">The bass range of the frequency spectrum. A 60 Hz tone needs about 17 milliseconds for a single cycle, whereas a 1,000 Hz tone needs only one. <a className="backref" href="#ref-2">↩</a></li>
+</ol>
+<aside className="citation-box" aria-label="Citation and Licence">
           <strong>Citation</strong>
-          <p>Please cite as: Jan-Peter Herbst &amp; Mark Mynett (2025). <em>Heaviness in Metal Music Production: A Practical Guide</em>. Self-Published, <a href="https://himmp.net" target="_blank" rel="noopener noreferrer">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608064" target="_blank" rel="noopener noreferrer">10.5281/zenodo.17608064</a>.</p>
+          <p><span data-guide-version-line="">Version 2.0, 29 December 2026</span></p>
+          <p>Please cite as: <span data-guide-citation="">Jan-Peter Herbst &amp; Mark Mynett (2026). <em>Heaviness in Metal Music Production: A Practical Guide</em> (Version 2.0). Self-published, <a href="https://himmp.net">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608063">10.5281/zenodo.17608063</a>.</span></p>
           <strong>Copyright &amp; Licence</strong>
           <p>© 2025 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
         </aside>

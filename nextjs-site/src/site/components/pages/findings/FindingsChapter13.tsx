@@ -23,9 +23,9 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter13Headings: FindingsChapterHeading[] = [
-  { id: "bridging-the-philosophical-divide", text: "Bridging the philosophical divide" },
-  { id: "beyond-western-production-paradigms", text: "Beyond Western production paradigms" },
-  { id: "the-enduring-fundamentals", text: "The enduring fundamentals" }
+  { id: "mixing-the-approaches", text: "Mixing the approaches" },
+  { id: "listening-beyond-europe-and-north-america", text: "Listening beyond Europe and North America" },
+  { id: "what-is-likely-to-stay", text: "What is likely to stay" }
 ];
 
 export function FindingsChapter13() {
@@ -36,7 +36,7 @@ export function FindingsChapter13() {
       <div className="container">
         <div className="hero-content">
           <h1 className="hero-title">Chapter 13: Future directions: the evolving pursuit of heaviness</h1>
-          <p className="hero-text">Concluding thoughts and future horizons for heavy production.</p>
+          <p className="hero-text">What may change in heavy production, and what is likely to stay.</p>
         </div>
       </div>
     </section>
@@ -63,33 +63,41 @@ export function FindingsChapter13() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'13'" } as Record<string, string>}>
-        <p>As metal music production continues to develop, the philosophical divide between naturalistic and hyperreal approaches seems likely to persist; though it will be in increasingly nuanced forms. Several trends suggest where the pursuit of heaviness might lead in the coming years:</p>
-
-        <h2 id="bridging-the-philosophical-divide">Bridging the philosophical divide</h2>
-        <p>While this research identified naturalistic and hyperreal approaches, the most innovative producers already incorporate elements of both approaches. Middleton’s observation that ‘I always chase perfection in editing, but I know when it just sounds fake’ suggests an emerging hybrid philosophy that values technical precision without sacrificing emotional impact.</p>
-        <p>This balanced approach seems particularly significant as metal continues to diversify. Technical subgenres may continue pushing the boundaries of precision and production complexity, while more traditional styles might rediscover the value of naturalistic production; with both approaches borrowing selective techniques from each other.</p>
-
-        <h2 id="beyond-western-production-paradigms">Beyond Western production paradigms</h2>
-        <p>A significant limitation of current metal production discourse is its focus on Western perspectives. As metal continues to flourish globally, from Asia to South America, and from India to the Middle East, new production aesthetics are emerging that challenge conventional Western approaches to heaviness.</p>
-
-        <h2 id="the-enduring-fundamentals">The enduring fundamentals</h2>
-        <p>Despite the continuous advancement of technology and technique, the core insights from this research suggest certain fundamentals of heaviness will endure: the essential role of composition and performance, the importance of dynamic contrast, and the delicate balance between clarity and power. As Bogren noted, ‘You could get a heavy song... and shape it in a hundred different ways, and it could still be as heavy’.</p>
-        <p>Perhaps the most valuable takeaway for the future of metal production is not any specific technique but the philosophical understanding that heaviness ultimately resides in the emotional impact of music, which relies on the enduring fundamentals of composition, performance, and dynamic contrast. Whether achieved through pristine hyperreal production or raw naturalistic capture, the pursuit of heaviness continues to drive metal’s sonic innovation, and it likely will for generations to come.</p>
-        <p><a className="read-more" href="../audio.html">Access the full dataset &rarr;</a></p>
-
-        <aside className="sidebar-box">
-          <h3>Key heuristics</h3>
-          <ul>
-            <li>Treat current norms of heaviness as temporary waypoints, not final destinations; assume expectations will continue to shift.</li>
-            <li>Experiment with new tools and formats (AI-assisted workflows, immersive audio, novel distortion and dynamics processing) but evaluate them against foundational principles of impact, clarity, and emotion.</li>
-            <li>Broaden your reference pool beyond a single scene or region, drawing on diverse metal practices to avoid aesthetic stagnation.</li>
-            <li>Document your experiments and their outcomes so your own practice becomes a living case study in how heaviness evolves over time.</li>
-          </ul>
-        </aside>
-
-        <aside className="citation-box" aria-label="Citation and Licence">
+<p>Metal production will keep changing, and our study shows only one moment in this process. Three developments seem particularly worth watching, although each of them is an expectation and not a finding.</p>
+<h2 id="mixing-the-approaches">Mixing the approaches</h2>
+<p>The naturalistic and the hyperreal approach are likely to persist, but the boundary between them is already blurred. All eight producers combined modern tools with respect for the performance in some way. Middleton, whose mix is among the most constructed of the study, expressed the balance that many of them seek.</p>
+<blockquote className="pull-quote">
+<div className="pull-quote-content">
+<p>‘You can overdo the guitars; you can over-edit them. I always chase perfection, but to a limit when it sounds fake.’</p>
+<footer>Josh Middleton</footer>
+</div>
+<div className="pull-quote-photo">
+<img src="../assets/images/people/Middleton.jpg" alt="Josh Middleton" loading="lazy" />
+</div>
+</blockquote>
+<p>As metal diversifies further, some subgenres may push precision to new extremes while others rediscover the sound of a band in a room. Each can borrow from the other. Tools that adapt to the performance, for instance, could make it easier to control the low end without losing human feel.</p>
+<h2 id="listening-beyond-europe-and-north-america">Listening beyond Europe and North America</h2>
+<p>Our study included producers from the United Kingdom, Sweden, and the United States, and all of them are men. It therefore reflects a well-established part of metal production and leaves out others, although metal is recorded across Asia, Latin America, Africa, and the Middle East, where musicians work with their own resources and traditions. Research on their ideas of heaviness could change the picture presented in this guide.</p>
+<h2 id="what-is-likely-to-stay">What is likely to stay</h2>
+<p>New technology will offer further ways of making music heavier, or at least different. Formats such as immersive audio and tools based on machine learning are already finding their way into studios. Whether they become part of the sound of metal will depend on what musicians and listeners make of them.</p>
+<p>Less likely to change than the tools are the convictions that the producers shared. A heavy production begins with a strong song and a committed performance, it needs contrast, and it has to balance clarity with power. How producers reach these aims will remain open, and the eight mixes suggest that the search for heaviness is unlikely to end with a final formula.</p>
+<aside className="sidebar-box">
+<h3>Try this</h3>
+<p>Choose a recent metal release from a region or scene that you do not know well. Describe how it creates heaviness using the ideas from this guide, and note where they do not fit. Those gaps are a good place to begin exploring.</p>
+</aside>
+<aside className="sidebar-box">
+<h3>Rules of thumb</h3>
+<ul>
+<li>Expect today’s standards of heaviness to change.</li>
+<li>Try new tools and formats, and judge them by impact, clarity, and emotion.</li>
+<li>Listen beyond a single scene or region to hear approaches that your usual references leave out.</li>
+<li>Keep notes on your experiments, so that your own work shows how your idea of heaviness develops.</li>
+</ul>
+</aside>
+<aside className="citation-box" aria-label="Citation and Licence">
           <strong>Citation</strong>
-          <p>Please cite as: Jan-Peter Herbst &amp; Mark Mynett (2025). <em>Heaviness in Metal Music Production: A Practical Guide</em>. Self-Published, <a href="https://himmp.net" target="_blank" rel="noopener noreferrer">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608064" target="_blank" rel="noopener noreferrer">10.5281/zenodo.17608064</a>.</p>
+          <p><span data-guide-version-line="">Version 2.0, 29 December 2026</span></p>
+          <p>Please cite as: <span data-guide-citation="">Jan-Peter Herbst &amp; Mark Mynett (2026). <em>Heaviness in Metal Music Production: A Practical Guide</em> (Version 2.0). Self-published, <a href="https://himmp.net">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608063">10.5281/zenodo.17608063</a>.</span></p>
           <strong>Copyright &amp; Licence</strong>
           <p>© 2025 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
         </aside>

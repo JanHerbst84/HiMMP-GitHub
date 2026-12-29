@@ -1,6 +1,9 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { fillGuideMarkers, readGuideVersion } from './check-guide-version.mjs';
+
+import { listeningExampleOpening } from './lib/listening-example-markup.mjs';
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(scriptDir, '../..');
@@ -10,6 +13,7 @@ const componentsDir = path.join(repoRoot, 'nextjs-site/src/site/components/pages
 // from what this script would generate, so hand edits cannot go unnoticed.
 const checkOnly = process.argv.includes('--check');
 const stale = [];
+const guide = readGuideVersion();
 
 const chapters = [
   { slug: '01-introduction', component: 'FindingsChapter01' },
@@ -279,18 +283,58 @@ function substituteMixEmbeds(jsx, mixEmbeds) {
   });
 }
 
+// Listening examples are an opt-in source marker. The question and answer
+// cross into JSX as nodes, so their inline markup and paragraph breaks survive.
+function convertListeningExamples(html, sourcePath) {
+  let found = false;
+  const open = new RegExp(listeningExampleOpening, "gi");
+  const blocks = [];
+  let cursor = 0;
+  for (let match; (match = open.exec(html));) {
+    const [tag, example] = match;
+    const start = match.index + tag.length;
+    const divs = /<div\b[^>]*>|<\/div\s*>/gi;
+    divs.lastIndex = start;
+    let depth = 1;
+    let end;
+    while (depth && (end = divs.exec(html))) depth += end[0].startsWith('</') ? -1 : 1;
+    const invalid = () => new Error(`Malformed listening example "${example}" in ${sourcePath}`);
+    if (!end || depth) throw invalid();
+
+    const inner = html.slice(start, end.index).trim();
+    const heading = inner.match(/^<h3\b[^>]*>[^]*?<\/h3>/i);
+    const content = heading && inner.slice(heading[0].length).trim();
+    const answer = content && content.match(/<div\s+class="listening-answer"\s*>([^]*)<\/div>\s*$/i);
+    if (!heading || !answer) throw invalid();
+    const question = content.slice(0, answer.index).trim();
+    const questionDiv = question.match(/^<div\s+class="listening-question"\s*>([^]*)<\/div>$/i);
+    const paragraphs = questionDiv ? questionDiv[1] : question.replaceAll(' class="listening-question"', '');
+    if (!paragraphs.trim() || !answer[1].trim()) throw invalid();
+
+    blocks.push(html.slice(cursor, match.index));
+    blocks.push(`<ListeningExample example="${example}" question={<>${paragraphs}</>} answer={<>${answer[1]}</>}>${heading[0]}</ListeningExample>`);
+    found = true;
+    cursor = divs.lastIndex;
+    open.lastIndex = cursor;
+  }
+  blocks.push(html.slice(cursor));
+  return { html: blocks.join(''), found };
+}
+
 /*
- * Site review 2026-09 (slice D): figures under `Figures/` become
+ * Site review 2026-09 (slice D): top-level figures under `Figures/` become
  * `<ChapterFigure>` calls, which serve the WebP derivative from
  * `scripts/optimize-figures.mjs` with intrinsic width/height and keep the
  * original as fallback and full-resolution link. Other content images
  * (producer portraits) get `loading="lazy"`, which also stops React from
- * emitting `<link rel="preload">` for them. Chapter hero backgrounds use
+ * emitting `<link rel="preload">` for them. This includes the web-sized
+ * assets under `Figures/v2/`, which sit outside the derivative manifest.
+ * Chapter hero backgrounds use
  * the cover's WebP derivative.
  */
 function optimiseImages(jsx) {
   let hasFigures = false;
-  let out = jsx.replace(/<img\s+src="(Figures\/[^"]+)"([^>]*?)\s*\/>/g, (_m, src, rest) => {
+  let out = jsx.replace(/<img\s+src="(Figures\/[^"/]+)"([^>]*?)\s*\/>/g, (_m, src, rest) => {
     const alt = rest.match(/\balt="([^"]*)"/);
     if (!alt) throw new Error(`figure without alt text: ${src}`);
     const className = rest.match(/\bclassName="([^"]*)"/);
@@ -320,12 +364,13 @@ for (const { slug, component } of chapters) {
   // Bake h2 IDs first so the headings list and the JSX share the same
   // ids. `injectH2Ids` runs again inside `convertMain` but it is
   // idempotent — pre-existing ids survive the second pass.
-  const bodyWithIds = injectH2Ids(body);
+  const bodyWithIds = injectH2Ids(fillGuideMarkers(body, guide));
   // D-3-a — extract mix-comparison-player blocks and replace with
   // placeholders that survive convertMain unchanged. After conversion
   // we substitute the placeholders with React component invocations.
   const { html: bodyWithEmbedsExtracted, mixEmbeds } = extractMixEmbeds(bodyWithIds, sourcePath);
-  const rawJsx = convertMain(bodyWithEmbedsExtracted);
+  const listening = convertListeningExamples(bodyWithEmbedsExtracted, sourcePath);
+  const rawJsx = convertMain(listening.html);
   const { jsx, hasFigures } = optimiseImages(substituteMixEmbeds(rawJsx, mixEmbeds));
   const hasMixEmbeds = mixEmbeds.length > 0;
 
@@ -355,6 +400,9 @@ for (const { slug, component } of chapters) {
   }
   if (hasMixEmbeds) {
     importLines.push(`import { MixComparisonEmbed } from "@/src/site/components/MixComparisonEmbed";`);
+  }
+  if (listening.found) {
+    importLines.push(`import { ListeningExample } from "@/src/site/components/ListeningExample";`);
   }
   const importBlock = importLines.length ? importLines.join('\n') + '\n\n' : '';
 

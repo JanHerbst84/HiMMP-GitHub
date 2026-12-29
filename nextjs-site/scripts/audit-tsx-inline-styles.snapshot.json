@@ -414,7 +414,7 @@
   },
   {
     "file": "src/site/components/pages/FindingsIndexPage.tsx",
-    "line": 17,
+    "line": 18,
     "expr": "{ camel: \"val\" }",
     "entries": [
       {
@@ -427,12 +427,12 @@
   {
     "file": "src/site/components/pages/FindingsIndexPage.tsx",
     "line": 33,
-    "expr": "{ backgroundImage: \"url('findings/Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "expr": "{ backgroundImage: \"url('findings/Figures/0_Cover.jpg')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
         "kind": "kv",
         "key": "backgroundImage",
-        "value": "\"url('findings/Figures/web/0_Cover.webp')\""
+        "value": "\"url('findings/Figures/0_Cover.jpg')\""
       },
       {
         "kind": "kv",
@@ -448,30 +448,6 @@
         "kind": "kv",
         "key": "position",
         "value": "\"relative\""
-      }
-    ]
-  },
-  {
-    "file": "src/site/components/pages/FindingsIndexPage.tsx",
-    "line": 54,
-    "expr": "{ marginTop: \"1rem\" }",
-    "entries": [
-      {
-        "kind": "kv",
-        "key": "marginTop",
-        "value": "\"1rem\""
-      }
-    ]
-  },
-  {
-    "file": "src/site/components/pages/FindingsIndexPage.tsx",
-    "line": 213,
-    "expr": "{ textAlign: \"center\" }",
-    "entries": [
-      {
-        "kind": "kv",
-        "key": "textAlign",
-        "value": "\"center\""
       }
     ]
   },
@@ -1488,158 +1464,6 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter05.tsx",
-    "line": 33,
-    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
-    "entries": [
-      {
-        "kind": "kv",
-        "key": "backgroundImage",
-        "value": "\"url('Figures/web/0_Cover.webp')\""
-      },
-      {
-        "kind": "kv",
-        "key": "backgroundSize",
-        "value": "\"cover\""
-      },
-      {
-        "kind": "kv",
-        "key": "backgroundPosition",
-        "value": "\"center\""
-      },
-      {
-        "kind": "kv",
-        "key": "position",
-        "value": "\"relative\""
-      }
-    ]
-  },
-  {
-    "file": "src/site/components/pages/findings/FindingsChapter05.tsx",
-    "line": 64,
-    "expr": "{ \"--chapter\": \"'5'\" } as Record<string, string>",
-    "entries": [
-      {
-        "kind": "complex",
-        "text": "{ \"--chapter\": \"'5'\" } as Record<string, string>"
-      }
-    ]
-  },
-  {
-    "file": "src/site/components/pages/findings/FindingsChapter06.tsx",
-    "line": 34,
-    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
-    "entries": [
-      {
-        "kind": "kv",
-        "key": "backgroundImage",
-        "value": "\"url('Figures/web/0_Cover.webp')\""
-      },
-      {
-        "kind": "kv",
-        "key": "backgroundSize",
-        "value": "\"cover\""
-      },
-      {
-        "kind": "kv",
-        "key": "backgroundPosition",
-        "value": "\"center\""
-      },
-      {
-        "kind": "kv",
-        "key": "position",
-        "value": "\"relative\""
-      }
-    ]
-  },
-  {
-    "file": "src/site/components/pages/findings/FindingsChapter06.tsx",
-    "line": 65,
-    "expr": "{ \"--chapter\": \"'6'\" } as Record<string, string>",
-    "entries": [
-      {
-        "kind": "complex",
-        "text": "{ \"--chapter\": \"'6'\" } as Record<string, string>"
-      }
-    ]
-  },
-  {
-    "file": "src/site/components/pages/findings/FindingsChapter07.tsx",
-    "line": 38,
-    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
-    "entries": [
-      {
-        "kind": "kv",
-        "key": "backgroundImage",
-        "value": "\"url('Figures/web/0_Cover.webp')\""
-      },
-      {
-        "kind": "kv",
-        "key": "backgroundSize",
-        "value": "\"cover\""
-      },
-      {
-        "kind": "kv",
-        "key": "backgroundPosition",
-        "value": "\"center\""
-      },
-      {
-        "kind": "kv",
-        "key": "position",
-        "value": "\"relative\""
-      }
-    ]
-  },
-  {
-    "file": "src/site/components/pages/findings/FindingsChapter07.tsx",
-    "line": 69,
-    "expr": "{ \"--chapter\": \"'7'\" } as Record<string, string>",
-    "entries": [
-      {
-        "kind": "complex",
-        "text": "{ \"--chapter\": \"'7'\" } as Record<string, string>"
-      }
-    ]
-  },
-  {
-    "file": "src/site/components/pages/findings/FindingsChapter08.tsx",
-    "line": 37,
-    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
-    "entries": [
-      {
-        "kind": "kv",
-        "key": "backgroundImage",
-        "value": "\"url('Figures/web/0_Cover.webp')\""
-      },
-      {
-        "kind": "kv",
-        "key": "backgroundSize",
-        "value": "\"cover\""
-      },
-      {
-        "kind": "kv",
-        "key": "backgroundPosition",
-        "value": "\"center\""
-      },
-      {
-        "kind": "kv",
-        "key": "position",
-        "value": "\"relative\""
-      }
-    ]
-  },
-  {
-    "file": "src/site/components/pages/findings/FindingsChapter08.tsx",
-    "line": 60,
-    "expr": "{ \"--chapter\": \"'8'\" } as Record<string, string>",
-    "entries": [
-      {
-        "kind": "complex",
-        "text": "{ \"--chapter\": \"'8'\" } as Record<string, string>"
-      }
-    ]
-  },
-  {
-    "file": "src/site/components/pages/findings/FindingsChapter09.tsx",
     "line": 35,
     "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
@@ -1666,8 +1490,160 @@
     ]
   },
   {
-    "file": "src/site/components/pages/findings/FindingsChapter09.tsx",
+    "file": "src/site/components/pages/findings/FindingsChapter05.tsx",
     "line": 66,
+    "expr": "{ \"--chapter\": \"'5'\" } as Record<string, string>",
+    "entries": [
+      {
+        "kind": "complex",
+        "text": "{ \"--chapter\": \"'5'\" } as Record<string, string>"
+      }
+    ]
+  },
+  {
+    "file": "src/site/components/pages/findings/FindingsChapter06.tsx",
+    "line": 35,
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "entries": [
+      {
+        "kind": "kv",
+        "key": "backgroundImage",
+        "value": "\"url('Figures/web/0_Cover.webp')\""
+      },
+      {
+        "kind": "kv",
+        "key": "backgroundSize",
+        "value": "\"cover\""
+      },
+      {
+        "kind": "kv",
+        "key": "backgroundPosition",
+        "value": "\"center\""
+      },
+      {
+        "kind": "kv",
+        "key": "position",
+        "value": "\"relative\""
+      }
+    ]
+  },
+  {
+    "file": "src/site/components/pages/findings/FindingsChapter06.tsx",
+    "line": 66,
+    "expr": "{ \"--chapter\": \"'6'\" } as Record<string, string>",
+    "entries": [
+      {
+        "kind": "complex",
+        "text": "{ \"--chapter\": \"'6'\" } as Record<string, string>"
+      }
+    ]
+  },
+  {
+    "file": "src/site/components/pages/findings/FindingsChapter07.tsx",
+    "line": 40,
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "entries": [
+      {
+        "kind": "kv",
+        "key": "backgroundImage",
+        "value": "\"url('Figures/web/0_Cover.webp')\""
+      },
+      {
+        "kind": "kv",
+        "key": "backgroundSize",
+        "value": "\"cover\""
+      },
+      {
+        "kind": "kv",
+        "key": "backgroundPosition",
+        "value": "\"center\""
+      },
+      {
+        "kind": "kv",
+        "key": "position",
+        "value": "\"relative\""
+      }
+    ]
+  },
+  {
+    "file": "src/site/components/pages/findings/FindingsChapter07.tsx",
+    "line": 71,
+    "expr": "{ \"--chapter\": \"'7'\" } as Record<string, string>",
+    "entries": [
+      {
+        "kind": "complex",
+        "text": "{ \"--chapter\": \"'7'\" } as Record<string, string>"
+      }
+    ]
+  },
+  {
+    "file": "src/site/components/pages/findings/FindingsChapter08.tsx",
+    "line": 39,
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "entries": [
+      {
+        "kind": "kv",
+        "key": "backgroundImage",
+        "value": "\"url('Figures/web/0_Cover.webp')\""
+      },
+      {
+        "kind": "kv",
+        "key": "backgroundSize",
+        "value": "\"cover\""
+      },
+      {
+        "kind": "kv",
+        "key": "backgroundPosition",
+        "value": "\"center\""
+      },
+      {
+        "kind": "kv",
+        "key": "position",
+        "value": "\"relative\""
+      }
+    ]
+  },
+  {
+    "file": "src/site/components/pages/findings/FindingsChapter08.tsx",
+    "line": 62,
+    "expr": "{ \"--chapter\": \"'8'\" } as Record<string, string>",
+    "entries": [
+      {
+        "kind": "complex",
+        "text": "{ \"--chapter\": \"'8'\" } as Record<string, string>"
+      }
+    ]
+  },
+  {
+    "file": "src/site/components/pages/findings/FindingsChapter09.tsx",
+    "line": 38,
+    "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
+    "entries": [
+      {
+        "kind": "kv",
+        "key": "backgroundImage",
+        "value": "\"url('Figures/web/0_Cover.webp')\""
+      },
+      {
+        "kind": "kv",
+        "key": "backgroundSize",
+        "value": "\"cover\""
+      },
+      {
+        "kind": "kv",
+        "key": "backgroundPosition",
+        "value": "\"center\""
+      },
+      {
+        "kind": "kv",
+        "key": "position",
+        "value": "\"relative\""
+      }
+    ]
+  },
+  {
+    "file": "src/site/components/pages/findings/FindingsChapter09.tsx",
+    "line": 69,
     "expr": "{ \"--chapter\": \"'9'\" } as Record<string, string>",
     "entries": [
       {
@@ -1678,7 +1654,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter10.tsx",
-    "line": 36,
+    "line": 37,
     "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
@@ -1705,7 +1681,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter10.tsx",
-    "line": 67,
+    "line": 68,
     "expr": "{ \"--chapter\": \"'10'\" } as Record<string, string>",
     "entries": [
       {
@@ -1716,7 +1692,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter11.tsx",
-    "line": 36,
+    "line": 38,
     "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
@@ -1743,7 +1719,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter11.tsx",
-    "line": 67,
+    "line": 69,
     "expr": "{ \"--chapter\": \"'11'\" } as Record<string, string>",
     "entries": [
       {
@@ -1754,7 +1730,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter12.tsx",
-    "line": 34,
+    "line": 35,
     "expr": "{ backgroundImage: \"url('Figures/web/0_Cover.webp')\", backgroundSize: \"cover\", backgroundPosition: \"center\", position: \"relative\" }",
     "entries": [
       {
@@ -1781,7 +1757,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter12.tsx",
-    "line": 65,
+    "line": 66,
     "expr": "{ \"--chapter\": \"'12'\" } as Record<string, string>",
     "entries": [
       {
@@ -1868,7 +1844,7 @@
   },
   {
     "file": "src/site/components/pages/findings/FindingsChapter14.tsx",
-    "line": 124,
+    "line": 104,
     "expr": "{ color: \"var(--medium-gray)\" }",
     "entries": [
       {

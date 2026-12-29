@@ -14,6 +14,7 @@
  */
 import { ChapterFigure } from "@/src/site/components/ChapterFigure";
 import { MixComparisonEmbed } from "@/src/site/components/MixComparisonEmbed";
+import { ListeningExample } from "@/src/site/components/ListeningExample";
 
 export type FindingsChapterHeading = { id: string; text: string };
 
@@ -24,9 +25,11 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter09Headings: FindingsChapterHeading[] = [
-  { id: "guitar-tone-development", text: "Guitar tone development" },
-  { id: "bass-guitar-processing", text: "Bass guitar processing" },
-  { id: "practical-implementation", text: "Practical implementation" }
+  { id: "finding-the-guitar-tone", text: "Finding the guitar tone" },
+  { id: "keeping-palm-mutes-under-control", text: "Keeping palm mutes under control" },
+  { id: "how-low-should-the-guitars-reach", text: "How low should the guitars reach?" },
+  { id: "making-guitars-wide", text: "Making guitars wide" },
+  { id: "shaping-the-bass", text: "Shaping the bass" }
 ];
 
 export function FindingsChapter09() {
@@ -37,7 +40,7 @@ export function FindingsChapter09() {
       <div className="container">
         <div className="hero-content">
           <h1 className="hero-title">Chapter 9: Guitar &amp; bass engineering</h1>
-          <p className="hero-text">Low-end management, dynamic EQ, and the wall of sound.</p>
+          <p className="hero-text">Controlling the low end, shaping distortion, and building a wall of sound.</p>
         </div>
       </div>
     </section>
@@ -64,65 +67,52 @@ export function FindingsChapter09() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'9'" } as Record<string, string>}>
-        <p>Guitar and bass processing form the tonal centre of metal music production, as they occupy the majority of the frequency spectrum and define the music's textural character. Our research documented different approaches to engineering these instruments, with specific techniques that varied dramatically between producers, yet shared common conceptual foundations.</p>
-
-        <h2 id="guitar-tone-development">Guitar tone development</h2>
-        <p>All producers agreed that guitar heaviness begins at the source, with appropriate amplification, cabinet selection, and microphone placement. In the 'In Solitude' mix, all producers but Scheps and Exeter reamped the provided DI tracks or used amplifier simulation<sup id="ref-1"><a href="#endnote-1">1</a></sup> to craft their signature high-gain sound, rather than working with pre-recorded guitar tracks (Figure 9.1). This approach emphasises a central principle: in metal production, the foundational guitar tone must be established before mixing begins.</p>
-
-        <div className="figure figure-numbered">
-          <ChapterFigure src="Figures/Fig9.1_Amp1.png" alt="Virtual amplifier simulation in Middleton's mix, using his signature STL Tonality amplifier" />
-          <ChapterFigure src="Figures/Fig9.1_Amp2.png" alt="Virtual amplifier simulation - additional view" />
-          <div className="figure-caption">Virtual amplifier simulation in Middleton's mix, using his signature STL Tonality amplifier.</div>
-        </div>
-
-        <p>Several key approaches to guitar processing were observed:</p>
-        <ul>
-          <li><strong>Dynamic Low-End Management:</strong> Most producers applied multiband compression or dynamic EQ<sup id="ref-2"><a href="#endnote-2">2</a></sup> on guitars, which targets frequencies below 200 Hz. This technique, used by producers like Fredrik Nordström as early as in the early 1990s, addresses a great challenge in heavy music: palm-muted guitar creates overwhelming low-frequency energy that can mask<sup id="ref-3"><a href="#endnote-3">3</a></sup> bass guitar and kick drum.</li>
-        </ul>
-
-        <p>'I would compress the bass frequencies of the guitar whenever the guitarist palm-mutes and causes a low-end build-up', Nordström explained. 'In practice, I set a multiband compressor on guitars that kicks in around &lt;200 Hz whenever needed to reduce ~2-3 dB on chugging parts'. This selective compression maintains guitar heaviness while creating space for other elements to cut through.</p>
-
-        <aside className="sidebar-box">
-          <strong>Sidebar: Understanding the chugging problem</strong>
-          <p>Palm‑muted passages create substantial low‑frequency energy that can mask bass and kick. Solutions range from frequency‑specific dynamic EQ to sidechain networks. Controlling this interaction is essential for clarity and power in modern metal production.</p>
-        </aside>
-        <blockquote className="pull-quote">
-          <div className="pull-quote-content">
-            <p>"I try to get rid of bass in the rhythm guitars; that's just like the bass's own area. That's where it is together with the bass drum. And if they work together, you can hear the bass and also hear the bass drum and punch in the bass drum."</p>
-            <footer>— Fredrik Nordström</footer>
-          </div>
-          <div className="pull-quote-photo">
-            <img src="../assets/images/people/Nordstrom.jpg" alt="Fredrik Nordström" loading="lazy" />
-          </div>
-        </blockquote>
-
-
-        <ul>
-          <li><strong>Frequency Allocation Philosophy:</strong> Building on the meta-instrument frequency relationships described in <a href="./07-meta-instrument.html">Chapter 7</a>, several producers challenged conventional high-pass filtering<sup id="ref-4"><a href="#endnote-4">4</a></sup> approaches. Middleton high-passed at only 70 Hz, while Getgood filtered at just 60 Hz, allowing guitars to contribute substantially to perceived low-end heaviness.</li>
-        </ul>
-
-        <p>As Andrew Scheps noted, 'In modern metal, guitars often act as much in the low-end as the bass does because bass is distorted and thus has a lot of mid content... their low-end is being borrowed by the guitars'. This inversion of traditional frequency allocation creates the characteristic "wall of sound" effect where guitars and bass blend into a unified low-end mass rather than occupying separate spectral regions.</p>
-
-        <ul>
-          <li><strong>Width Enhancement Strategies:</strong> Stereo guitar treatment revealed another spectrum of approaches. All producers double-tracked rhythm guitars (panning one take left, another right), but with significant variations in implementation. All producers but Odeholm employed quad-tracking<sup id="ref-5"><a href="#endnote-5">5</a></sup> for enhanced thickness. Getgood and Middleton applied psychoacoustic widening techniques<sup id="ref-6"><a href="#endnote-6">6</a></sup> to create a stereo spread that exceeded the natural width of panned guitars. Exeter and Scheps achieved similar width through EQ differentiation: they applied slightly different equalisation to left and right guitar channels, creating a perceived width enhancement without dedicated widening processors (Figures 9.2–9.3).</li>
-        </ul>
-
-        <div className="figure figure-numbered">
-          <ChapterFigure src="Figures/Fig9.2_Symmetrical_Guitar.png" alt="Stereo-widened, symmetrical guitar panning in the mixes of Adam Getgood and Josh Middleton" />
-          <div className="figure-caption">Stereo-widened, symmetrical guitar panning in the mixes of Adam Getgood and Josh Middleton.</div>
-        </div>
-
-        <div className="figure figure-numbered">
-          <ChapterFigure src="Figures/Fig9.3_Asymmetrical_Guitar.png" alt="Different EQ settings in the mixes of Mike Exeter and Andrew Scheps, creating an asymmetrical stereo impression comparably wide to other symmetrical mixes" />
-          <div className="figure-caption">Different EQ settings in the mixes of Mike Exeter and Andrew Scheps, creating an asymmetrical stereo impression comparably wide to other symmetrical mixes.</div>
-        </div>
-
-        <p>Our analysis showed that distinct EQ treatment between channels could create a stereo image as expansive as specialised widening techniques and offer a more transparent alternative to psychoacoustic processing.</p>
-
-        <div className="mix-comparison-embed" aria-label="Interactive mix comparison">
-          <h3>Interactive mix comparison</h3>
-          <p className="embed-intro">A/B low-end management and stereo width strategies across producers.</p>
-          <MixComparisonEmbed note={"Tip: Focus on palm-muted passages and bass definition."} mixes={[
+<p>Guitars and bass occupy much of the spectrum in a metal mix and shape its tone more than any other instruments. The eight producers handled them in quite different ways. Their decisions nevertheless revolve around the same questions, namely how the low end is shared, how much distortion the music can take, and how wide the wall of sound should be.</p>
+<h2 id="finding-the-guitar-tone">Finding the guitar tone</h2>
+<p>A heavy guitar sound begins with the player, the amplifier, the cabinet, and the microphones. For Getgood, EQ should only control a raw sound that already has ‘all of the character that you want’. The producers received recordings through several amplifiers, together with the clean DI signals. Only Exeter and Scheps relied entirely on the recorded amplifiers. The others re-amped some or all of the tracks to obtain a sound of their own, either with hardware, as Otero did, or with amplifier simulations<sup id="ref-1"><a href="#endnote-1">1</a></sup> (Figure 9.1).</p>
+<div className="figure figure-numbered">
+<ChapterFigure src="Figures/Fig9.1_Amp1.png" alt="Software window of a virtual guitar amplifier with its control knobs." />
+<div className="figure-caption"><strong>Figure 9.1:</strong> Amplifier simulation in Middleton’s mix. He used his own signature version of the STL Tonality software.</div>
+</div>
+<p>Bogren’s mix shows how such tones can complement each other. He kept two of the supplied guitars, which were rich in low end but had little midrange, and re-amped the other two so that they would come forward in the midrange. He never listened to these tracks on their own because their only purpose was to complete the mix.</p>
+<h2 id="keeping-palm-mutes-under-control">Keeping palm mutes under control</h2>
+<p>Palm-muted riffs create bursts of low-frequency energy that can mask<sup id="ref-2"><a href="#endnote-2">2</a></sup> the bass and the kick. A static EQ cut would reduce these bursts but also weaken the open chords. Most of the producers therefore used processing that reacts only when the low end builds up, such as multiband compression or dynamic EQ<sup id="ref-3"><a href="#endnote-3">3</a></sup>.</p>
+<p>Nordström, who has worked in this way since the early 1990s, lowered the range below 200 Hz by 2 to 3 dB when the guitars of ‘In Solitude’ played palm mutes. Such modest settings are easy to try, but not every mix needs them. Otero’s boost pedal in front of the amplifier had already done most of the work, and Scheps avoids multiband compression on guitars altogether, as he hears phase problems where the frequency bands meet.</p>
+<blockquote className="pull-quote">
+<div className="pull-quote-content">
+<p>‘Normally, I try to get rid of bass in the rhythm guitars, that’s just like the bass’s own area. That’s where it is together with the bass drum. And if they work together, you can hear the bass and also hear the bass drum and punch in the bass drum.’</p>
+<footer>Fredrik Nordström</footer>
+</div>
+<div className="pull-quote-photo">
+<img src="../assets/images/people/Nordstrom.jpg" alt="Fredrik Nordström" loading="lazy" />
+</div>
+</blockquote>
+<ListeningExample example="ch09-palm" question={<><p>Both producers offer two clips of the same riff, one with the guitars alone and one with all stems together. Middleton used multiband compression on the palm mutes, and Otero relied mainly on his boost pedal. Because the two guitar tones differ as well, the comparison does not isolate the compression. Follow the low end from note to note. Which guitars sound more even, and can you still tell when the band plays?</p></>} answer={<><p>Middleton’s palm mutes sound more controlled, while Otero’s keep more of their natural movement along with considerable low end. With the whole band, bass and kick hide some of this difference, so check such processing in context before you add more of it.</p></>}><h3>Listen: how even are the palm mutes?</h3></ListeningExample>
+<h2 id="how-low-should-the-guitars-reach">How low should the guitars reach?</h2>
+<p>Conventional advice is to remove the lowest frequencies from guitars with a high-pass filter<sup id="ref-4"><a href="#endnote-4">4</a></sup> and leave them to the bass. Several producers set this filter surprisingly low, with Middleton at about 70 Hz and Getgood at 60 Hz. Their guitars then contribute to the weight of the mix, provided that palm mutes are kept in check.</p>
+<p>The bass can meanwhile move upwards because distortion makes it audible above the low end. Scheps pointed out that a distorted bass has presence in the midrange, while its low end ‘is just being borrowed by the guitars in a lot of ways because they’re playing the same parts most of the time’. Which instrument listeners credit with the low end is therefore partly an illusion, and that illusion contributes to the meta-instrument (<a href="./07-meta-instrument.html">Chapter 7</a>).</p>
+<h2 id="making-guitars-wide">Making guitars wide</h2>
+<p>The first source of width is the performance itself, as two separate takes of the same riff differ slightly in timing and tone, so that they sound wide when they are panned left and right. Most producers used all four supplied guitar tracks, which is known as <em>quad-tracking</em><sup id="ref-5"><a href="#endnote-5">5</a></sup>. Odeholm preferred three, one on each side and one in the centre.</p>
+<p>Placement and processing then refine the effect:</p>
+<ul>
+<li><strong>Different positions:</strong> Middleton placed a second pair of guitars slightly closer to the centre, almost 8 dB quieter and with a different cabinet sound. Nordström also moved two darker guitars inwards.</li>
+<li><strong>Different tones:</strong> Exeter and Scheps equalised the left and right guitars differently. The two sides are easier to tell apart, and the image is slightly asymmetrical (Figure 9.3).</li>
+<li><strong>Stereo widening:</strong> Getgood and Bogren added a small amount of artificial width. Getgood set his widener to 1.12, just above the neutral value of 1.</li>
+</ul>
+<div className="figure figure-numbered">
+<ChapterFigure src="Figures/Fig9.2_Symmetrical_Guitar.png" alt="Two stereo displays of the guitars. The energy spreads evenly to the left and right." />
+<div className="figure-caption"><strong>Figure 9.2:</strong> Symmetrical guitar images in the mixes by Adam Getgood and Josh Middleton.</div>
+</div>
+<div className="figure figure-numbered">
+<ChapterFigure src="Figures/Fig9.3_Asymmetrical_Guitar.png" alt="Two stereo displays of the guitars. In each, the energy at high frequencies leans towards one side." />
+<div className="figure-caption"><strong>Figure 9.3:</strong> Asymmetrical guitar images in the mixes by Mike Exeter and Andrew Scheps, who equalised left and right differently.</div>
+</div>
+<p>In our comparison, the mixes with different tones on the left and right were about as wide as those with artificial widening. Width does not depend on a special plugin, and careful choices during recording may already provide it.</p>
+<h3>Compare the full mixes</h3>
+<p>Listen to one palm-muted riff in several of the mixes, and concentrate first on its low end, then on the width of the guitars.</p>
+<div className="mix-comparison-embed" role="group" aria-label="Compare guitars and bass in the nine mixes">
+<h3>Compare guitars and bass in the nine mixes</h3>
+<MixComparisonEmbed note={"Tip: Focus on palm-muted passages and bass definition."} mixes={[
         { src: "../assets/audio/HiMMP.mp3", name: "HiMMP Team", label: "HiMMP" },
         { src: "../assets/audio/Bogren.mp3", name: "Jens Bogren", label: "Bogren" },
         { src: "../assets/audio/Exeter.mp3", name: "Mike Exeter", label: "Exeter" },
@@ -133,12 +123,11 @@ export function FindingsChapter09() {
         { src: "../assets/audio/Otero.mp3", name: "Dave Otero", label: "Otero" },
         { src: "../assets/audio/Scheps.mp3", name: "Andrew Scheps", label: "Scheps" }
       ]} waveformHeights={[69, 40, 59, 50, 46, 67, 62, 84, 62, 85, 76, 72, 90, 78, 73, 92, 78, 65, 92, 80, 92, 70, 92, 66, 88, 69, 81, 73, 69, 86, 68, 92, 83, 77, 89, 76, 62, 60, 74, 92, 51, 79, 59, 46, 79, 53, 78, 72]} />
-        </div>
-
-        <div className="mix-comparison-embed" aria-label="Interactive Guitar Stem Comparison">
-          <h3>Isolated guitar stems comparison</h3>
-          <p className="embed-intro">Compare isolated guitar processing to hear stereo width, low-end management, and tonal characteristics across producers.</p>
-          <MixComparisonEmbed note={"Tip: Listen for palm-mute control, stereo width, and frequency allocation."} mixes={[
+</div>
+<h3>Compare the guitars alone</h3>
+<p>The guitar stems are matched in loudness and reveal brightness, distortion, and stereo image more clearly than the full mixes.</p>
+<div className="mix-comparison-embed" role="group" aria-label="Compare the guitar stems">
+<MixComparisonEmbed note={"Tip: Listen for palm-mute control, stereo width, and frequency allocation."} mixes={[
         { src: "../assets/audio/stems/guitars/himmp.mp3", name: "HiMMP Team", label: "HiMMP" },
         { src: "../assets/audio/stems/guitars/bogren.mp3", name: "Jens Bogren", label: "Bogren" },
         { src: "../assets/audio/stems/guitars/exeter.mp3", name: "Mike Exeter", label: "Exeter" },
@@ -149,26 +138,30 @@ export function FindingsChapter09() {
         { src: "../assets/audio/stems/guitars/otero.mp3", name: "Dave Otero", label: "Otero" },
         { src: "../assets/audio/stems/guitars/scheps.mp3", name: "Andrew Scheps", label: "Scheps" }
       ]} waveformHeights={[65, 47, 66, 46, 51, 51, 67, 82, 58, 86, 74, 73, 72, 71, 91, 66, 92, 88, 75, 68, 75, 90, 92, 74, 74, 84, 92, 90, 92, 92, 81, 85, 67, 92, 83, 69, 77, 80, 56, 87, 75, 73, 62, 83, 48, 51, 45, 63]} />
-        </div>
-
-        <h2 id="bass-guitar-processing">Bass guitar processing</h2>
-        <p>Bass treatment varied considerably between producers, which reflects different conceptual approaches to its role in the meta-instrument:</p>
-        <ul>
-          <li><strong>Extreme Dynamic Control:</strong> All producers applied substantial compression to bass but with varying philosophies. Bogren, Getgood, and Middleton employed aggressive limiting<sup id="ref-7"><a href="#endnote-7">7</a></sup> and multiband compression to create what Odeholm described as a 'sausage of low-end', an extremely consistent dynamic profile where every note maintains identical power regardless of playing dynamics. This approach ensures the bass foundation remains stable throughout various performance techniques.</li>
-        </ul>
-
-        <p>In contrast, Exeter and Scheps exercised more restraint by using automation to manage dynamics rather than heavy compression. 'I rode the fader on the combined bass signal to manage its dynamics, preserving the natural tone', Exeter explained, maintaining more of the original performance character.</p>
-
-        <ul>
-          <li><strong>Split-Band Distortion:</strong> Bass distortion techniques offered a valuable insight into frequency management. Most producers applied distortion selectively to mid and high frequencies while keeping low frequencies relatively clean. Bogren and Middleton exemplified this approach by distorting only the upper harmonics<sup id="ref-8"><a href="#endnote-8">8</a></sup> to maintain clarity in the fundamental range.</li>
-        </ul>
-
-        <p>Odeholm, however, challenged convention by applying 'heavy distortion across the entire bass spectrum', considering it essential for consistency. This technique requires exceptional control to avoid creating mud, but when executed correctly, it creates a bass tone that simultaneously provides low-end foundation and midrange aggression.</p>
-
-        <div className="mix-comparison-embed" aria-label="Interactive Bass Stem Comparison">
-          <h3>Isolated bass stems comparison</h3>
-          <p className="embed-intro">Compare isolated bass processing to hear dynamic control, distortion techniques, and frequency management across producers.</p>
-          <MixComparisonEmbed note={"Tip: Listen for compression consistency, distortion character, and low-end power."} mixes={[
+</div>
+<h2 id="shaping-the-bass">Shaping the bass</h2>
+<p>The multitrack contained several bass sounds, and most producers built theirs from more than one of them. Level, distortion, and the lowest octave received the most attention:</p>
+<ul>
+<li><strong>Steady or moving:</strong> Bogren, Getgood, and Middleton controlled the bass firmly with compression or limiting<sup id="ref-6"><a href="#endnote-6">6</a></sup>. Odeholm wanted his lowest range to become a ‘sausage of low-end’. By contrast, Exeter balanced two bass tracks and left their sum without EQ or compression.</li>
+<li><strong>Layers with separate roles:</strong> Getgood heavily compressed the DI signal to obtain a ‘round, flat low-end’ and left the other four bass tracks we had supplied unchanged, as their distortion provided the character. Bogren began with one amplifier sound and added small amounts of two others, one for ‘gnarl’ and one for the lowest octave.</li>
+<li><strong>Distortion by frequency range:</strong> Middleton compressed the low end and distorted the mids and highs separately, which preserves a clear fundamental<sup id="ref-7"><a href="#endnote-7">7</a></sup>. Odeholm also separates the ranges but distorts both of them, with one channel for the sub-bass and another for the ‘grit’ above it.</li>
+<li><strong>Added sub-bass:</strong> Exeter introduced a synthesised low tone in some sections, so that the bass gained depth without changing its character elsewhere.</li>
+</ul>
+<blockquote className="pull-quote">
+<div className="pull-quote-content">
+<p>‘I’ve found my sound, and I just want all my mixes to have the same quality and the same general vibe to it. And that’s one of the ways I get there to make sure that this bass sound is competing with the other stuff.’</p>
+<footer>Buster Odeholm</footer>
+</div>
+<div className="pull-quote-photo">
+<img src="../assets/images/people/Odeholm.jpg" alt="Buster Odeholm" loading="lazy" />
+</div>
+</blockquote>
+<p>Odeholm was speaking of tone matching, with which he brings a new bass sound close to his earlier mixes. He also stressed that it is only a faster way to get there and ‘not the be-all and end-all’. Bogren and Getgood, by contrast, would rather bring out each band’s own sound.</p>
+<ListeningExample example="ch09-bass" question={<><p>Listen to the bass of Exeter and Odeholm on its own first, and describe each sound in a few words. Then switch to all stems together, without Odeholm’s additional synthesiser stem. How much of your description still applies?</p></>} answer={<><p>Odeholm’s bass is dense and distorted, and part of it spreads across the stereo field. In the mix, it merges with the guitars. Exeter’s is cleaner and carries a good deal of low end, so that it remains a separate foundation below the guitars.</p></>}><h3>Listen: what does the bass do in the mix?</h3></ListeningExample>
+<h3>Compare the bass stems</h3>
+<p>Listen for steadiness, distortion, and low-end weight. Small speakers hide much of the difference, so use headphones or full-range monitors if you can.</p>
+<div className="mix-comparison-embed" role="group" aria-label="Compare the bass stems">
+<MixComparisonEmbed note={"Tip: Listen for compression consistency, distortion character, and low-end power."} mixes={[
         { src: "../assets/audio/stems/bass/himmp.mp3", name: "HiMMP Team", label: "HiMMP" },
         { src: "../assets/audio/stems/bass/bogren.mp3", name: "Jens Bogren", label: "Bogren" },
         { src: "../assets/audio/stems/bass/exeter.mp3", name: "Mike Exeter", label: "Exeter" },
@@ -179,68 +172,35 @@ export function FindingsChapter09() {
         { src: "../assets/audio/stems/bass/otero.mp3", name: "Dave Otero", label: "Otero" },
         { src: "../assets/audio/stems/bass/scheps.mp3", name: "Andrew Scheps", label: "Scheps" }
       ]} waveformHeights={[47, 44, 42, 71, 63, 45, 85, 82, 66, 71, 77, 75, 57, 92, 81, 91, 92, 92, 92, 92, 74, 92, 66, 85, 92, 92, 92, 89, 92, 92, 64, 78, 85, 91, 60, 91, 71, 85, 86, 84, 75, 81, 57, 50, 75, 54, 54, 73]} />
-        </div>
-
-        <h2 id="practical-implementation">Practical implementation</h2>
-        <p>The research documented that regardless of philosophical approach, achieving heavy guitar and bass sounds involves addressing several universal challenges:</p>
-        <ul>
-          <li><strong>Palm-mute control:</strong> Managing the resonant booms that occur during chugging passages through multiband compression or dynamic EQ.</li>
-          <li><strong>Frequency management:</strong> Ensuring kick, bass, and guitar spectra work together rather than competing, whether through regular EQ, multiband compression, or sidechaining.</li>
-          <li><strong>Distortion management:</strong> Applying distortion strategically across frequency bands to maintain both clarity and aggression.</li>
-          <li><strong>Dynamic consistency:</strong> Creating a stable foundation that maintains impact throughout varying performance intensities.</li>
-        </ul>
-
-        <p>The most successful productions addressed these challenges while maintaining the core musical identity of the material, using technology to enhance rather than override the compositional intent.</p>
-
-                <blockquote className="pull-quote">
-          <div className="pull-quote-content">
-            <p>"I've found my sound, and I just want all my mixes to have the same quality and vibe. Tone‑matching ensures the bass guitar in this new song has a similar frequency balance to the bass on my other mixes."</p>
-            <footer>— Buster Odeholm</footer>
-          </div>
-          <div className="pull-quote-photo">
-            <img src="../assets/images/people/Odeholm.jpg" alt="Buster Odeholm" loading="lazy" />
-          </div>
-        </blockquote>
-
-        <aside className="sidebar-box">
-          <strong>Call to action 1</strong>
-          <p>Explore the development of guitar and bass production techniques by comparing the isolated stems from different producers' mixes. Pay particular attention to how each producer balances low-end frequencies between kick, bass, and guitar, and how they manage midrange to prevent masking of other instruments.</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <strong>Call to action 2</strong>
-          <p>Download the guitar and bass DIs from our research archive and experiment with different approaches to frequency allocation and dynamic management. Create one mix using traditional separation techniques and another using meta-instrument concepts, then compare the resulting heaviness and clarity.</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <h3>Key heuristics</h3>
-          <ul>
-            <li>Remember that perceived guitar heaviness often lives in the low-mid and midrange articulation, not just in extended low frequencies.</li>
-            <li>Let bass and guitars share the low-end job intelligently: avoid duplicated energy that creates mud without adding weight.</li>
-            <li>Shape distortion so that it supports note definition and rhythm, rather than turning everything into undifferentiated noise.</li>
-            <li>Build your main rhythm sound in context with drums and vocals, not as a "perfect" isolated tone.</li>
-            <li>Use dynamic tools (multiband compression, dynamic EQ, automation) to keep the wall of sound breathing and shifting with the arrangement.</li>
-          </ul>
-        </aside>
-
-        <h2 id="endnotes">Endnotes</h2>
-        <ol className="endnotes">
-          <li id="endnote-1">Software plugins that replicate hardware amplifiers, cabinets, and microphones. <a className="backref" href="#ref-1">↩</a></li>
-          <li id="endnote-2">Equalisation with compression-like controls for specific frequency bands. <a className="backref" href="#ref-2">↩</a></li>
-          <li id="endnote-3">Overlap with and obscure. <a className="backref" href="#ref-3">↩</a></li>
-          <li id="endnote-4">Removing frequencies below a specific point. <a className="backref" href="#ref-4">↩</a></li>
-          <li id="endnote-5">Recording and blending four takes of the same performance, two tracks per side. <a className="backref" href="#ref-5">↩</a></li>
-          <li id="endnote-6">Processes that create perceived width beyond simple panning. <a className="backref" href="#ref-6">↩</a></li>
-          <li id="endnote-7">A form of compression that prevents signals from exceeding a specified threshold. <a className="backref" href="#ref-7">↩</a></li>
-          <li id="endnote-8">Higher-frequency overtones above the fundamental frequency. <a className="backref" href="#ref-8">↩</a></li>
-        </ol>
-
-
-        <p><a className="read-more" href="../audio.html">Access the full dataset &rarr;</a></p>
-
-        <aside className="citation-box" aria-label="Citation and Licence">
+</div>
+<aside className="sidebar-box">
+<h3>Try this</h3>
+<p>Take the guitar and bass DIs from the <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">HiMMP Research Dataset</a>, and mix one riff twice. Keep guitars and bass clearly separate in the first version, and let them blend in the second. Match the loudness, and compare heaviness as well as clarity.</p>
+</aside>
+<aside className="sidebar-box">
+<h3>Rules of thumb</h3>
+<ul>
+<li>Listen for heaviness in the low mids and in the attack of the pick, as well as in the lowest frequencies.</li>
+<li>Decide how far guitars and bass should share the low end, and check whether the overlap adds weight or only mud.</li>
+<li>Choose distortion that supports the notes and the rhythm.</li>
+<li>Build the rhythm guitar sound together with the drums and the vocals.</li>
+<li>Use dynamic tools and automation so that the wall of sound follows the arrangement.</li>
+</ul>
+</aside>
+<h2 id="endnotes">Endnotes</h2>
+<ol className="endnotes">
+<li id="endnote-1">Software that imitates amplifiers, loudspeaker cabinets, and microphones. <a className="backref" href="#ref-1">↩</a></li>
+<li id="endnote-2">One sound masks another when it makes the other harder to hear, usually because both share the same frequency range. <a className="backref" href="#ref-2">↩</a></li>
+<li id="endnote-3">An equaliser whose boost or cut changes with the level of the signal. <a className="backref" href="#ref-3">↩</a></li>
+<li id="endnote-4">A filter that reduces frequencies below a chosen point, more strongly the further below it they are. <a className="backref" href="#ref-4">↩</a></li>
+<li id="endnote-5">Recording four separate takes of the same part, usually two for each side. <a className="backref" href="#ref-5">↩</a></li>
+<li id="endnote-6">Strong compression that keeps peaks below a set ceiling. <a className="backref" href="#ref-6">↩</a></li>
+<li id="endnote-7">The lowest frequency of a note, which usually determines its pitch. <a className="backref" href="#ref-7">↩</a></li>
+</ol>
+<aside className="citation-box" aria-label="Citation and Licence">
           <strong>Citation</strong>
-          <p>Please cite as: Jan-Peter Herbst &amp; Mark Mynett (2025). <em>Heaviness in Metal Music Production: A Practical Guide</em>. Self-Published, <a href="https://himmp.net" target="_blank" rel="noopener noreferrer">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608064" target="_blank" rel="noopener noreferrer">10.5281/zenodo.17608064</a>.</p>
+          <p><span data-guide-version-line="">Version 2.0, 29 December 2026</span></p>
+          <p>Please cite as: <span data-guide-citation="">Jan-Peter Herbst &amp; Mark Mynett (2026). <em>Heaviness in Metal Music Production: A Practical Guide</em> (Version 2.0). Self-published, <a href="https://himmp.net">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608063">10.5281/zenodo.17608063</a>.</span></p>
           <strong>Copyright &amp; Licence</strong>
           <p>© 2025 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
         </aside>
