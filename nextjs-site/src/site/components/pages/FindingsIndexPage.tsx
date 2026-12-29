@@ -187,7 +187,7 @@ export function FindingsIndexPage() {
                   <p><span data-guide-version-line="">Version 2.0, 29 December 2026</span></p>
                   <p>Please cite as: <span data-guide-citation="">Jan-Peter Herbst &amp; Mark Mynett (2026). <em>Heaviness in Metal Music Production: A Practical Guide</em> (Version 2.0). Self-published, <a href="https://himmp.net">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608063">10.5281/zenodo.17608063</a>.</span></p>
                   <strong>Copyright &amp; Licence</strong>
-                  <p>© 2025 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
+                  <p>© 2025, 2026 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
                 </aside>
             </div>
         </section>
