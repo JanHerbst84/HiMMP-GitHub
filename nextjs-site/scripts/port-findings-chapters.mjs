@@ -139,13 +139,11 @@ function injectH2Ids(html) {
 /*
  * Corrections to the archived chapters, whose original bytes are frozen:
  * - an <aside> placed directly in a list, between two items, is invalid;
- *   it moves inside the item it follows, with its text and order unchanged;
- * - two chapters carry a mis-encoded copyright sign.
+ *   it moves inside the item it follows, with its text and order unchanged.
  */
 function correctSource(html) {
   return html
-    .replace(/<\/li>(\s*<aside\b(?:(?!<\/aside>)[\s\S])*<\/aside>)(?=\s*(?:<li\b|<\/[uo]l>))/g, '$1\n          </li>')
-    .replaceAll('Â©', '©');
+    .replace(/<\/li>(\s*<aside\b(?:(?!<\/aside>)[\s\S])*<\/aside>)(?=\s*(?:<li\b|<\/[uo]l>))/g, '$1\n          </li>');
 }
 
 function convertMain(html) {

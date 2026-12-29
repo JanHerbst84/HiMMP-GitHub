@@ -76,7 +76,6 @@ const TEXT_PARITY_EXEMPT = new Map([
 
 // The archived chapters preserve the original bytes. Expect the corrected
 // copyright line in the export and still compare the rest of each page.
-const COPYRIGHT_CORRECTIONS = new Set(["findings/11-subjective.html", "findings/13-future.html"]);
 
 // Mark only React-owned interface elements. Counting nested tags keeps an
 // adjacent question, answer or player note in the text comparison.
@@ -102,10 +101,7 @@ function removeAudioInterface(html) {
 }
 
 export function mainTextPair(legacy, generated, sourceFile, guide) {
-  let legacyText = visibleText(fillGuideMarkers(extractLegacyMain(legacy, sourceFile), guide));
-  if (COPYRIGHT_CORRECTIONS.has(sourceFile)) {
-    legacyText = legacyText.replace("Â© 2025 Jan-Peter Herbst and Mark Mynett.", "© 2025 Jan-Peter Herbst and Mark Mynett.");
-  }
+  const legacyText = visibleText(fillGuideMarkers(extractLegacyMain(legacy, sourceFile), guide));
   const generatedText = visibleText(removeAudioInterface(extractGeneratedMain(generated, sourceFile)));
   return { legacyText, generatedText };
 }

@@ -896,7 +896,7 @@ test.describe("static export legacy route smoke", () => {
   test("chapter copyright notices render as UTF-8", async ({ page }) => {
     for (const route of ["/findings/11-subjective.html", "/findings/13-future.html"]) {
       await page.goto(route);
-      await expect(page.locator("#main-content").getByText(/^© 2025 Jan-Peter Herbst and Mark Mynett\./)).toBeVisible();
+      await expect(page.locator("#main-content").getByText(/^© 2025, 2026 Jan-Peter Herbst and Mark Mynett\./)).toBeVisible();
     }
   });
 
