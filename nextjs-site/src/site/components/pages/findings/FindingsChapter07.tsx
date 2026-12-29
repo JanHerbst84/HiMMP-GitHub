@@ -14,6 +14,7 @@
  */
 import { ChapterFigure } from "@/src/site/components/ChapterFigure";
 import { MixComparisonEmbed } from "@/src/site/components/MixComparisonEmbed";
+import { ListeningExample } from "@/src/site/components/ListeningExample";
 
 export type FindingsChapterHeading = { id: string; text: string };
 
@@ -24,12 +25,13 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter07Headings: FindingsChapterHeading[] = [
-  { id: "conventional-vs-meta-instrument-mixing", text: "Conventional vs. meta-instrument mixing" },
-  { id: "technical-implementation", text: "Technical implementation" },
-  { id: "the-physics-of-unity", text: "The physics of unity" },
-  { id: "spectral-and-spatial-distribution", text: "Spectral and spatial distribution" },
-  { id: "variations-across-production-philosophies", text: "Variations across production philosophies" },
-  { id: "impact-on-heaviness", text: "Impact on heaviness" }
+  { id: "separate-instruments-or-one-sound", text: "Separate instruments or one sound" },
+  { id: "four-ways-to-blend", text: "Four ways to blend" },
+  { id: "what-alignment-can-and-cannot-do", text: "What alignment can and cannot do" },
+  { id: "who-carries-the-low-end", text: "Who carries the low end" },
+  { id: "guitars-in-the-centre-bass-at-the-sides", text: "Guitars in the centre, bass at the sides" },
+  { id: "comparing-the-mixes", text: "Comparing the mixes" },
+  { id: "what-the-meta-instrument-does-for-heaviness", text: "What the meta-instrument does for heaviness" }
 ];
 
 export function FindingsChapter07() {
@@ -40,7 +42,7 @@ export function FindingsChapter07() {
       <div className="container">
         <div className="hero-content">
           <h1 className="hero-title">Chapter 7: The "meta-instrument" concept</h1>
-          <p className="hero-text">Treating kick, bass, and guitars as a single, unified sonic entity.</p>
+          <p className="hero-text">When guitars, bass, and sometimes drums are heard as one massive sound.</p>
         </div>
       </div>
     </section>
@@ -67,71 +69,58 @@ export function FindingsChapter07() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'7'" } as Record<string, string>}>
-        <p>One of the most significant insights to result from the research was the concept of the <strong>meta-instrument</strong>: a production approach that reframes how instruments interact in heavy music. This concept, while particularly prominent in hyperreal production, has influenced metal mixing across the spectrum and represents a paradigm shift in how engineers conceptualise heaviness.</p>
-
-        <h2 id="conventional-vs-meta-instrument-mixing">Conventional vs. meta-instrument mixing</h2>
-
-        <p><strong>Traditional approach: each instrument as a separate entity.</strong></p>
-        <ul>
-          <li>Each instrument occupies its own frequency space and stereo position.</li>
-          <li>Clear separation between elements (kick handles sub-bass, bass guitar covers bass and low-mids, guitars dominate the midrange).</li>
-          <li>Focus on distinction between elements for clarity.</li>
-        </ul>
-
-        <p><strong>Meta-instrument approach: instruments as components of a unified force.</strong></p>
-        <ul>
-          <li>Guitars, bass, and kick drum function as parts of a single massive sound.</li>
-          <li>Intentional frequency overlap with careful phase relationships.</li>
-          <li>Coordinated dynamic behaviour across instrument groups.</li>
-          <li>Focus on collective impact rather than individual clarity.</li>
-        </ul>
-
-        <h2 id="technical-implementation">Technical implementation</h2>
-        <p>Implementing the meta-instrument approach requires specific technical strategies:</p>
-        <ul>
-          <li><strong>Transient Alignment:</strong> The foundation of the meta-instrument concept is precise rhythmic alignment between instruments. In other words, the same kind of timing care that traditionally applied within the drum kit is now applied across kick, bass, and guitars. Odeholm's sample-level editing approach (detailed in <a href="./06-hyperreal.html">Chapter 6</a>) represents the extreme application of this principle. Even slightly more conservative producers like Getgood and Otero emphasise the importance of aligned attacks for maximum heaviness, though with less microscopic attention to waveform alignment.</li>
-          <li><strong>Complementary Frequency Allocation:</strong> Rather than assigning completely separate frequency ranges and spatial positions to each instrument, meta-instrument mixing creates intentional overlaps while ensuring phase coherence<sup id="ref-1"><a href="#endnote-1">1</a></sup>. Josh Middleton demonstrated this approach by high-passing guitars at just 70 Hz<sup id="ref-2"><a href="#endnote-2">2</a></sup>, which allows them to carry significant low-end energy. He simultaneously cut around 180 Hz and boosted the bass guitar at 190 Hz to create a complementary frequency relationship.</li>
-          <li><strong>Unified Dynamic Behaviour:</strong> Meta-instrument production often employs synchronised dynamics processing across multiple instruments. Odeholm's approach of sidechaining<sup id="ref-3"><a href="#endnote-3">3</a></sup> both bass and guitars to the kick drum ensures the entire instrument group "breathes" together, ducking<sup id="ref-4"><a href="#endnote-4">4</a></sup> in unison when the kick hits and swelling back collectively. This coordinated movement enhances the perception of a single entity rather than separate instruments.</li>
-          <li><strong>Interconnected Processing Chains:</strong> The approach often integrates signal paths between instruments that traditionally would be processed independently. For example, several producers mentioned using a send from the kick drum to trigger a specific distortion characteristic on the bass or linking compressors across instrument groups. These interconnections create a cohesive texture where instruments enhance rather than compete with each other.</li>
-        </ul>
-
-        <h2 id="the-physics-of-unity">The physics of unity</h2>
-        <p>The meta-instrument concept has acoustic foundations: when waveforms align in phase, they create constructive interference and double their physical power. This matters in practice because the listener experiences that constructive interference as a tighter, more solid low-end ‘hit’ (i.e. a sensation of weight and punch) even if the overall meter level has not changed dramatically. When kick, bass, and guitar transients align perfectly, they create a pressure wave far greater than the sum of individual instruments.</p>
-
-        <h2 id="spectral-and-spatial-distribution">Spectral and spatial distribution</h2>
-        <p>The meta-instrument concept manifests in unconventional approaches to both frequency allocation and stereo positioning:</p>
-        <ul>
-          <li><strong>Frequency Integration:</strong> While traditional mixing often high-passes guitars around 100 Hz to make room for bass, meta-instrument mixing might allow guitars to extend down to 60 Hz while carefully controlling their relationship with the bass guitar through phase alignment and dynamic processing. This creates an integrated spectrum where the listener cannot easily distinguish which instrument is generating specific low frequencies (Figures 7.1–7.3).</li>
-        </ul>
-
-        <div className="figure figure-numbered">
-          <ChapterFigure src="Figures/Fig7.1_Kick=Bass.png" alt="Overlapping frequencies reflective of the meta-instrument concept in the mixes of Josh Middleton and Buster Odeholm" />
-          <div className="figure-caption">Overlapping frequencies reflective of the meta-instrument concept in the mixes of Josh Middleton and Buster Odeholm.</div>
-        </div>
-
-        <div className="figure figure-numbered">
-          <ChapterFigure src="Figures/Fig7.2_Bass_under_Kick.png" alt="Positioning bass under the kick in the mixes of Mike Exeter and Adam Getgood" />
-          <div className="figure-caption">Positioning bass under the kick in the mixes of Mike Exeter and Adam Getgood. This frequency allocation was dominant before the proliferation of kick-trigger technology.</div>
-        </div>
-
-        <div className="figure figure-numbered">
-          <ChapterFigure src="Figures/Fig7.3_Kick_under_Bass.png" alt="Placement of kick under bass, which is most common in contemporary productions" />
-          <div className="figure-caption">Placement of kick under bass, which is most common in contemporary productions.</div>
-        </div>
-
-        <ul>
-          <li><strong>Spatial Reconfiguration:</strong> Odeholm's approach of panning<sup id="ref-5"><a href="#endnote-5">5</a></sup> a guitar track in the centre while spreading the bass across the stereo field represents a radical departure from traditional placement (Figure 7.4). This technique distributes the meta-instrument across the entire stereo field while maintaining its unified impact to create what Getgood describes as a 'floor-to-ceiling sound'.</li>
-        </ul>
-
-        <div className="figure figure-numbered">
-          <ChapterFigure src="Figures/Fig7.4_Widened_bass.png" alt="Widened stereo bass in the mixes of Buster Odeholm and Jens Bogren" />
-          <div className="figure-caption">Widened stereo bass in the mixes of Buster Odeholm and Jens Bogren.</div>
-        </div>
-
-        <div className="mix-comparison-embed" aria-label="Interactive Mix Comparison">
-          <h3>Interactive mix comparison</h3>
-          <p className="embed-intro">Listen for the meta-instrument effect by switching producers mid-playback.</p>
-          <MixComparisonEmbed note={"Tip: Switching preserves the current play position."} mixes={[
+<p>One of the most useful ideas to come out of our research is the ‘meta-instrument’. The term describes an impression that a mix can create, in which guitars and bass, and sometimes kick and snare, fuse into a single larger-than-life sound. The separate instruments then seem to come from one massive source. The idea is most prominent in hyperreal production, although elements of it appear across the spectrum.</p>
+<h2 id="separate-instruments-or-one-sound">Separate instruments or one sound</h2>
+<p>In a conventional mix, the instruments stay apart. Because kick, bass, and guitars each receive their own frequency range and stereo position, listeners can follow what every musician plays. Such a mix resembles a band on stage, and it remains clear even when the arrangement is dense.</p>
+<p>With a meta-instrument, producers aim for the opposite impression. Frequency ranges overlap on purpose, attacks coincide, and the instruments share stereo positions or processing. Getgood described the effect as ‘one massive floor-to-ceiling sound, punctuated so that every attack is hit with a kick drum, and you’ve got this punch of the snare as well’. The impact of the whole then matters more than the identity of its parts.</p>
+<p>Hyperreal production does not always lead to a meta-instrument, as some producers use the same precise tools for greater separation, which can help fast music to stay clear. Blending and separating are therefore two options that you can choose for each song or section.</p>
+<h2 id="four-ways-to-blend">Four ways to blend</h2>
+<p>Four techniques contributed to the meta-instrument in the mixes we studied. Few producers used all of them:</p>
+<ul>
+<li><strong>Common attacks:</strong> instruments fuse more easily when they start together. Odeholm carried this furthest by aligning kick, bass, and guitars almost to the sample. For Getgood, it depends mainly on ‘tightness in performance’, and moderate editing can support it.</li>
+<li><strong>Overlapping frequencies:</strong> the bass and the guitars share a range that would otherwise be divided between them. Middleton let his guitars extend down to about 70 Hz, reduced them at around 180 to 200 Hz, and let the bass peak near 190 Hz. The two instruments therefore interlock without being fully separated.</li>
+<li><strong>Related dynamics:</strong> Odeholm uses a sidechain<sup id="ref-1"><a href="#endnote-1">1</a></sup> from the kick to lower the lowest range of the guitars and the bass for a moment. He sets it so that the ducking<sup id="ref-2"><a href="#endnote-2">2</a></sup> creates room without the audible pumping known from electronic dance music. Bogren ducks the low band of the bass from both the kick and the toms.</li>
+<li><strong>Shared distortion and space:</strong> when the bass receives distortion similar to the guitars, or a stereo width that reaches towards them, listeners find it harder to tell where one instrument ends and the other begins.</li>
+</ul>
+<h2 id="what-alignment-can-and-cannot-do">What alignment can and cannot do</h2>
+<p>When two sounds occur together, their pressures add, so the result depends on their levels and their phase. If they contain the same frequencies in phase<sup id="ref-3"><a href="#endnote-3">3</a></sup>, they reinforce each other. The further they move out of phase, the weaker the sum becomes, until equally loud frequencies in opposite phase cancel completely. The effect is easiest to hear in the low end, where kick, bass, and guitars share long wavelengths. Odeholm demonstrated it with the two layers of his kick, the acoustic drum and an added sample. Once he flips one of them, ‘all the bass disappears’ from the combined sound.</p>
+<p>Even careful alignment is no guarantee of a bigger sound, however. A kick drum and a bass note have different waveforms, and the bass notes change throughout the song, so that moving one track may improve one passage and weaken another. The best test is to switch the adjustment on and off in the full mix, at matched loudness, and to listen to several parts of the song.</p>
+<h2 id="who-carries-the-low-end">Who carries the low end</h2>
+<p>Producers also decide which instrument occupies the lowest range, for which the spectra of the eight mixes show three solutions (Figures 7.1 to 7.3). In each diagram, the frequency rises from left to right, and the two boxes meet at around 140 Hz.</p>
+<div className="figure figure-numbered">
+<ChapterFigure src="Figures/Fig7.1_Kick=Bass.png" alt="Two frequency spectra of kick, bass, and guitars. In both, the curves of kick and bass rise and fall in the same low range." />
+<div className="figure-caption"><strong>Figure 7.1:</strong> Kick and bass share the lowest range in the mixes by Josh Middleton and Buster Odeholm.</div>
+</div>
+<div className="figure figure-numbered">
+<ChapterFigure src="Figures/Fig7.2_Bass_under_Kick.png" alt="Two frequency spectra of kick, bass, and guitars. In both, the bass extends below the main peak of the kick." />
+<div className="figure-caption"><strong>Figure 7.2:</strong> The bass reaches below the kick in the mixes by Mike Exeter and Adam Getgood, an arrangement that was common before kick triggers became widespread.</div>
+</div>
+<div className="figure figure-numbered">
+<ChapterFigure src="Figures/Fig7.3_Kick_under_Bass.png" alt="Four frequency spectra of kick, bass, and guitars. In all of them, the main energy of the kick lies below that of the bass." />
+<div className="figure-caption"><strong>Figure 7.3:</strong> The kick sits below the bass in the mixes by Jens Bogren, Fredrik Nordström, Dave Otero, and Andrew Scheps, which makes this the most common solution among the eight mixes.</div>
+</div>
+<p>None of these solutions is tied to one approach or needs to be planned in advance. Otero told us that he does not begin with such a rule and prefers to let the recorded sounds guide him.</p>
+<blockquote className="pull-quote">
+<div className="pull-quote-content">
+<p>‘A lot of people say kick below or above bass or bass above or below kick. I never really think about it like that; I let the sources guide me.’</p>
+<footer>Dave Otero</footer>
+</div>
+<div className="pull-quote-photo">
+<img src="../assets/images/people/Otero.jpg" alt="Dave Otero" loading="lazy" />
+</div>
+</blockquote>
+<ListeningExample example="ch07-lowend" question={<><p>Getgood blended a distorted bass with the guitars until they are ‘almost inseparable’, as we described his mix, whereas Exeter kept the two apart. Start with the clip of guitars and bass together, and try to follow the bass line. Then listen to both instruments on their own.</p></>} answer={<><p>In Getgood’s mix, much of what seems to be a deep guitar sound disappears when the bass is muted. In Exeter’s, the bass can be followed as an instrument of its own, next to guitars with a character of their own. Together, the two mixes show the difference between blending and separating.</p></>}><h3>Listen: which instrument do you hear in the low end?</h3></ListeningExample>
+<h2 id="guitars-in-the-centre-bass-at-the-sides">Guitars in the centre, bass at the sides</h2>
+<p>Stereo placement offers another way of blending guitars and bass. In most metal mixes, the guitars are on the left and right, with the bass in the centre. Odeholm added a guitar in the centre and gave part of the bass sound stereo width, while its lowest range stayed in the middle. Bogren also widened his bass, although to a lesser extent (Figure 7.4). Guitars and bass then occupy the same space as well as the same frequencies.</p>
+<div className="figure figure-numbered">
+<ChapterFigure src="Figures/Fig7.4_Widened_bass.png" alt="Two stereo displays of the bass. Both show a signal that spreads to the left and right of the centre." />
+<div className="figure-caption"><strong>Figure 7.4:</strong> Widened stereo bass in the mixes by Buster Odeholm and Jens Bogren.</div>
+</div>
+<h2 id="comparing-the-mixes">Comparing the mixes</h2>
+<p>The player below switches between nine complete mixes without losing your place in the song. The eight producers’ versions are joined by our own HiMMP mix, which we made for reference. Choose a riff, and listen for the point at which guitars and bass become one sound or remain two.</p>
+<div className="mix-comparison-embed" role="group" aria-label="Compare the nine mixes">
+<h3>Compare the nine mixes</h3>
+<MixComparisonEmbed note={"Tip: Switching preserves the current play position."} mixes={[
         { src: "../assets/audio/HiMMP.mp3", name: "HiMMP Team", label: "HiMMP" },
         { src: "../assets/audio/Bogren.mp3", name: "Jens Bogren", label: "Bogren" },
         { src: "../assets/audio/Exeter.mp3", name: "Mike Exeter", label: "Exeter" },
@@ -142,85 +131,54 @@ export function FindingsChapter07() {
         { src: "../assets/audio/Otero.mp3", name: "Dave Otero", label: "Otero" },
         { src: "../assets/audio/Scheps.mp3", name: "Andrew Scheps", label: "Scheps" }
       ]} waveformHeights={[69, 40, 59, 50, 46, 67, 62, 84, 62, 85, 76, 72, 90, 78, 73, 92, 78, 65, 92, 80, 92, 70, 92, 66, 88, 69, 81, 73, 69, 86, 68, 92, 83, 77, 89, 76, 62, 60, 74, 92, 51, 79, 59, 46, 79, 53, 78, 72]} />
-        </div>
-
-        <h2 id="variations-across-production-philosophies">Variations across production philosophies</h2>
-        <p>Now that you have explored the interactive mix comparison, it is important to note that while the meta-instrument concept reaches its logical extreme in hyperreal production, elements of this approach appear across the philosophical spectrum:</p>
-        <ul>
-          <li><strong>Naturalistic Implementation:</strong> Even Exeter, the most traditional producer in the study, demonstrated meta-instrument thinking through his complementary EQ choices for guitar and bass and his strategic automation of elements to work together in specific sections. Rather than enforcing rigid alignment, he created natural cohesion through careful balancing and tonal matching.</li>
-          <li><strong>Moderate Application:</strong> Producers like Bogren and Scheps employed partial meta-instrument techniques, particularly in how they approached the kick and bass relationship. Bogren's practice of sidechaining the bass not just to the kick but also to the toms demonstrates systematic thinking about how these elements should function together as a unified rhythmic foundation.</li>
-          <li><strong>Full Integration:</strong> At the furthest extreme, Odeholm treated the entire instrument section as essentially one massive synthesizer, with each component carefully tuned to contribute to a singular sonic event rather than stand as individual instruments.</li>
-        </ul>
-
-        <h2 id="impact-on-heaviness">Impact on heaviness</h2>
-        <p>The meta-instrument concept addresses what many producers identified as essential to heaviness: the sensation of being confronted by an overwhelming force rather than discrete elements. By engineering instruments to function as a unified entity, producers create what Getgood describes as a mechanical yet musical quality: a sound that exceeds what humans could physically produce while maintaining musical coherence.</p>
-        <p>This approach particularly excels at creating the 'freight train rolling over you' type of heaviness that Josh Middleton described. This is a sensation of density and weight that physically impacts the listener. When implemented effectively, the meta-instrument creates a sound that physically embodies heaviness rather than merely suggesting it.</p>
-        <p>The meta-instrument concept raises questions about the nature of instrumental identity in modern production. While traditional approaches preserve the distinct character of each instrument, meta-instrument mixing deliberately blurs these boundaries in service of a greater sonic impact. This represents a fundamental shift from documenting a performance to engineering an experience. It is a development that continues to reshape how heaviness is conceived and created in contemporary metal.</p>
-
-        <aside className="sidebar-box">
-          <strong>Sidebar: From record to performance</strong>
-          <p>The meta-instrument approach presents unique challenges for live performance. Bands employing these production techniques, including Odeholm-led Humanity's Last Breath, often use backing tracks, sample triggers, and synchronised lighting to recreate the unified impact of their recorded sound on stage.</p>
-        </aside>
-
-        <blockquote className="pull-quote">
-          <div className="pull-quote-content">
-            <p>'Get the band to sound like one unit... one big tank going forward'.</p>
-            <footer>— Fredrik Nordström</footer>
-          </div>
-          <div className="pull-quote-photo">
-            <img src="../assets/images/people/Nordstrom.jpg" alt="Fredrik Nordström" loading="lazy" />
-          </div>
-        </blockquote>
-
-        <blockquote className="pull-quote">
-          <div className="pull-quote-content">
-            <p>'That's when all the transients have to be at the same point. The guitar, bass, and kick drum have to hit exactly at the same time and be in phase, which is like samples of timing difference'.</p>
-            <footer>— Buster Odeholm</footer>
-          </div>
-          <div className="pull-quote-photo">
-            <img src="../assets/images/people/Odeholm.jpg" alt="Buster Odeholm" loading="lazy" />
-          </div>
-        </blockquote>
-
-        <blockquote className="pull-quote">
-          <div className="pull-quote-content">
-            <p>'A lot of people say kick below or above bass or bass above or below kick. I never really think about it like that; I let the sources guide me'.</p>
-            <footer>— Dave Otero</footer>
-          </div>
-          <div className="pull-quote-photo">
-            <img src="../assets/images/people/Otero.jpg" alt="Dave Otero" loading="lazy" />
-          </div>
-        </blockquote>
-
-        <aside className="sidebar-box">
-          <strong>Call to action</strong>
-          <p>Create three versions of the 'In Solitude' mix implementing different degrees of meta-instrument integration: one using traditional separation-focused techniques, another employing moderate meta-instrument concepts (primarily through frequency relationships), and a third fully embracing the hyperreal meta-instrument approach with complete transient alignment and unified processing.</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <h3>Key heuristics</h3>
-          <ul>
-            <li>Treat kick, bass, and rhythm guitars as one interlocking meta-instrument rather than three independent sources.</li>
-            <li>Align timing and transients across the low-end elements first; only then adjust tone and effects.</li>
-            <li>Carve frequency ranges so each component has a clear primary job (e.g. sub-weight vs low-mid punch vs upper-mid articulation) within the meta-instrument.</li>
-            <li>Automate balances and processing by riff and section, not only by channel, so the meta-instrument behaves musically with the arrangement.</li>
-          </ul>
-        </aside>
-
-        <h2 id="endnotes">Endnotes</h2>
-        <ol className="endnotes">
-          <li id="endnote-1">Alignment of audio signals to prevent cancellation. <a className="backref" href="#ref-1">↩</a></li>
-          <li id="endnote-2">Using a high-pass filter that removes frequencies below 70 Hz. <a className="backref" href="#ref-2">↩</a></li>
-          <li id="endnote-3">Triggering effects on one track based on the volume of another track. <a className="backref" href="#ref-3">↩</a></li>
-          <li id="endnote-4">Lowering volume when another sound exceeds a threshold. <a className="backref" href="#ref-4">↩</a></li>
-          <li id="endnote-5">Controlling the position of a sound image between stereo speakers. <a className="backref" href="#ref-5">↩</a></li>
-        </ol>
-
-        <aside className="citation-box" aria-label="Citation and Licence">
+</div>
+<p>Between blending and separating, the differences are gradual. Odeholm’s mix goes furthest towards a single sound, while Getgood blends guitars and bass but leaves the drums more independent. Bogren, although he widened his bass, still separates it from the guitars, and Exeter and Scheps keep the instruments most distinct. Separation nevertheless has its limits, as Scheps observed that guitars can seem to have a powerful low end that really comes from the bass because both play the same part most of the time. A mix built on separation can therefore still benefit from instruments that listeners hear as one.</p>
+<h2 id="what-the-meta-instrument-does-for-heaviness">What the meta-instrument does for heaviness</h2>
+<p>The meta-instrument appeals to the image of an overwhelming force by creating a density that recalls Middleton’s ‘freight train rolling over you’, and its scale exceeds what we expect from a few musicians in a room. Nordström, whose own mix keeps the instruments more independent, formulated a similar ideal and admitted how hard it is to reach.</p>
+<blockquote className="pull-quote">
+<div className="pull-quote-content">
+<p>‘When I mix, I try to get the band to sound like one unit, which I never achieve. It’s just like this should be like one big tank going forward.’</p>
+<footer>Fredrik Nordström</footer>
+</div>
+<div className="pull-quote-photo">
+<img src="../assets/images/people/Nordstrom.jpg" alt="Fredrik Nordström" loading="lazy" />
+</div>
+</blockquote>
+<p>Such unity has a cost, as the character of a player or an instrument may disappear in the mass. Many styles depend on that character, whereas others gain from giving it up. The question to ask is therefore what the listener should notice at a given moment in the song, the musicians or their combined force.</p>
+<blockquote className="pull-quote">
+<div className="pull-quote-content">
+<p>‘Then, all the transients have to be at the same point. The guitar, bass, and kick drum have to hit exactly at the same time and be in phase, which is like samples of timing difference. So, to get that impact, it basically has to be edited.’</p>
+<footer>Buster Odeholm</footer>
+</div>
+<div className="pull-quote-photo">
+<img src="../assets/images/people/Odeholm.jpg" alt="Buster Odeholm" loading="lazy" />
+</div>
+</blockquote>
+<aside className="sidebar-box">
+<h3>Try this</h3>
+<p>Mix one riff from ‘In Solitude’ three times. In the first version, separate kick, bass, and guitars as clearly as you can. In the second, let the bass and the guitars overlap and give them related distortion. For the third, also align their attacks and share part of the processing. Match the loudness, and decide which version suits the riff.</p>
+</aside>
+<aside className="sidebar-box">
+<h3>Rules of thumb</h3>
+<ul>
+<li>Decide for each section whether kick, bass, and rhythm guitars should be heard as one sound or as several.</li>
+<li>Check timing and phase between the low-end instruments before you reach for EQ or effects.</li>
+<li>Give every instrument a main task within the blend, such as weight, punch, or articulation.</li>
+<li>Adjust balances and processing by riff and section, so that the blend follows the arrangement.</li>
+</ul>
+</aside>
+<h2 id="endnotes">Endnotes</h2>
+<ol className="endnotes">
+<li id="endnote-1">A control signal taken from another track. Here, the kick drum tells the processor on the guitars and the bass when to act. <a className="backref" href="#ref-1">↩</a></li>
+<li id="endnote-2">Lowering one sound for as long as another one is present. <a className="backref" href="#ref-2">↩</a></li>
+<li id="endnote-3">Two signals are in phase at a frequency when their peaks and troughs coincide there. In practice, sounds can be in phase at some frequencies and out of phase at others. <a className="backref" href="#ref-3">↩</a></li>
+</ol>
+<aside className="citation-box" aria-label="Citation and Licence">
           <strong>Citation</strong>
-          <p>Please cite as: Jan-Peter Herbst &amp; Mark Mynett (2025). <em>Heaviness in Metal Music Production: A Practical Guide</em>. Self-Published, <a href="https://himmp.net" target="_blank" rel="noopener noreferrer">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608064" target="_blank" rel="noopener noreferrer">10.5281/zenodo.17608064</a>.</p>
+          <p><span data-guide-version-line="">Version 2.0, 29 December 2026</span></p>
+          <p>Please cite as: <span data-guide-citation="">Jan-Peter Herbst &amp; Mark Mynett (2026). <em>Heaviness in Metal Music Production: A Practical Guide</em> (Version 2.0). Self-published, <a href="https://himmp.net">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608063">10.5281/zenodo.17608063</a>.</span></p>
           <strong>Copyright &amp; Licence</strong>
-          <p>© 2025 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
+          <p>© 2025, 2026 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
         </aside>
         <div className="chapter-resources">
           <div className="container">

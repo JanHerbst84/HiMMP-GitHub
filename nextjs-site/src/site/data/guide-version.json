@@ -1,0 +1,14 @@
+{
+  "version": "2.0",
+  "status": "released",
+  "date": "2026-12-29",
+  "doi": null,
+  "conceptDoi": "10.5281/zenodo.17608063",
+  "previous": {
+    "version": "1.0",
+    "date": "2025-11-14",
+    "doi": "10.5281/zenodo.17608064"
+  },
+  "authors": ["Jan-Peter Herbst", "Mark Mynett"],
+  "title": "Heaviness in Metal Music Production: A Practical Guide"
+}

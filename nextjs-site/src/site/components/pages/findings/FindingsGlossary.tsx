@@ -30,7 +30,7 @@ export function FindingsGlossary() {
       <div className="container">
         <div className="hero-content">
           <h1 className="hero-title">Glossary of technical terms</h1>
-          <p className="hero-text">Reference definitions used across <em>Heaviness in Metal Music Production: A Practical Guide</em>.</p>
+          <p className="hero-text">Short explanations of the production terms used in <em>Heaviness in Metal Music Production: A Practical Guide</em>.</p>
         </div>
       </div>
     </section>
@@ -57,163 +57,203 @@ export function FindingsGlossary() {
     </div>
     <section className="content-section">
       <div className="container">
+        <p>These short definitions explain how we use technical terms in this guide. Terms with a separate meaning in other fields are described only as far as metal production needs them. The chapters also explain most terms when they first appear.</p>
+        <nav className="glossary-letters" aria-label="Jump to a letter"><a href="#term-amplifier-simulation">A</a> <a href="#term-bleed">B</a> <a href="#term-compression">C</a> <a href="#term-direct-injection-di">D</a> <a href="#term-envelope">E</a> <a href="#term-frequency-bracketing">F</a> <a href="#term-gate">G</a> <a href="#term-high-pass-filter">H</a> <a href="#term-limiter">L</a> <a href="#term-masking">M</a> <a href="#term-naturalistic">N</a> <a href="#term-overdub">O</a> <a href="#term-palm-muting">P</a> <a href="#term-quad-tracking">Q</a> <a href="#term-re-amping">R</a> <a href="#term-saturation">S</a> <a href="#term-template">T</a> <a href="#term-velocity">V</a></nav>
         <dl className="glossary">
-          <dt><strong>Glossary of technical terms</strong></dt>
-          <dd>This glossary provides a comprehensive reference of technical terms used throughout the practical guide. While many terms are defined in context where they first appear, this section offers a convenient reference for quick consultation.</dd>
+          <dt id="term-amplifier-simulation" data-letter="A"><strong>Amplifier simulation</strong></dt>
+          <dd>Software that imitates guitar or bass amplifiers, usually together with loudspeaker cabinets, microphones, and effects pedals.</dd>
 
-          <dt><strong>Amplifier Simulation</strong></dt>
-          <dd>A software Plugin that simulates the behaviour of hardware amplifiers (typically of valve devices), cabinets, loudspeakers, microphones, and sometimes also effects pedals.</dd>
+          <dt id="term-attack"><strong>Attack</strong></dt>
+          <dd>1) The beginning of a sound, which contains much of its <a href="#term-transient">transient</a> and shapes its timbre and <a href="#term-punch">punch</a>. 2) The setting on a compressor that determines how quickly the reduction builds up once the signal exceeds the threshold.</dd>
 
-          <dt><strong>Attack</strong></dt>
-          <dd>Means mainly two things in audio technology: 1) the initial phase of a waveform that contains Transients important for timbre and Punch; 2) a setting in a Compressor unit to control the onset behaviour of the device, enabling engineers to shape the waveform, tone, and dynamic behaviour of the source material.</dd>
+          <dt id="term-automation"><strong>Automation</strong></dt>
+          <dd>Changes to volume, panning, or any other setting over the course of a song. In a digital audio workstation (DAW), they can be drawn with the mouse or recorded while the engineer moves a control.</dd>
 
-          <dt><strong>Automation</strong></dt>
-          <dd>Modifies the volume or any other processing (Panning, effects levels or settings) throughout the course of the source material. In a digital audio workstation, automation can be programmed with the mouse or “recorded” and performed live.</dd>
+          <dt id="term-bleed" data-letter="B"><strong>Bleed</strong></dt>
+          <dd>See <a href="#term-spill">spill</a>.</dd>
 
-          <dt><strong>Bleed</strong></dt>
-          <dd>see Spill.</dd>
+          <dt id="term-brickwall-limiter"><strong>Brickwall limiter</strong></dt>
+          <dd>See <a href="#term-limiter">limiter</a>.</dd>
 
-          <dt><strong>Brickwall (Limiter)</strong></dt>
-          <dd>A dynamic processor that prevents the audio from exceeding a certain Loudness threshold. Applied in mastering chains, it ensures the output level does not exceed the limit and creates unpleasant artefacts or Distortions. It is also used for individual instruments or instrument groups to control dynamic range and tone.</dd>
+          <dt id="term-bus-compression"><strong>Bus compression</strong></dt>
+          <dd>Compression applied to a group of sounds, such as all drums, or to the whole mix. As the sounds then share one gain change, it can make them seem more connected. Also called <em>glue</em>.</dd>
 
-          <dt><strong>Compression</strong></dt>
-          <dd>A processor used to reduce the dynamic range and change the waveform of a sound, thereby altering the tone of the signal. Common features are Attack (the time it takes for the compressor to become active), Release (the time it takes for the effect to end), ratio (the amount of dynamic reduction, such as 4:1), and threshold (the point at which notes are affected). Compressors are used in series or parallel for different effects. They can be broadband or Multiband, with the latter allowing frequency-specific dynamic treatment.</dd>
+          <dt id="term-compression" data-letter="C"><strong>Compression</strong></dt>
+          <dd>Reduction of the dynamic range of a signal. The <em>threshold</em> is the level above which a compressor acts, and the <em>ratio</em> states how strongly it reduces what exceeds this level. With a ratio of 4:1, for example, a steady signal 4 dB above the threshold comes out 1 dB above it, before any make-up gain. <em>Attack</em> and <em>release</em> determine how quickly the reduction sets in and ends. Compression also changes the shape of a sound and thereby its tone.</dd>
 
-          <dt><strong>Distortion</strong></dt>
-          <dd>Describes the change in an audio waveform, intentional, unintentional, or undesirable. Depending on the cause, distortion produces harmonic or inharmonic sound components, each creating a different sonic impression. Distortion is typically produced by exceeding the maximum volume of an audio unit or processor. Other possible forms are bit crushing or sample rate reduction.</dd>
+          <dt id="term-cut-off-frequency"><strong>Cut-off frequency</strong></dt>
+          <dd>The frequency used to describe where a filter takes effect. By convention, the level there is usually already 3 dB lower, so the filter begins to act a little earlier.</dd>
 
-          <dt><strong>Direct Injection (DI)</strong></dt>
-          <dd>Recording an electronic instrument directly into the input of a sound card or mixing device (directly or via a ‘direct box’) to capture an unprocessed source.</dd>
+          <dt id="term-direct-injection-di" data-letter="D"><strong>Direct injection (DI)</strong></dt>
+          <dd>Recording an electric instrument without amplifier and microphone. The clean signal can be edited easily and sent through an amplifier later. See also <a href="#term-re-amping">re-amping</a>.</dd>
 
-          <dt><strong>Double-Tracking</strong></dt>
-          <dd>Recording and blending two recordings of the same performance, most common with guitars.</dd>
+          <dt id="term-distortion"><strong>Distortion</strong></dt>
+          <dd>A change in the shape of a waveform that adds new frequencies. It arises when a signal overloads an amplifier or another device, and it can be created deliberately with many processors. Distortion usually makes a sound denser and richer in overtones. See also <a href="#term-saturation">saturation</a>.</dd>
 
-          <dt><strong>Drum Samples</strong></dt>
-          <dd>Pre-recorded and sometimes pre-mixed recordings of individual drum shells or cymbals. Drum samples can be blended with recorded drum performances to enhance or reinforce them by adding complementary tonal features and/or providing dynamic consistency. They can also completely replace recorded (or programmed) drums, providing tonal and dynamic consistency at the expense of tonal and dynamic variety.</dd>
+          <dt id="term-double-tracking"><strong>Double-tracking</strong></dt>
+          <dd>Recording two separate takes of the same part, usually to place them left and right. The small differences between the takes create width. See also <a href="#term-quad-tracking">quad-tracking</a>.</dd>
 
-          <dt><strong>Dry</strong></dt>
-          <dd>Refers to the fact that no effects are applied to a sound source or the degree of such processing within an effects processor.</dd>
+          <dt id="term-drum-samples"><strong>Drum samples</strong></dt>
+          <dd>Recordings of single drum or cymbal hits. They can be blended with a recorded performance to add attack, weight, length, or consistency, or they can replace the recorded sound altogether.</dd>
 
-          <dt><strong>Ducking</strong></dt>
-          <dd>A process in which the volume of a sound source is lowered when another sound exceeds a threshold. Requires Sidechain processing to another signal source in order to respond.</dd>
+          <dt id="term-dry"><strong>Dry</strong></dt>
+          <dd>1) A signal that has not passed through an effect, in contrast to the <em>wet</em> signal. 2) A sound with little or no audible reverb or delay. A dry-sounding mix may still be heavily processed.</dd>
 
-          <dt><strong>Dynamic Equalisation</strong></dt>
-          <dd>A mixture of Equalisation and Multiband compression. Frequency bands can be attenuated or boosted but with additional settings known from conventional Compressors (threshold, ratio, Attack, Release) to control excessive dynamic variation that otherwise produces tonal imbalances in the source material. An example is Palm-Muting on a distorted guitar, which causes a pronounced boost in the low frequencies compared to regular picking.</dd>
+          <dt id="term-ducking"><strong>Ducking</strong></dt>
+          <dd>Lowering one sound whenever another becomes loud, for example the bass whenever the kick is played. It can be done with automation or with a <a href="#term-sidechain">sidechain</a>.</dd>
 
-          <dt><strong>Equalisation (EQ)</strong></dt>
-          <dd>The adjustment of the frequency response to alter tonal balance or attenuate unwanted frequencies. Equalisation is typically applied to individual sound sources, groups, and the entire audio programme, using subtractive (removing frequencies) and additive (boosting frequencies) techniques. EQ is central to shaping the sound of instruments and vocals in metal music and carving out space for each sound source and reduce Masking to improve clarity, definition, and intelligibility.</dd>
+          <dt id="term-dynamic-equalisation"><strong>Dynamic equalisation</strong></dt>
+          <dd>Equalisation in which the boost or cut of a frequency range depends on the level of the signal. It can reduce the low end of a guitar only when palm mutes make it too strong. See also <a href="#term-multiband-processing">multiband processing</a>.</dd>
 
-          <dt><strong>Frequency Bracketing</strong></dt>
-          <dd>This technique processes only some frequencies of an instrument, voice, or group by removing frequencies above and below the desired range. It allows for the Distortion of the middle frequencies of a bass without losing clarity in the Low-End and creating abrasion in the high-end, for example.</dd>
+          <dt id="term-envelope" data-letter="E"><strong>Envelope</strong></dt>
+          <dd>The course of a sound’s level over time, from its beginning through its sustain to its decay.</dd>
 
-          <dt><strong>Gate</strong></dt>
-          <dd>see Noise Gate.</dd>
+          <dt id="term-equalisation-eq"><strong>Equalisation (EQ)</strong></dt>
+          <dd>Raising or lowering selected frequency ranges to shape the tone of a sound or to make room for other sounds.</dd>
 
-          <dt><strong>Harmonic (Overtone)</strong></dt>
-          <dd>An overtone whose frequency is an integer multiple of the fundamental frequency. It is often generated by Saturation and some types of Distortion.</dd>
+          <dt id="term-frequency-bracketing" data-letter="F"><strong>Frequency bracketing</strong></dt>
+          <dd>Restricting an instrument to a certain range by filtering above and below it. A bass, for example, can be distorted in the middle range alone while a separate, undistorted low band stays clear.</dd>
 
-          <dt><strong>High-Cut</strong></dt>
-          <dd>see Low-Pass Filter.</dd>
+          <dt id="term-fundamental"><strong>Fundamental</strong></dt>
+          <dd>The lowest frequency of a musical tone, which usually determines the pitch we hear. See also <a href="#term-overtone">overtone</a>.</dd>
 
-          <dt><strong>High-Pass Filter</strong></dt>
-          <dd>This filter allows frequencies above a specific frequency to pass and attenuates frequencies below this frequency. It is also known as a Low-Cut.</dd>
+          <dt id="term-gate" data-letter="G"><strong>Gate</strong></dt>
+          <dd>See <a href="#term-noise-gate">noise gate</a>.</dd>
 
-          <dt><strong>Keying</strong></dt>
-          <dd>see Sidechain</dd>
+          <dt id="term-gluing"><strong>Gluing</strong></dt>
+          <dd>Making separate sounds seem to belong together, for instance through shared compression, distortion, or ambience.</dd>
 
-          <dt><strong>Limiting</strong></dt>
-          <dd>see Brickwall (Limiter).</dd>
+          <dt id="term-high-pass-filter" data-letter="H"><strong>High-pass filter</strong></dt>
+          <dd>A filter that lets high frequencies pass and reduces those below its cut-off frequency. Also called <em>low-cut filter</em>.</dd>
 
-          <dt><strong>Low-Cut</strong></dt>
-          <dd>see High-Pass Filter.</dd>
+          <dt id="term-hyperreal"><strong>Hyperreal</strong></dt>
+          <dd>An approach to production that aims for a sound larger, tighter, or more precise than a band could achieve in a room. See <a href="./06-hyperreal.html">Chapter 6</a>.</dd>
 
-          <dt><strong>Low-End</strong></dt>
-          <dd>Refers to the bass area of a frequency spectrum without being precisely defined in terms of frequency range.</dd>
+          <dt id="term-limiter" data-letter="L"><strong>Limiter</strong></dt>
+          <dd>A processor that keeps peaks from exceeding a set ceiling. Very fast and strict versions are called <em>brickwall limiters</em>, and true-peak limiters also take account of peaks between the digital samples. A limiter allows a mix to be made louder, but heavy limiting can weaken transients and cause audible distortion.</dd>
 
-          <dt><strong>Low-Pass Filter</strong></dt>
-          <dd>A filter that allows frequencies below a certain frequency to pass and attenuates frequencies above that same frequency. It is also known as a High-Cut.</dd>
+          <dt id="term-low-end"><strong>Low end</strong></dt>
+          <dd>The bass range of a sound or a mix. The term has no exact limits.</dd>
 
-          <dt><strong>Masking</strong></dt>
-          <dd>Refers to a Multitrack recording in which sound sources overlap in certain frequency areas. Masking occurs when some signals dominate others and impair the clarity and intelligibility of the mix.</dd>
+          <dt id="term-low-pass-filter"><strong>Low-pass filter</strong></dt>
+          <dd>A filter that lets low frequencies pass and reduces those above its cut-off frequency. Also called <em>high-cut filter</em>.</dd>
 
-          <dt><strong>Match Equalisation</strong></dt>
-          <dd>A match EQ captures the frequency response of a signal that can be transferred in full or in part to another sound source.</dd>
+          <dt id="term-lufs"><strong>LUFS</strong></dt>
+          <dd>Loudness Units relative to Full Scale, a measure of loudness that takes the sensitivity of human hearing into account. Values closer to zero are louder, provided that they were measured in the same way. A mix at −6 LUFS, for example, is louder than one at −10 LUFS.</dd>
 
-          <dt><strong>MIDI</strong></dt>
-          <dd>Stands for Musical Instrument Digital Interface, a communication and control protocol for and between synthesizers, drum machines, computers, and digital Plugins.</dd>
+          <dt id="term-masking" data-letter="M"><strong>Masking</strong></dt>
+          <dd>One sound makes another harder or impossible to hear. The effect is strongest when both are present at the same time in the same frequency range.</dd>
 
-          <dt><strong>Multiband</strong></dt>
-          <dd>Refers to a range of processors like Compressors and Saturators. In contrast to broadband Compressors, processing is applied only to some frequency bands or to multiple bands but with different settings or amounts.</dd>
+          <dt id="term-match-equalisation"><strong>Match equalisation</strong></dt>
+          <dd>A function that compares the average spectrum of a sound with that of a reference and calculates an EQ curve to bring them closer together. Also called <em>tone matching</em>.</dd>
 
-          <dt><strong>Multitrack</strong></dt>
-          <dd>A project within a digital audio workstation that allows processing on the individual tracks of a recording, rather than just Stems.</dd>
+          <dt id="term-meta-instrument"><strong>Meta-instrument</strong></dt>
+          <dd>Two or more instruments, often guitars and bass or bass and kick, that are blended so closely that they sound like a single one. See <a href="./07-meta-instrument.html">Chapter 7</a>.</dd>
 
-          <dt><strong>Noise Gate</strong></dt>
-          <dd>Cleans up the signal by removing quiet noise components below a threshold, thereby turning off a signal when the amplitude falls below the threshold level.</dd>
+          <dt id="term-mid-side-processing"><strong>Mid-side processing</strong></dt>
+          <dd>Separate treatment of the sum of the left and right channels (<em>mid</em>), which holds what they have in common, and of the difference between them (<em>side</em>).</dd>
 
-          <dt><strong>Overdub</strong></dt>
-          <dd>Refers to a recording and production technique in which a new musical part is recorded on an unused track in synchronisation with previously recorded tracks.</dd>
+          <dt id="term-midi"><strong>MIDI</strong></dt>
+          <dd>Musical Instrument Digital Interface, a standard for exchanging musical control data, such as which note is played, when, and how hard. MIDI contains no sound.</dd>
 
-          <dt><strong>Palm-Muting</strong></dt>
-          <dd>An expressive technique more common on the guitar than on the bass. The performer places their picking/plucking hand on the strings to produce a shorter, more percussive and bass-pronounced tone.</dd>
+          <dt id="term-multiband-processing"><strong>Multiband processing</strong></dt>
+          <dd>Dividing a signal into frequency ranges and treating each of them separately. Common examples are multiband compression and multiband distortion.</dd>
 
-          <dt><strong>Panning</strong></dt>
-          <dd>Refers to the option of controlling the position of a sound image between a stereo pair of loudspeakers by splitting up a signal between two channels in an adjustable ratio.</dd>
+          <dt id="term-multitrack"><strong>Multitrack</strong></dt>
+          <dd>A recording that keeps each instrument or microphone on its own track, so that all of them can be mixed individually.</dd>
 
-          <dt><strong>Phase</strong></dt>
-          <dd>The location or degree of progression of an audio signal in a cycle (360 degrees). If two audio signals from the same source (captured directly or indirectly through Spill) are not aligned, clarity and tone will be affected. Such signals out of Phase lose power in the lower frequencies.</dd>
+          <dt id="term-naturalistic" data-letter="N"><strong>Naturalistic</strong></dt>
+          <dd>An approach to production that aims to present a band and its performance in a believable way. See <a href="./05-naturalistic.html">Chapter 5</a>.</dd>
 
-          <dt><strong>Plugin</strong></dt>
-          <dd>An application like an effects processor or Amplifier Simulation within a digital audio workstation.</dd>
+          <dt id="term-noise-gate"><strong>Noise gate</strong></dt>
+          <dd>A processor that reduces a signal whenever it falls below a threshold. It is often used to lower <a href="#term-spill">spill</a> or noise between notes.</dd>
 
-          <dt><strong>Polarity</strong></dt>
-          <dd>see also Phase. Refers to the direction of a signal. In the most extreme case of two signals having opposite polarity, a large part of their frequencies cancels each other out, affecting level and tone.</dd>
+          <dt id="term-overdub" data-letter="O"><strong>Overdub</strong></dt>
+          <dd>A part recorded on a new track while the existing tracks are played back.</dd>
 
-          <dt><strong>Punch</strong></dt>
-          <dd>An often used but not well-understood term in music production. Punch is characterised by clear Transients and a pronounced Attack phase of the dynamic Envelope that convey the feeling of energy.</dd>
+          <dt id="term-overtone"><strong>Overtone</strong></dt>
+          <dd>A component of a sound that lies above its fundamental. Overtones at whole-number multiples of the fundamental are called <em>harmonics</em>. Distortion and saturation create additional ones.</dd>
 
-          <dt><strong>Quad-Tracking</strong></dt>
-          <dd>Recording and blending four recordings of the same performance, most common with guitars.</dd>
+          <dt id="term-palm-muting" data-letter="P"><strong>Palm muting</strong></dt>
+          <dd>Resting the edge of the picking hand on the strings near the bridge to obtain a short, percussive sound, often with a strong low end on distorted guitars.</dd>
 
-          <dt><strong>Reamping</strong></dt>
-          <dd>A technique that allows re-recording an already recorded performance using a different amplifier or recording chain. It is most common with guitars and basses and typically requires a direct signal (DI) from the instrument to be captured.</dd>
+          <dt id="term-panning"><strong>Panning</strong></dt>
+          <dd>Placing a sound between the left and the right speaker, usually by adjusting its level in each channel.</dd>
 
-          <dt><strong>Reverberation</strong></dt>
-          <dd>A series of multiple sound reflections in a Room where the persistent original sound gradually decays. Audio production can recreate or Emulate reverberation through Impulse Responses (convolution reverb) from rooms, chambers, or other architectural structures. Reverberation can also be based on materials like plates or be fully programmed (algorithmic reverb).</dd>
+          <dt id="term-parallel-processing"><strong>Parallel processing</strong></dt>
+          <dd>Blending a processed copy of a signal with the original. Parallel compression, for instance, adds density while the transients of the original remain audible. Compressors in series, by contrast, work one after the other.</dd>
 
-          <dt><strong>Sidechain</strong></dt>
-          <dd>The act of Triggering effects of one track based on the volume of another track. A typical application is for the kick to be heard by Compressing the bass when the kick drum hits. A sidechain also ensures that specific frequencies in processors, such as the lowest frequencies in a compressor, are ignored to reduce pumping.</dd>
+          <dt id="term-phase"><strong>Phase</strong></dt>
+          <dd>The position of a wave within its cycle, measured in degrees. When two similar signals are combined, some frequencies are strengthened and others weakened; the result depends on their relative phase and level.</dd>
 
-          <dt><strong>Spill</strong></dt>
-          <dd>Refers to the noise from other instruments in a close microphone, e.g. the high-hat in tom recordings.</dd>
+          <dt id="term-phase-alignment"><strong>Phase alignment</strong></dt>
+          <dd>Adjusting the timing or the phase of related signals, such as several microphones on one drum or a kick and a bass, so that they support each other. It is often used to preserve the low end.</dd>
 
-          <dt><strong>Sonic Weight</strong></dt>
-          <dd>Refers to the bass area of the frequency range in relation to the rest of the spectrum. A pronounced bass response increases the physical perception of sound and contributes to heaviness.</dd>
+          <dt id="term-plugin"><strong>Plugin</strong></dt>
+          <dd>A piece of software that adds an effect, a processor, or an instrument to a digital audio workstation.</dd>
 
-          <dt><strong>Stems</strong></dt>
-          <dd>Are sub-mixes in a music production, typically for vocals, guitars, bass, or drums. These sub-mixes are either grouped on Auxiliary Busses or exported as audio for mastering.</dd>
+          <dt id="term-polarity"><strong>Polarity</strong></dt>
+          <dd>Which way up a waveform is. Reversing the polarity turns the whole waveform upside down, so that every positive value becomes negative and vice versa. Two identical signals of opposite polarity cancel each other completely. See also <a href="#term-phase">phase</a>.</dd>
 
-          <dt><strong>Stereo Widening</strong></dt>
-          <dd>The process of widening the stereo image beyond the maximum position afforded by Panning control using psychoacoustic processors.</dd>
+          <dt id="term-punch"><strong>Punch</strong></dt>
+          <dd>The impression of a short and powerful blow. It is related to a clear attack and a quick change in level, although listeners and engineers use the term in different ways.</dd>
 
-          <dt><strong>Template</strong></dt>
-          <dd>Music production utilises templates to reduce the effort required for signal routing and preparation. Templates are occasionally used to achieve a more coherent sound across all songs on a record or a signature sound.</dd>
+          <dt id="term-quad-tracking" data-letter="Q"><strong>Quad-tracking</strong></dt>
+          <dd>Recording four separate takes of the same part, usually two for each side. See also <a href="#term-double-tracking">double-tracking</a>.</dd>
 
-          <dt><strong>Time Alignment</strong></dt>
-          <dd>Refers to the Phase correlation of various tracks in a Multitrack. Time alignment improves phase correlation between instruments, such as overheads and snare in a drum recording, to reduce frequency cancellation.</dd>
+          <dt id="term-re-amping" data-letter="R"><strong>Re-amping</strong></dt>
+          <dd>Playing a recorded signal, usually a <a href="#term-direct-injection-di">DI</a> track, through an amplifier or an amplifier simulation to give it a new sound.</dd>
 
-          <dt><strong>Tone-Matching</strong></dt>
-          <dd>see Match Equalisation.</dd>
+          <dt id="term-reverb"><strong>Reverb</strong></dt>
+          <dd>The dense reflections that remain after a sound in a room, or an effect that imitates them. <em>Convolution</em> reverbs use recordings of real spaces or devices, and <em>algorithmic</em> ones calculate the reflections.</dd>
 
-          <dt><strong>Transient</strong></dt>
-          <dd>Is important for the Punch and timbre of a sound source and part of the Attack portion of an Envelope, where percussive signals like drum hits produce the most energy.</dd>
+          <dt id="term-saturation" data-letter="S"><strong>Saturation</strong></dt>
+          <dd>Mild distortion that adds overtones and rounds off peaks, as tape machines, tubes, and transformers do when they are driven hard.</dd>
 
-          <dt><strong>Triggering</strong></dt>
-          <dd>Refers to the playback of MIDI information, usually in conjunction with Drum Samples, to enhance or replace drum performances.</dd>
+          <dt id="term-sidechain"><strong>Sidechain</strong></dt>
+          <dd>The signal path that tells a processor when to act. It can carry the sound itself or another one, also called <em>keying</em>. A kick, for example, can trigger a compressor on the bass. Some processors also filter this control signal so that they react less to low frequencies.</dd>
 
-          <dt><strong>Velocity</strong></dt>
-          <dd>Is typically the volume of notes in MIDI regions. In a metal music context, velocity is relevant for Drum Sample Triggering.</dd>
+          <dt id="term-sonic-weight"><strong>Sonic weight</strong></dt>
+          <dd>The impression of mass that comes mainly from strong and sustained low frequencies.</dd>
+
+          <dt id="term-spill"><strong>Spill</strong></dt>
+          <dd>Sound from other sources that a microphone picks up unintentionally, such as cymbals in a tom microphone. Also called <em>bleed</em>.</dd>
+
+          <dt id="term-stem"><strong>Stem</strong></dt>
+          <dd>A mixdown of a group of related tracks, for example all drums or all guitars.</dd>
+
+          <dt id="term-stereo-widening"><strong>Stereo widening</strong></dt>
+          <dd>Processing that increases the differences between the left and the right channel so that a sound seems wider. Strong settings can weaken the sound in mono.</dd>
+
+          <dt id="term-template" data-letter="T"><strong>Template</strong></dt>
+          <dd>A prepared project with tracks, routing, and processing that forms the starting point for new mixes.</dd>
+
+          <dt id="term-time-alignment"><strong>Time alignment</strong></dt>
+          <dd>Shifting recorded tracks in time so that a chosen event, such as the attack of a drum, occurs at the same moment on all of them. See also <a href="#term-phase-alignment">phase alignment</a>.</dd>
+
+          <dt id="term-tone-matching"><strong>Tone matching</strong></dt>
+          <dd>See <a href="#term-match-equalisation">match equalisation</a>.</dd>
+
+          <dt id="term-transient"><strong>Transient</strong></dt>
+          <dd>A very short burst of energy, usually at the beginning of a sound, such as the click of a drumstick or a pick.</dd>
+
+          <dt id="term-triggering"><strong>Triggering</strong></dt>
+          <dd>Using a recorded hit or a MIDI note to play a <a href="#term-drum-samples">sample</a>.</dd>
+
+          <dt id="term-velocity" data-letter="V"><strong>Velocity</strong></dt>
+          <dd>The MIDI value that states how hard a note is played. An instrument usually translates it into volume and often into tone or the choice of sample as well.</dd>
+
+          <dt id="term-virtual-pitch"><strong>Virtual pitch</strong></dt>
+          <dd>A pitch we hear although its fundamental is weak or missing. The brain infers it from the pattern of overtones, which is why distortion can make a bass audible on small speakers.</dd>
         </dl>
+
+        <aside className="citation-box" aria-label="Citation and Licence">
+          <strong>Citation</strong>
+          <p><span data-guide-version-line="">Version 2.0, 29 December 2026</span></p>
+          <p>Please cite as: <span data-guide-citation="">Jan-Peter Herbst &amp; Mark Mynett (2026). <em>Heaviness in Metal Music Production: A Practical Guide</em> (Version 2.0). Self-published, <a href="https://himmp.net">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608063">10.5281/zenodo.17608063</a>.</span></p>
+          <strong>Copyright &amp; Licence</strong>
+          <p>© 2025, 2026 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
+        </aside>
 
         <nav className="chapter-nav">
           <a className="all-chapters" href="../findings.html">Return to All Findings</a>

@@ -23,9 +23,9 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter03Headings: FindingsChapterHeading[] = [
-  { id: "the-test-track-in-solitude", text: "The test track: 'In Solitude'" },
-  { id: "the-no-reference-mix-approach", text: "The \"no reference mix\" approach" },
-  { id: "data-collection-and-documentation-unprecedented-access", text: "Data collection and documentation: unprecedented access" }
+  { id: "the-test-track-in-solitude", text: "The test track: ‘In Solitude’" },
+  { id: "why-there-was-no-reference-mix", text: "Why there was no reference mix" },
+  { id: "what-we-collected", text: "What we collected" }
 ];
 
 export function FindingsChapter03() {
@@ -36,7 +36,7 @@ export function FindingsChapter03() {
       <div className="container">
         <div className="hero-content">
           <h1 className="hero-title">Chapter 3: The controlled experiment</h1>
-          <p className="hero-text">Method, the 'In Solitude' test track, and our no‑reference approach.</p>
+          <p className="hero-text">How the study worked, with one song, eight mixes, and no reference mix.</p>
         </div>
       </div>
     </section>
@@ -63,86 +63,75 @@ export function FindingsChapter03() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'3'" } as Record<string, string>}>
-        <p>The 'Heaviness in Metal Music Production' (HiMMP) project was built on a unique principle: to gain practical insight into <em>how</em> leading metal producers create heaviness, we had to eliminate all other variables. By providing identical, high-quality source material to eight producers, we established a controlled environment. This methodology allowed us to go beyond mere variations in recording quality or performance and discover the fundamental philosophical differences that drive metal music production today.</p>
-
-        <h2 id="the-test-track-in-solitude">The test track: 'In Solitude'</h2>
-        <p>The experiment was based on 'In Solitude', a five-minute composition created specifically for this research.<sup id="ref-1"><a href="#endnote-1">1</a></sup> The song incorporated elements from various metal subgenres: it featured blast beats, technical sections, a half-time breakdown, and atmospheric passages. This varied arrangement provided producers with a comprehensive setup to demonstrate their approach to heaviness across different musical contexts.</p>
-        <p>Following composition, the song was recorded professionally. The multitrack session<sup id="ref-2"><a href="#endnote-2">2</a></sup> provided to producers included:</p>
-        <ul>
-          <li>Complete drum recordings with both raw and time-aligned versions;</li>
-          <li>MIDI trigger tracks<sup id="ref-3"><a href="#endnote-3">3</a></sup> for kick, snare, and toms;</li>
-          <li>High-quality drum sample libraries<sup id="ref-4"><a href="#endnote-4">4</a></sup> created from the recording session;</li>
-          <li>Multiple recording setups for all guitars and bass (different amplifiers and microphone combinations, see Figure 3.1);</li>
-          <li>Additional direct injection (DI) tracks<sup id="ref-5"><a href="#endnote-5">5</a></sup> for re-amping<sup id="ref-6"><a href="#endnote-6">6</a></sup>;</li>
-          <li>MIDI data for orchestral elements (strings, brass, synthesizers).</li>
-        </ul>
-
-        <p>This comprehensive package gave producers maximum flexibility to implement their vision while ensuring all artistic decisions resulted from production philosophy rather than source limitations.</p>
-        <p>The complete dataset, including multitrack recordings (Figure 3.2), is available for research and educational purposes.<sup id="ref-7"><a href="#endnote-7">7</a></sup></p>
-
-        <div className="figure figure-numbered">
-          <ChapterFigure src="Figures/Fig3.1_Guitars.jpg" alt="Multiple microphone setups for the guitar recordings" />
-          <div className="figure-caption">Multiple microphone setups for the guitar recordings.</div>
-        </div>
-
-        <div className="figure figure-numbered">
-          <ChapterFigure src="Figures/Fig3.2_Arrangement.png" alt="Multitrack of 'In Solitude' in Pro Tools; all tracks except toms and production FX" />
-          <div className="figure-caption">Multitrack of 'In Solitude' in Pro Tools; all tracks except toms and production FX.</div>
-        </div>
-
-        <p>Comparing these mixes is not intended as a competition. A closer examination of each mix instead demonstrates the production techniques that have proven effective for these eight highly respected, Grammy Award-winning producers, each bringing a unique sonic identity to their work. The approaches and methods that work for one producer may not necessarily apply to another. Each of these producers has developed a mixing methodology that succeeds within their own framework. The project aims to document and understand these different pathways to heaviness. Ranking them or determining which is "best" would miss the fundamental purpose of the research.</p>
-
-        <h2 id="the-no-reference-mix-approach">The "no reference mix" approach</h2>
-        <p>A strategic decision involved providing no reference mix to the producers. While unconventional, this approach ensured each producer's mix represented their uninfluenced vision for how the song should sound. This methodology revealed stark differences and unprecedented insight into their conceptualisation of heaviness that might have been obscured had producers been working toward a predetermined sonic blueprint.</p>
-
-        <h2 id="data-collection-and-documentation-unprecedented-access">Data collection and documentation: unprecedented access</h2>
-        <p>We collected multiple forms of data from each producer:</p>
-        <ul>
-          <li>Video recordings of mixing sessions;</li>
-          <li>Semi-structured interviews exploring their conceptual understanding of heaviness;</li>
-          <li>Detailed walkthroughs of their mixing decisions for 'In Solitude';</li>
-          <li>Final stereo mixes and individual stem exports.<sup id="ref-8"><a href="#endnote-8">8</a></sup></li>
-        </ul>
-        <p>This multifaceted approach allowed us to compare and verify connections between what producers said about heaviness, how they actually implemented those concepts, and the sonic results of their work. In total, the project collected over 15 hours of video documentation, as well as eight complete mixes and 32 individual stem exports for comparative analysis.</p>
-        <p>The full video documentation, including producer interviews and mixing session recordings, is available on the project's YouTube channel: <a href="https://www.youtube.com/@HiMMP-Research" target="_blank" rel="noopener noreferrer">https://www.youtube.com/@HiMMP-Research</a></p>
-
-        <aside className="sidebar-box">
-          <strong>Sidebar: The controlled variable approach</strong>
-          <p>While most music production research examines completed commercial releases, this study's original approach of having multiple producers mix identical material allowed for a direct comparison of production approaches. By controlling the "what" (the recorded material), the study isolated the "how" (production techniques) and "why" (conceptual understanding) to offer insights impossible to obtain through traditional methods.</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <strong>Call to action</strong>
-          <p>Experience the methodology firsthand by downloading the multitrack session of 'In Solitude' and by watching the interview videos. Compare how different producers approached identical material and conduct your own mixing experiments to better understand the techniques discussed in <em>Heaviness in Metal Music Production: A Practical Guide</em>. The complete multitrack recording, final mixes, and stems are available for download here: <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">HiMMP Research Dataset</a>.</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <h3>Key heuristics</h3>
-          <ul>
-            <li>Use controlled constraints (one song, fixed source material) to focus on what your production decisions actually change.</li>
-            <li>Try mixing the same multitracks in several ways (more naturalistic, more hyperreal) to expose your own habits and blind spots.</li>
-            <li>Occasionally work without a reference mix to hear what you naturally gravitate towards, then compare against references to calibrate.</li>
-            <li>Document your decisions and outcomes; treat each mix as an experiment you can learn from, not just a one-off product.</li>
-          </ul>
-        </aside>
-
-        <h2 id="endnotes">Endnotes</h2>
-        <ol className="endnotes">
-          <li id="endnote-1">You can listen to our own mix of 'In Solitude' on Spotify: <a href="https://open.spotify.com/track/3qk8nfMpCTLHtGSew8oD7O?si=dc064f8fa2fb4bfd" target="_blank" rel="noopener noreferrer">https://open.spotify.com/track/3qk8nfMpCTLHtGSew8oD7O?si=dc064f8fa2fb4bfd</a> <a className="backref" href="#ref-1">↩</a></li>
-          <li id="endnote-2">A project within a digital audio workstation that allows processing on individual tracks of a recording. <a className="backref" href="#ref-2">↩</a></li>
-          <li id="endnote-3">A digital protocol for communication between instruments and computers. <a className="backref" href="#ref-3">↩</a></li>
-          <li id="endnote-4">Pre-recorded and sometimes pre-mixed recordings of individual drum shells or cymbals. <a className="backref" href="#ref-4">↩</a></li>
-          <li id="endnote-5">Recordings of electronic instruments directly into a sound card or mixing device. <a className="backref" href="#ref-5">↩</a></li>
-          <li id="endnote-6">A technique that allows re-recording an already recorded performance using different amplifiers or recording chains. <a className="backref" href="#ref-6">↩</a></li>
-          <li id="endnote-7">All materials can be accessed here: <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur</a> <a className="backref" href="#ref-7">↩</a></li>
-          <li id="endnote-8">Sub-mixes of instrument groups such as drums, bass, guitars, and vocals. <a className="backref" href="#ref-8">↩</a></li>
-        </ol>
-
-        <aside className="citation-box" aria-label="Citation and Licence">
+<p>Commercial releases make it hard to tell what a producer contributed because the song, the musicians, and the recording differ every time. The HiMMP project therefore gave the same high-quality recordings to eight leading metal producers. With the composition and the performances held constant, we could compare how each producer turned one set of tracks into a finished, heavy mix.</p>
+<p>In everything else, the producers were free. They chose their own tools, sounds, and samples, worked in their own way, and applied as much mastering processing as they considered right. A comparison therefore shows eight complete approaches, and it cannot attribute a difference in sound to one tool or one belief.</p>
+<h2 id="the-test-track-in-solitude">The test track: ‘In Solitude’</h2>
+<p>‘In Solitude’ is a composition of about five minutes that was written for this research.<sup id="ref-1"><a href="#endnote-1">1</a></sup> It combines elements of several metal subgenres, including blast beats, technical passages, a half-time breakdown, and atmospheric sections, so that producers would have to deal with heaviness in different musical contexts.</p>
+<p>The song was recorded professionally, and the producers received an edited multitrack session<sup id="ref-2"><a href="#endnote-2">2</a></sup> with:</p>
+<ul>
+<li>the complete drum recording, edited, plus the unedited toms as an alternative;</li>
+<li>trigger tracks<sup id="ref-3"><a href="#endnote-3">3</a></sup> for adding drum samples;</li>
+<li>drum samples<sup id="ref-4"><a href="#endnote-4">4</a></sup> taken from the recorded kit;</li>
+<li>all rhythm guitars and the bass through several amplifiers and microphones (Figure 3.1);</li>
+<li>direct injection (DI) tracks<sup id="ref-5"><a href="#endnote-5">5</a></sup> of the guitars and the bass for re-amping<sup id="ref-6"><a href="#endnote-6">6</a></sup>;</li>
+<li>strings, brass, and backing vocals as stereo stems, with single tracks available on request.</li>
+</ul>
+<p>With this package, producers could work with the supplied sounds, rebuild them, or combine both. The multitrack recordings (Figure 3.2) and the rest of the dataset are available for research and education.<sup id="ref-7"><a href="#endnote-7">7</a></sup></p>
+<div className="figure figure-numbered">
+<ChapterFigure src="Figures/Fig3.1_Guitars.jpg" alt="Guitar speaker cabinets in a recording room with several microphones placed close to the speakers." />
+<div className="figure-caption"><strong>Figure 3.1:</strong> Microphone setups for the guitar recordings.</div>
+</div>
+<div className="figure figure-numbered">
+<ChapterFigure src="Figures/Fig3.2_Arrangement.png" alt="Screenshot of the Pro Tools session with coloured tracks for drums, bass, guitars, orchestration, and vocals arranged along the song’s timeline." />
+<div className="figure-caption"><strong>Figure 3.2:</strong> The multitrack of ‘In Solitude’ in Pro Tools, showing all tracks except toms and production effects.</div>
+</div>
+<p>Our comparison is not a competition, since all eight producers are highly respected, and each has developed a way of mixing that works within their own framework and may not suit someone else’s. We wanted to document and understand these different routes to heaviness. Ranking them would miss the purpose of the research.</p>
+<h2 id="why-there-was-no-reference-mix">Why there was no reference mix</h2>
+<p>Producers normally receive a rough mix that shows what the band has in mind. We left it out on purpose because it would have carried our own ideas about how the song should sound. The producers therefore had to develop their own vision, and the clear differences between the mixes suggest that they did.</p>
+<h2 id="what-we-collected">What we collected</h2>
+<p>The producers mixed the song independently and in their own time. We then met them in a studio, so that the study draws on four kinds of material:</p>
+<ul>
+<li>semi-structured interviews about their understanding of heaviness;</li>
+<li>detailed walkthroughs of the finished mix of ‘In Solitude’, with the session on screen;</li>
+<li>the final stereo mix;</li>
+<li>stems<sup id="ref-8"><a href="#endnote-8">8</a></sup> of the main instrument groups.</li>
+</ul>
+<p>These sources allowed us to compare what producers said about heaviness, what they did in the session, and what the result sounds like. The interviews and walkthroughs last 15 hours and 26 minutes in total, and the audio comprises eight mixes and 32 stems. After grouping the ideas that recurred in the interviews, we compared the mixes and stems by careful listening, at their original loudness and matched in loudness. Visual analysis supported this work and helped to explain some of the differences.</p>
+<p>All interviews and walkthroughs are available on the <a href="https://www.youtube.com/@HiMMP-Research" target="_blank" rel="noopener noreferrer">HiMMP YouTube channel</a>.</p>
+<aside className="sidebar-box">
+<h3>What the comparison can and cannot show</h3>
+<p>Because the recordings were the same for everyone, the study makes different ways of mixing one song directly comparable, and the interviews add the reasons behind them. It does not measure how listeners respond, and one song with eight producers from three Western countries cannot represent metal production as a whole. When this guide describes what a mix sounds like, it reports our own listening. We encourage you to check it with your ears.</p>
+</aside>
+<aside className="sidebar-box">
+<h3>Try this</h3>
+<p>Mix ‘In Solitude’ yourself before you listen to the eight mixes. Download the multitrack from the <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">HiMMP Research Dataset</a>, work without a reference, and write down your main decisions. Then compare your mix with those of the producers and watch how they explain theirs.</p>
+</aside>
+<aside className="sidebar-box">
+<h3>Rules of thumb</h3>
+<ul>
+<li>Work with constraints, such as one song and fixed recordings, to hear what your production decisions actually change.</li>
+<li>Mix the same multitrack twice to discover your habits and blind spots. Keep the feel of the performance in the first version, and push timing and sound further in the second.</li>
+<li>Work without a reference mix now and then to find out what you naturally move towards. Compare it with references afterwards.</li>
+<li>Document your decisions and their results, so that each mix becomes an experiment you can learn from.</li>
+</ul>
+</aside>
+<h2 id="endnotes">Endnotes</h2>
+<ol className="endnotes">
+<li id="endnote-1">Our own mix of ‘In Solitude’ is available on <a href="https://open.spotify.com/track/3qk8nfMpCTLHtGSew8oD7O?si=dc064f8fa2fb4bfd" target="_blank" rel="noopener noreferrer">Spotify</a>. <a className="backref" href="#ref-1">↩</a></li>
+<li id="endnote-2">A project within a digital audio workstation that holds each recorded track separately, so that it can be processed on its own. <a className="backref" href="#ref-2">↩</a></li>
+<li id="endnote-3">Tracks that mark each drum hit, as MIDI notes or short audio signals, so that a sample can be played at the same moment. <a className="backref" href="#ref-3">↩</a></li>
+<li id="endnote-4">Recordings of single hits on individual drums, which can be blended with the original recording or replace it. <a className="backref" href="#ref-4">↩</a></li>
+<li id="endnote-5">Recordings of an electric instrument straight into an audio interface or mixing desk, without an amplifier. <a className="backref" href="#ref-5">↩</a></li>
+<li id="endnote-6">Sending a recorded DI signal through an amplifier, or an amplifier simulation, to create a new tone from the same performance. <a className="backref" href="#ref-6">↩</a></li>
+<li id="endnote-7">All materials are available in the <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">HiMMP Research Dataset</a>. The public package also contains MIDI files of the orchestration, which the producers did not receive. <a className="backref" href="#ref-7">↩</a></li>
+<li id="endnote-8">Sub-mixes of instrument groups. Each producer supplied drums, bass, guitars, and vocals. <a className="backref" href="#ref-8">↩</a></li>
+</ol>
+<aside className="citation-box" aria-label="Citation and Licence">
           <strong>Citation</strong>
-          <p>Please cite as: Jan-Peter Herbst &amp; Mark Mynett (2025). <em>Heaviness in Metal Music Production: A Practical Guide</em>. Self-Published, <a href="https://himmp.net" target="_blank" rel="noopener noreferrer">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608064" target="_blank" rel="noopener noreferrer">10.5281/zenodo.17608064</a>.</p>
+          <p><span data-guide-version-line="">Version 2.0, 29 December 2026</span></p>
+          <p>Please cite as: <span data-guide-citation="">Jan-Peter Herbst &amp; Mark Mynett (2026). <em>Heaviness in Metal Music Production: A Practical Guide</em> (Version 2.0). Self-published, <a href="https://himmp.net">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608063">10.5281/zenodo.17608063</a>.</span></p>
           <strong>Copyright &amp; Licence</strong>
-          <p>© 2025 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
+          <p>© 2025, 2026 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
         </aside>
         <div className="chapter-resources">
           <div className="container">

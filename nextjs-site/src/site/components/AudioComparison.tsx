@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState, type SyntheticEvent } from "react";
 import { comparisonMixes, type ComparisonMix } from "@/src/site/data/audio-comparison";
+import { claimPlayback, observeNativePlayback, releasePlayback } from "@/src/site/audio/playback-group";
 import { Waveform } from "@/src/site/components/Waveform";
 
 export type AudioComparisonProps = {
@@ -35,6 +36,12 @@ export function AudioComparison({ waveformHeights }: AudioComparisonProps) {
 
   useEffect(() => {
     setStatus(statusFor("ready", comparisonMixes[0]));
+    const audio = audioRef.current;
+    const stopObserving = observeNativePlayback();
+    return () => {
+      stopObserving();
+      if (audio) releasePlayback(audio);
+    };
   }, []);
 
   const handleSelect = useCallback(
@@ -44,10 +51,17 @@ export function AudioComparison({ waveformHeights }: AudioComparisonProps) {
       }
 
       const audio = audioRef.current;
-      const restoreTime = audio && Number.isFinite(audio.currentTime) ? audio.currentTime : 0;
-      const shouldResume = Boolean(audio && !audio.paused);
+      const pending = pendingResumeRef.current;
+      const restoreTime = pending?.time ?? (audio && Number.isFinite(audio.currentTime) ? audio.currentTime : 0);
+      const shouldResume = pending?.play ?? Boolean(audio && !audio.paused);
 
       pendingResumeRef.current = { time: restoreTime, play: shouldResume };
+      if (audio && shouldResume) {
+        claimPlayback(audio, () => {
+          if (pendingResumeRef.current) pendingResumeRef.current.play = false;
+          audio.pause();
+        });
+      }
 
       setActiveId(mix.id);
       setStatus(statusFor("loading", mix));
@@ -87,7 +101,9 @@ export function AudioComparison({ waveformHeights }: AudioComparisonProps) {
   }, [activeMix]);
 
   const handleError = useCallback(
-    (_event: SyntheticEvent<HTMLAudioElement>) => {
+    (event: SyntheticEvent<HTMLAudioElement>) => {
+      pendingResumeRef.current = null;
+      releasePlayback(event.currentTarget);
       setStatus(statusFor("error", activeMix));
     },
     [activeMix]

@@ -12,6 +12,8 @@
  * markup and state. D-3-b retired the controller; nothing
  * DOM-walks chapter audio surfaces any more.
  */
+import { ListeningExample } from "@/src/site/components/ListeningExample";
+
 export type FindingsChapterHeading = { id: string; text: string };
 
 /*
@@ -21,11 +23,10 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter06Headings: FindingsChapterHeading[] = [
-  { id: "emergence-and-philosophy", text: "Emergence and philosophy" },
-  { id: "technical-implementation", text: "Technical implementation" },
-  { id: "the-meta-instrument-concept", text: "The \"meta-instrument\" concept" },
-  { id: "effectiveness-and-application", text: "Effectiveness and application" },
-  { id: "challenges-and-limitations", text: "Challenges and limitations" }
+  { id: "where-the-approach-comes-from", text: "Where the approach comes from" },
+  { id: "how-it-is-done", text: "How it is done" },
+  { id: "what-we-heard", text: "What we heard" },
+  { id: "where-it-becomes-difficult", text: "Where it becomes difficult" }
 ];
 
 export function FindingsChapter06() {
@@ -36,7 +37,7 @@ export function FindingsChapter06() {
       <div className="container">
         <div className="hero-content">
           <h1 className="hero-title">Chapter 6: The hyperreal approach</h1>
-          <p className="hero-text">Engineered extremity: technology‑driven tightness and power.</p>
+          <p className="hero-text">Heaviness through precision, editing, and constructed sound.</p>
         </div>
       </div>
     </section>
@@ -63,117 +64,83 @@ export function FindingsChapter06() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'6'" } as Record<string, string>}>
-        <p>The hyperreal approach stands in stark contrast to the naturalistic philosophy: it is a production methodology that utilises technology to create performances and production aesthetics that transcend natural limitations. Championed prominently by Buster Odeholm, Adam Getgood, and Josh Middleton, this approach represents a fundamental reconceptualisation of metal music production, where heaviness is engineered with technological precision rather than just captured.</p>
-
-        <h2 id="emergence-and-philosophy">Emergence and philosophy</h2>
-        <p>The hyperreal approach developed alongside digital recording technology, particularly with the advent of Digital Audio Workstations (DAWs) that enabled unprecedented editing precision and powerful audio processing. While early metal production sought to document band performances, the hyperreal philosophy embraces the studio as an instrument itself that creates sounds that would be physically impossible to achieve in a live setting.</p>
-        <p>Ultimate tightness, even beyond human capabilities, is the foundation of maximum sonic weight<sup id="ref-1"><a href="#endnote-1">1</a></sup> and impact, explains Odeholm, articulating the central tenet of this approach. Consistent with hyperreal philosophy, these producers believe that eliminating every microsecond of performance inconsistency allows the combined sonic elements to achieve maximum power. Getgood describes the resulting sound as 'mechanical yet musical', a seemingly paradoxical quality that characterises modern extreme metal production.</p>
-        <p>This philosophy has been particularly influential in contemporary technical death metal, deathcore, djent, and progressive metal, where extreme precision has become not just a production value but a compositional element itself.</p>
-
-        <h2 id="technical-implementation">Technical implementation</h2>
-        <p>Hyperreal production employs numerous specialised techniques to achieve its characteristic sonic impact:</p>
-        <ul>
-          <li><strong>Phase-Aligned Transients:</strong> Perhaps the most radical departure from traditional mixing is Odeholm's approach to phase relationships. He precisely aligned the transients<sup id="ref-2"><a href="#endnote-2">2</a></sup> and even waveform cycles of kick drum, bass, and guitars, rather than accepting the natural timing variations between instruments. 'I edit down to the sample level for phase alignment', Odeholm explained, 'something that cannot be accomplished with even the tightest but unedited performances'. This creates the sensation of a single, massive sonic event rather than separate instruments.</li>
-          <li><strong>Extensive Sample Augmentation:</strong> While naturalistic producers use samples selectively, hyperreal mixing often employs multiple layers of samples to construct the ideal drum sound. Jens Bogren (who bridges both approaches in some respects) described using four distinct kick samples in his mix of 'In Solitude', each serving a specific sonic purpose. Middleton took an even more decisive approach by completely replacing the kick, snare, and toms with programmed samples to achieve his specific vision for the sound.</li>
-          <li><strong>Template-Based Workflow:</strong> Hyperreal producers often develop sophisticated processing templates<sup id="ref-3"><a href="#endnote-3">3</a></sup> that embody their signature sound. Odeholm employed tone-matching EQ<sup id="ref-4"><a href="#endnote-4">4</a></sup> extensively to capture the spectral characteristics of his preferred sounds and apply them consistently across projects. This ensures his productions maintain a consistent sonic identity regardless of the source material: a practice he defended as creating a reliable "sonic brand" that clients specifically seek out.</li>
-          <li><strong>Split-Band Processing:</strong> The hyperreal approach employs highly targeted processing to isolate and enhance specific frequency bands. Odeholm's kick drum treatment exemplifies this methodology: he used a perfectly consistent one-shot sample exclusively for sub-bass, bass, and mid frequencies while retaining the original kick recording for high-frequency detail. This hybrid technique ensures consistent low-end impact combined with natural performance variation in the attack portion.</li>
-          <li><strong>Multiband Dynamic Control:</strong> All hyperreal producers employed sophisticated multiband compression<sup id="ref-5"><a href="#endnote-5">5</a></sup> on guitars to control palm-muted<sup id="ref-6"><a href="#endnote-6">6</a></sup> resonances without compromising overall tone. Middleton described the outcome as creating a 'linear sausage shape' of guitar sound that produces a waveform with remarkably consistent spectral content regardless of playing technique or note choice. This creates the wall-of-sound effect characteristic of modern metal production.</li>
-        </ul>
-
-        <h2 id="the-meta-instrument-concept">The "meta-instrument" concept</h2>
-        <p>The defining characteristic of hyperreal production culminates in what we will explore in <a href="./07-meta-instrument.html">Chapter 7</a> as the meta-instrument concept, where guitars, bass, and drums blend into a single unified force. Getgood describes the resulting sound as one cohesive entity that creates a singular sonic impact beyond what is possible in acoustic reality.</p>
-
-                <aside className="sidebar-box">
-          <strong>Sidebar 1: The machine as metaphor</strong>
-          <p>Hyperreal producers frequently reference mechanical imagery: tanks, Terminators, and industrial machinery. This reflects how this approach reimagines the band as a precision-engineered sonic apparatus rather than a collection of individual performers.</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <strong>Sidebar 2: The editing paradox</strong>
-          <p>While sample-perfect editing might seem at odds with musical feel, hyperreal producers argue that listeners actually perceive ultra-tight performances as more powerful than natural playing: the apparent contradiction between mechanical precision and emotional impact.</p>
-        </aside>
-
-        <h2 id="effectiveness-and-application">Effectiveness and application</h2>
-        <p>The research demonstrated that hyperreal approaches excel at creating specific qualities valued in modern extreme metal:</p>
-        <ul>
-          <li>Exceptional clarity in fast technical sections;</li>
-          <li>Maximised perceived loudness and density;</li>
-          <li>Consistent impact, regardless of performance complexity;</li>
-          <li>An impossibly precise, almost superhuman quality.</li>
-        </ul>
-        <p>These characteristics are particularly effective in subgenres like technical death metal, deathcore, and djent, where compositional complexity demands exceptional clarity to be properly appreciated. As Getgood noted, certain musical ideas simply cannot be properly conveyed without the precision that hyperreal production provides.</p>
-
-        <h2 id="challenges-and-limitations">Challenges and limitations</h2>
-        <p>Despite its effectiveness, hyperreal production faces criticism for potentially sacrificing emotional connection in pursuit of technical perfection. Even Odeholm acknowledged this limitation, particularly regarding vocals: 'Vocals are of minimal importance for heaviness to me', he admitted, sometimes seeing them as detracting from the instrumental impact. This perspective highlights the potential trade-off between technical impressiveness and emotional resonance.</p>
-        <p>Additionally, the hyperreal approach requires exceptional technical expertise and significant time investment, which makes it less accessible to developing producers or bands with limited resources. As Dave Otero noted, while acknowledging the power of hyperreal techniques, 'It's a question of appropriate application. Not every band needs or benefits from this approach'.</p>
-
-        <blockquote className="pull-quote">
-          <div className="pull-quote-content">
-            <p>'If you're talking about being as heavy as possible, then the hyperreal approach is definitely the way to go'.</p>
-            <footer>— Buster Odeholm</footer>
-          </div>
-          <div className="pull-quote-photo">
-            <img src="../assets/images/people/Odeholm.jpg" alt="Buster Odeholm" loading="lazy" />
-          </div>
-        </blockquote>
-
-        <p>The hyperreal philosophy views heaviness as something to be constructed through meticulous engineering rather than simply captured. When implemented skilfully, it creates a distinctive form of heaviness that has become the defining sound of modern extreme metal.</p>
-
-        <blockquote className="pull-quote">
-          <div className="pull-quote-content">
-            <p>'Certain frequencies hit in a certain way, everything in phase... you get that fist in your ear when guitar, bass, kick transients all land together'.</p>
-            <footer>— Buster Odeholm</footer>
-          </div>
-          <div className="pull-quote-photo">
-            <img src="../assets/images/people/Odeholm.jpg" alt="Buster Odeholm" loading="lazy" />
-          </div>
-        </blockquote>
-
-        <blockquote className="pull-quote">
-          <div className="pull-quote-content">
-            <p>'It's just more abrasive, like a chainsaw to the ear, as opposed to a freight train rolling over you or something like that. I guess it's like different ways of being killed in a horror film; it can still be heavy and aggressive but in a different way'.</p>
-            <footer>— Josh Middleton</footer>
-          </div>
-          <div className="pull-quote-photo">
-            <img src="../assets/images/people/Middleton.jpg" alt="Josh Middleton" loading="lazy" />
-          </div>
-        </blockquote>
-
-        <aside className="sidebar-box">
-          <strong>Call to action 1</strong>
-          <p>Experience hyperreal production techniques firsthand by <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">downloading Odeholm's and Getgood's stems for 'In Solitude' from our research archive</a>. Listen closely to how phase-aligned transients create enhanced power and impact. Notice how layered samples construct impossibly consistent drum sounds, and also see how precise dynamic control shapes every element into a unified sonic force.</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <strong>Call to action 2</strong>
-          <p>Try implementing just one hyperreal technique in your next mix: for example, whether it is multiband compression on palm-muted guitars, phase alignment between kick and bass, or parallel processing for enhanced attack. Even selectively applied, these approaches can considerably transform your production's impact and clarity without requiring a complete workflow overhaul.</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <h3>Key heuristics</h3>
-          <ul>
-            <li>Treat the mix as an opportunity to create a larger-than-life, engineered reality rather than a faithful document of a room.</li>
-            <li>Use tight editing, sample layering, and controlled dynamics to maximise articulation and impact, especially in dense or fast material.</li>
-            <li>Accept that hyperreal approaches typically trade natural dynamics for consistency and intelligibility; decide consciously where that trade-off is worthwhile.</li>
-            <li>Think in terms of microscopic control (per-hit, per-syllable, per-note decisions), but always evaluate changes in full musical context.</li>
-          </ul>
-        </aside>
-
-        <h2 id="endnotes">Endnotes</h2>
-        <ol className="endnotes">
-          <li id="endnote-1">Pronounced bass response that increases physical perception and contributes to heaviness. <a className="backref" href="#ref-1">↩</a></li>
-          <li id="endnote-2">The attack portion of sounds that contain energy peaks, particularly in percussive signals. <a className="backref" href="#ref-2">↩</a></li>
-          <li id="endnote-3">Preset signal routing and preparation setups in music production. <a className="backref" href="#ref-3">↩</a></li>
-          <li id="endnote-4">Equalisers that capture frequency response of one signal to transfer to another. <a className="backref" href="#ref-4">↩</a></li>
-          <li id="endnote-5">Compression applied to specific frequency bands rather than the entire signal. <a className="backref" href="#ref-5">↩</a></li>
-          <li id="endnote-6">A playing technique where the performer mutes strings with their picking hand. <a className="backref" href="#ref-6">↩</a></li>
-        </ol>
-
-        <aside className="citation-box" aria-label="Citation and Licence">
+<p>The hyperreal approach treats the studio as a place to create performances and sounds that no band could produce on stage. Heaviness becomes something to construct as well as capture. Buster Odeholm’s mix of ‘In Solitude’ is the clearest example, while Josh Middleton, Dave Otero, and Adam ‘Nolly’ Getgood lean the same way with different priorities.</p>
+<h2 id="where-the-approach-comes-from">Where the approach comes from</h2>
+<p>Digital audio workstations made it possible to edit recordings with a precision that tape never allowed. At the same time, processing became more powerful and could be recalled at any time. Some metal producers used these means to go beyond documenting a band, and the studio itself became an instrument.</p>
+<p>Among the eight producers, Odeholm holds the strongest view of what such precision offers. For him, impact depends on transients<sup id="ref-1"><a href="#endnote-1">1</a></sup> that arrive together and in phase, down to a few samples of digital audio. ‘So, to get that impact, it basically has to be edited’, he said. Getgood also hears heaviness as ‘all of the things hitting at the same time and generating this oneness of the sound’, but he does not think that everything has to sit fully on the grid.</p>
+<p>Contemporary technical death metal, deathcore, djent, and progressive metal have been strongly shaped by this way of working. In these styles, precision is often part of the composition, so that production and songwriting are difficult to separate.</p>
+<h2 id="how-it-is-done">How it is done</h2>
+<p>Hyperreal productions combine several techniques, and the following examples come from the mixes of ‘In Solitude’:</p>
+<ul>
+<li><strong>Aligning attacks:</strong> Odeholm edits kick, bass, and guitars so that their attacks coincide and their low frequencies support each other. He also checks the phase between the three instruments, as he wants their hits to sound like one event.</li>
+<li><strong>Building drums from samples:</strong> Middleton replaced the kick, snare, and toms with library sounds and samples of his own, and he tuned the four kick samples to the same pitch. Extensive layering does not belong to one approach alone, however. Bogren, whose mix sits in the middle of the spectrum, added four samples to the recorded kick.</li>
+<li><strong>Working from templates:</strong> Odeholm starts from a template<sup id="ref-2"><a href="#endnote-2">2</a></sup> and uses tone-matching EQ<sup id="ref-3"><a href="#endnote-3">3</a></sup> to bring new material close to a sound he already likes. He considers tone matching a faster way to a starting point and adjusts the result by ear for each song.</li>
+<li><strong>Splitting frequency ranges:</strong> in Odeholm’s kick drum, one unchanging sample provides most of the low end, while the high frequencies come largely from the acoustic recording. In his experience, listeners do not notice the repetition in the low end, and the variation above keeps the drum believable.</li>
+<li><strong>Controlling palm mutes:</strong> palm-muted<sup id="ref-4"><a href="#endnote-4">4</a></sup> guitars build up low frequencies that vary from note to note. Middleton and Getgood used multiband compression<sup id="ref-5"><a href="#endnote-5">5</a></sup> to even them out, and Middleton described the resulting waveform as ‘quite a linear sausage shape’. Otero sometimes does the same but felt no need for it here, as his boost pedal had already done most of the work.</li>
+</ul>
+<p>One characteristic result of these techniques is the <em>meta-instrument</em>, in which guitars, bass, and sometimes drums merge into one large sound. <a href="./07-meta-instrument.html">Chapter 7</a> is devoted to it.</p>
+<blockquote className="pull-quote">
+<div className="pull-quote-content">
+<p>‘I’m over the sound of a band—a guitar, bass, drums, vocals—that’s boring. I want to maximize everything to make it sound new, make it sound different, or make it compete with maybe electronic styles that have that full frequency range.’</p>
+<footer>Buster Odeholm</footer>
+</div>
+<div className="pull-quote-photo">
+<img src="../assets/images/people/Odeholm.jpg" alt="Buster Odeholm" loading="lazy" />
+</div>
+</blockquote>
+<h2 id="what-we-heard">What we heard</h2>
+<p>The hyperreal versions of ‘In Solitude’ share several qualities, even though their producers reached them in different ways. Guitars and drum shells are bright and close, hits remain even at high speed, and the spectrum is densely filled. The mixes by Middleton, Otero, and Odeholm are also the loudest, and in Odeholm’s the level hardly changes from beginning to end.</p>
+<p>Such qualities can suit technical death metal, deathcore, and djent, where fast and complex parts need to stay intelligible. An even sound also carries rhythmic detail that might blur in a more natural mix.</p>
+<ListeningExample example="ch06-loudness" question={<><p>Both clips contain the same passage of Odeholm’s mix. One of them is played almost 5 dB louder. Before you look at the answer, decide which one sounds heavier and why.</p></>} answer={<><p>The recording is identical, and only the playback level differs. A louder version often sounds fuller, clearer, and heavier. When you compare mixes, or your own mix before and after processing, match their loudness first. Scheps made the same point about the compressor on his own master bus. Once he had matched the levels, he found that ‘it was just making the mix louder’ and removed it, although it may still have been active in the version he sent us.</p></>}><h3>Listen: how much of the impact is loudness?</h3></ListeningExample>
+<h2 id="where-it-becomes-difficult">Where it becomes difficult</h2>
+<p>Precision has its price, however, and several producers warned that excessive editing can make a performance sound programmed. Middleton, himself a guitarist, said that he always chases perfection, ‘but to a limit when it sounds fake’. Otero sees both tight editing and human performance as tools for different songs. In his view, a picture-perfect performance can bring clarity, whereas one with a human element lets listeners hear the person behind the music.</p>
+<p>Hyperreal production also takes time and expertise because aligning, layering, and controlling many tracks can slow a project down, and it is easy to solve problems that the song does not have. It therefore helps to decide early which parts need such precision and which ones benefit from being left alone.</p>
+<p>Because every element competes for space, vocals pose a particular challenge. Odeholm described the task as weaving them in so that they do not ‘disrupt the heaviness’ of dense instrumental music. He was speaking about his own band and his personal preference, and other producers in the study gave the vocals far more prominence.</p>
+<blockquote className="pull-quote">
+<div className="pull-quote-content">
+<p>‘It’s just more abrasive, like a chainsaw to the ear, as opposed to a freight train rolling over you or something like that. I guess it’s like different ways of being killed in a horror film; it can still be heavy and aggressive but in a different way.’</p>
+<footer>Josh Middleton</footer>
+</div>
+<div className="pull-quote-photo">
+<img src="../assets/images/people/Middleton.jpg" alt="Josh Middleton" loading="lazy" />
+</div>
+</blockquote>
+<p>Middleton’s comparison is a reminder that hyperreal density is one kind of heaviness among others. The chainsaw stands for the abrasive sound of lo-fi black metal, and the freight train for the crushing weight that modern precision can achieve. A third kind, for him, is the raw intensity of the performances by Korn and Slipknot.</p>
+<aside className="sidebar-box">
+<h3>Machines as metaphors</h3>
+<p>Mechanical images came up repeatedly in the interviews. Getgood compared the combined sound of guitars, bass, and drums to something between an animal and a machine, and Nordström imagined ‘one big tank going forward’. The images describe weight and momentum, and they are not limited to producers with a hyperreal approach.</p>
+</aside>
+<aside className="sidebar-box">
+<h3>Listen further</h3>
+<p>Download Odeholm’s and Getgood’s stems of ‘In Solitude’ from the <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">HiMMP Research Dataset</a>. Compare how consistent the individual drum hits are and how much of the low end comes from the kick, the bass, and the guitars.</p>
+</aside>
+<aside className="sidebar-box">
+<h3>Try this</h3>
+<p>Use a single hyperreal technique in your next mix, such as multiband compression on palm-muted guitars, aligning kick and bass, or a parallel layer that adds attack to the drums. Keep a version without it, match the loudness of both, and compare them in the full mix before you decide.</p>
+</aside>
+<aside className="sidebar-box">
+<h3>Rules of thumb</h3>
+<ul>
+<li>Treat the mix as an opportunity to create a larger-than-life sound when the music calls for one.</li>
+<li>Use tight editing, layered samples, and controlled dynamics where dense or fast material needs articulation.</li>
+<li>Expect to trade natural dynamics for consistency, and decide where this trade is worthwhile.</li>
+<li>Work on a single hit, note, or syllable where it matters, but judge each change with all instruments playing.</li>
+</ul>
+</aside>
+<h2 id="endnotes">Endnotes</h2>
+<ol className="endnotes">
+<li id="endnote-1">The short peaks at the beginning of a sound, which are particularly strong in drums and picked guitars. <a className="backref" href="#ref-1">↩</a></li>
+<li id="endnote-2">A prepared session with routing, plugins, and settings that can be reused. <a className="backref" href="#ref-2">↩</a></li>
+<li id="endnote-3">An equaliser that analyses the frequency balance of one recording and adjusts another towards it. <a className="backref" href="#ref-3">↩</a></li>
+<li id="endnote-4">A playing technique in which the picking hand rests on the strings near the bridge. It shortens the notes and emphasises their low end. <a className="backref" href="#ref-4">↩</a></li>
+<li id="endnote-5">Compression that works separately on different frequency ranges. <a className="backref" href="#ref-5">↩</a></li>
+</ol>
+<aside className="citation-box" aria-label="Citation and Licence">
           <strong>Citation</strong>
-          <p>Please cite as: Jan-Peter Herbst &amp; Mark Mynett (2025). <em>Heaviness in Metal Music Production: A Practical Guide</em>. Self-Published, <a href="https://himmp.net" target="_blank" rel="noopener noreferrer">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608064" target="_blank" rel="noopener noreferrer">10.5281/zenodo.17608064</a>.</p>
+          <p><span data-guide-version-line="">Version 2.0, 29 December 2026</span></p>
+          <p>Please cite as: <span data-guide-citation="">Jan-Peter Herbst &amp; Mark Mynett (2026). <em>Heaviness in Metal Music Production: A Practical Guide</em> (Version 2.0). Self-published, <a href="https://himmp.net">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608063">10.5281/zenodo.17608063</a>.</span></p>
           <strong>Copyright &amp; Licence</strong>
-          <p>© 2025 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
+          <p>© 2025, 2026 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
         </aside>
         <div className="chapter-resources">
           <div className="container">

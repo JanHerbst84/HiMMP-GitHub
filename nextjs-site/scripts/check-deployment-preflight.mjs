@@ -2,6 +2,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import process from "node:process";
 import { locFor } from "./site-config.mjs";
+import { checkGuideMeta, guideMetaExpectations, readGuideVersion } from "./check-guide-version.mjs";
 
 const appRoot = process.cwd();
 const repoRoot = path.resolve(appRoot, "..");
@@ -9,6 +10,7 @@ const outDir = path.join(appRoot, "out");
 const routesPath = path.join(appRoot, "src/site/routes.ts");
 const metadataOverridesPath = path.join(appRoot, "src/site/metadata-overrides.json");
 const requireAudio = process.argv.includes("--require-audio");
+const guide = readGuideVersion();
 
 function fail(message) {
   failures.push(message);
@@ -246,8 +248,16 @@ for (const sourceFile of routeSourceFiles) {
     }
   }
 
+  const isGuide = sourceFile === "findings.html" || sourceFile.startsWith("findings/");
+  const guideMeta = isGuide ? guideMetaExpectations(sourceFile, guide) : new Map();
+  if (isGuide) {
+    for (const failure of checkGuideMeta(html, guideMeta)) fail(`${sourceFile}: ${failure}`);
+  }
+  const guideMarkerPrefixes = [...guideMeta.keys()].map((key) => `meta:${key}:`);
   const exportedSeoMarkers = new Set(additionalSeoMarkers(html));
   for (const marker of additionalSeoMarkers(sourceHtml)) {
+    // These exact fields are checked against the guide version above.
+    if (guideMarkerPrefixes.some((prefix) => marker.startsWith(prefix))) continue;
     if (!exportedSeoMarkers.has(marker)) {
       fail(`${sourceFile}: missing legacy SEO head marker ${marker}`);
     }

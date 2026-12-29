@@ -1,0 +1,1322 @@
+{
+  "version": 1,
+  "songEndBar": 255,
+  "sections": [
+    [
+      "verse-1",
+      "Verse 1",
+      5,
+      21
+    ],
+    [
+      "pre-chorus-1",
+      "Pre-chorus 1",
+      29,
+      37
+    ],
+    [
+      "chorus-1",
+      "Chorus 1",
+      37,
+      53
+    ],
+    [
+      "post-chorus",
+      "Post-chorus",
+      53,
+      65
+    ],
+    [
+      "verse-2",
+      "Verse 2",
+      65,
+      81
+    ],
+    [
+      "pre-chorus-2",
+      "Pre-chorus 2",
+      89,
+      97
+    ],
+    [
+      "chorus-2",
+      "Chorus 2",
+      97,
+      121
+    ],
+    [
+      "piano-link",
+      "Piano link",
+      121,
+      129
+    ],
+    [
+      "breakdown",
+      "Breakdown",
+      129,
+      207
+    ],
+    [
+      "last-chorus",
+      "Last chorus",
+      215,
+      247
+    ],
+    [
+      "outro",
+      "Outro",
+      247,
+      255
+    ]
+  ],
+  "sources": {
+    "himmp": {
+      "label": "HiMMP",
+      "originals": {
+        "drums": "2) Original Stems for Comparison/1 Research Team/Research Team_Heaviness in Metal Music Production_Research Team_Drums Stem.wav",
+        "bass": "2) Original Stems for Comparison/1 Research Team/Research Team_Heaviness in Metal Music Production_Research Team_Bass Stem.wav",
+        "guitars": "2) Original Stems for Comparison/1 Research Team/Research Team_Heaviness in Metal Music Production_Research Team_Guitars Stem.wav",
+        "vocals": "2) Original Stems for Comparison/1 Research Team/Research Team_Heaviness in Metal Music Production_Research Team_Vocals Stem.wav",
+        "master": "1) Original Volume Masters/1. Research Team Mix_HiMMP_Original Master.wav",
+        "matchedMaster": "3) Loudness-Matched Masters for Comparison/1. Research Team Mix_HiMMP -10.4 LUFS.wav"
+      },
+      "alignments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "stemsOffset": 1.755,
+          "masterOffset": 1.755,
+          "rawDrumsResidualMs": 0.25,
+          "rawDrumsWindows": 16,
+          "masterMinusStems": {
+            "drums": {
+              "offset": 0.0,
+              "residualMs": 0.0,
+              "windows": 16
+            },
+            "bass": {
+              "offset": 0.0,
+              "residualMs": 0.125,
+              "windows": 15
+            },
+            "guitars": {
+              "offset": 0.0,
+              "residualMs": 0.0,
+              "windows": 14
+            },
+            "vocals": {
+              "offset": 0.0,
+              "residualMs": 0.0,
+              "windows": 12
+            }
+          },
+          "website": {
+            "drums": {
+              "path": "assets/audio/stems/drums/himmp.mp3",
+              "offset": 1.755,
+              "duration": 296.13563,
+              "waveformResidualMs": 0.25,
+              "windows": 16,
+              "minimumCorrelation": 0.991
+            },
+            "bass": {
+              "path": "assets/audio/stems/bass/himmp.mp3",
+              "offset": 0.183875,
+              "duration": 291.68912,
+              "waveformResidualMs": 0.25,
+              "windows": 15,
+              "minimumCorrelation": 0.998
+            },
+            "guitars": {
+              "path": "assets/audio/stems/guitars/himmp.mp3",
+              "offset": 0.0755,
+              "duration": 282.912,
+              "waveformResidualMs": 0.25,
+              "windows": 14,
+              "minimumCorrelation": 0.968
+            },
+            "vocals": {
+              "path": "assets/audio/stems/vocals/himmp.mp3",
+              "offset": -4.560875,
+              "duration": 289.81988,
+              "waveformResidualMs": 0.25,
+              "windows": 16,
+              "minimumCorrelation": 0.897
+            },
+            "master": {
+              "path": "assets/audio/HiMMP.mp3",
+              "offset": 1.806125,
+              "duration": 296.2025,
+              "waveformResidualMs": 0.25,
+              "windows": 16,
+              "minimumCorrelation": 0.713
+            }
+          }
+        }
+      ]
+    },
+    "bogren": {
+      "label": "Jens Bogren",
+      "originals": {
+        "drums": "2) Original Stems for Comparison/2 Jens Bogren/Jens Bogren_Heaviness in Metal Music Production_Drums Stem.wav",
+        "bass": "2) Original Stems for Comparison/2 Jens Bogren/Jens Bogren_Heaviness in Metal Music Production_Bass Stem.wav",
+        "guitars": "2) Original Stems for Comparison/2 Jens Bogren/Jens Bogren_Heaviness in Metal Music Production_Guitars Stem.wav",
+        "vocals": "2) Original Stems for Comparison/2 Jens Bogren/Jens Bogren_Heaviness in Metal Music Production_Vocals Stem.wav",
+        "master": "1) Original Volume Masters/2. Jens Bogren_HiMMP_Original Master.wav",
+        "matchedMaster": "3) Loudness-Matched Masters for Comparison/2. Jens Bogren Mix_HiMMP -10.4 LUFS.wav"
+      },
+      "alignments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "stemsOffset": 7.200125,
+          "masterOffset": 1.755,
+          "rawDrumsResidualMs": 0.25,
+          "rawDrumsWindows": 16,
+          "masterMinusStems": {
+            "drums": {
+              "offset": -5.445125,
+              "residualMs": 0.0,
+              "windows": 16
+            },
+            "bass": {
+              "offset": -5.445375,
+              "residualMs": 0.125,
+              "windows": 15
+            },
+            "guitars": {
+              "offset": -5.44525,
+              "residualMs": 0.0,
+              "windows": 14
+            },
+            "vocals": {
+              "offset": -5.44525,
+              "residualMs": 0.0,
+              "windows": 12
+            }
+          },
+          "website": {
+            "drums": {
+              "path": "assets/audio/stems/drums/bogren.mp3",
+              "offset": 1.754125,
+              "duration": 294.80063,
+              "waveformResidualMs": 0.375,
+              "windows": 16,
+              "minimumCorrelation": 0.662
+            },
+            "bass": {
+              "path": "assets/audio/stems/bass/bogren.mp3",
+              "offset": 0.152625,
+              "duration": 291.68912,
+              "waveformResidualMs": 0.25,
+              "windows": 16,
+              "minimumCorrelation": 0.987
+            },
+            "guitars": {
+              "path": "assets/audio/stems/guitars/bogren.mp3",
+              "offset": 0.083625,
+              "duration": 282.912,
+              "waveformResidualMs": 0.25,
+              "windows": 15,
+              "minimumCorrelation": 0.892
+            },
+            "vocals": {
+              "path": "assets/audio/stems/vocals/bogren.mp3",
+              "offset": -4.572375,
+              "duration": 287.556,
+              "waveformResidualMs": 0.25,
+              "windows": 16,
+              "minimumCorrelation": 0.97
+            },
+            "master": {
+              "path": "assets/audio/Bogren.mp3",
+              "offset": 1.806125,
+              "duration": 299.25887,
+              "waveformResidualMs": 0.25,
+              "windows": 16,
+              "minimumCorrelation": 0.975
+            }
+          }
+        }
+      ]
+    },
+    "exeter": {
+      "label": "Mike Exeter",
+      "originals": {
+        "drums": "2) Original Stems for Comparison/3 Mike Exeter/Mike Exeter_Heaviness in Metal Music Production_Drums Stem.wav",
+        "bass": "2) Original Stems for Comparison/3 Mike Exeter/Mike Exeter_Heaviness in Metal Music Production_Bass Stem.wav",
+        "guitars": "2) Original Stems for Comparison/3 Mike Exeter/Mike Exeter_Heaviness in Metal Music Production_Guitars Stem.wav",
+        "vocals": "2) Original Stems for Comparison/3 Mike Exeter/Mike Exeter_Heaviness in Metal Music Production_Vocals Stem.wav",
+        "master": "1) Original Volume Masters/3. Mike Exeter_HiMMP_Original Master.wav",
+        "matchedMaster": "3) Loudness-Matched Masters for Comparison/3. Mike Exeter Mix_HiMMP -10.4 LUFS.wav"
+      },
+      "alignments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "stemsOffset": 1.78975,
+          "masterOffset": 1.172125,
+          "rawDrumsResidualMs": 0.5,
+          "rawDrumsWindows": 16,
+          "masterMinusStems": {
+            "drums": {
+              "offset": -0.617625,
+              "residualMs": 0.125,
+              "windows": 16
+            },
+            "bass": {
+              "offset": -0.614625,
+              "residualMs": 0.25,
+              "windows": 16
+            },
+            "guitars": {
+              "offset": -0.617625,
+              "residualMs": 0.0,
+              "windows": 14
+            },
+            "vocals": {
+              "offset": -0.617625,
+              "residualMs": 0.0,
+              "windows": 12
+            }
+          },
+          "website": {
+            "drums": {
+              "path": "assets/audio/stems/drums/exeter.mp3",
+              "offset": 1.78975,
+              "duration": 298.689,
+              "waveformResidualMs": 0.5,
+              "windows": 16,
+              "minimumCorrelation": 0.946
+            },
+            "bass": {
+              "path": "assets/audio/stems/bass/exeter.mp3",
+              "offset": 0.15225,
+              "duration": 291.68912,
+              "waveformResidualMs": 0.5,
+              "windows": 16,
+              "minimumCorrelation": 0.97
+            },
+            "guitars": {
+              "path": "assets/audio/stems/guitars/exeter.mp3",
+              "offset": 0.0845,
+              "duration": 282.912,
+              "waveformResidualMs": 0.5,
+              "windows": 14,
+              "minimumCorrelation": 0.946
+            },
+            "vocals": {
+              "path": "assets/audio/stems/vocals/exeter.mp3",
+              "offset": -4.58125,
+              "duration": 287.556,
+              "waveformResidualMs": 0.5,
+              "windows": 14,
+              "minimumCorrelation": 0.968
+            },
+            "master": {
+              "path": "assets/audio/Exeter.mp3",
+              "offset": 1.810125,
+              "duration": 296.98613,
+              "waveformResidualMs": 0.625,
+              "windows": 16,
+              "minimumCorrelation": 0.996
+            }
+          }
+        }
+      ]
+    },
+    "getgood": {
+      "label": "Adam ‘Nolly’ Getgood",
+      "originals": {
+        "drums": "2) Original Stems for Comparison/4 Adam Getgood/Nolly_Heaviness in Metal Music Production_Drums Stem.wav",
+        "bass": "2) Original Stems for Comparison/4 Adam Getgood/Nolly_Heaviness in Metal Music Production_Bass Stem.wav",
+        "guitars": "2) Original Stems for Comparison/4 Adam Getgood/Nolly_Heaviness in Metal Music Production_Guitars Stem.wav",
+        "vocals": "2) Original Stems for Comparison/4 Adam Getgood/Nolly_Heaviness in Metal Music Production_Vocals Stem.wav",
+        "master": "1) Original Volume Masters/4. Adam Nolly Getgood_HiMMP_Original Master.wav",
+        "matchedMaster": "3) Loudness-Matched Masters for Comparison/4. Adam Nolly Getgood Mix_HiMMP -10.4 LUFS.wav"
+      },
+      "alignments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "stemsOffset": 7.201625,
+          "masterOffset": 7.201625,
+          "rawDrumsResidualMs": 0.125,
+          "rawDrumsWindows": 16,
+          "masterMinusStems": {
+            "drums": {
+              "offset": 0.0,
+              "residualMs": 0.0,
+              "windows": 16
+            },
+            "bass": {
+              "offset": 0.0,
+              "residualMs": 0.25,
+              "windows": 15
+            },
+            "guitars": {
+              "offset": 0.0,
+              "residualMs": 0.0,
+              "windows": 14
+            },
+            "vocals": {
+              "offset": 0.0,
+              "residualMs": 0.0,
+              "windows": 12
+            }
+          },
+          "website": {
+            "drums": {
+              "path": "assets/audio/stems/drums/getgood.mp3",
+              "offset": 1.75575,
+              "duration": 294.03275,
+              "waveformResidualMs": 0.125,
+              "windows": 16,
+              "minimumCorrelation": 0.9
+            },
+            "bass": {
+              "path": "assets/audio/stems/bass/getgood.mp3",
+              "offset": 0.15275,
+              "duration": 291.68912,
+              "waveformResidualMs": 0.125,
+              "windows": 16,
+              "minimumCorrelation": 0.998
+            },
+            "guitars": {
+              "path": "assets/audio/stems/guitars/getgood.mp3",
+              "offset": 0.080125,
+              "duration": 282.912,
+              "waveformResidualMs": 0.125,
+              "windows": 15,
+              "minimumCorrelation": 0.884
+            },
+            "vocals": {
+              "path": "assets/audio/stems/vocals/getgood.mp3",
+              "offset": -4.570125,
+              "duration": 287.556,
+              "waveformResidualMs": 0.125,
+              "windows": 16,
+              "minimumCorrelation": 0.881
+            },
+            "master": {
+              "path": "assets/audio/Getgood.mp3",
+              "offset": 1.805625,
+              "duration": 294.08663,
+              "waveformResidualMs": 0.125,
+              "windows": 16,
+              "minimumCorrelation": 0.978
+            }
+          }
+        }
+      ]
+    },
+    "middleton": {
+      "label": "Josh Middleton",
+      "originals": {
+        "drums": "2) Original Stems for Comparison/5 Josh Middleton/Josh Middleton_Heaviness in Metal Music Production_Drums Stem.wav",
+        "bass": "2) Original Stems for Comparison/5 Josh Middleton/Josh Middleton_Heaviness in Metal Music Production_Bass Stem.wav",
+        "guitars": "2) Original Stems for Comparison/5 Josh Middleton/Josh Middleton_Heaviness in Metal Music Production_Guitars Stem.wav",
+        "vocals": "2) Original Stems for Comparison/5 Josh Middleton/Josh Middleton_Heaviness in Metal Music Production_Vocals Stem.wav",
+        "master": "1) Original Volume Masters/5. Josh Middleton_HiMMP_Original Master.wav",
+        "matchedMaster": "3) Loudness-Matched Masters for Comparison/5. Josh Middleton Mix_HiMMP -10.4 LUFS.wav"
+      },
+      "alignments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "stemsOffset": 7.2,
+          "masterOffset": 7.2,
+          "rawDrumsResidualMs": 1.125,
+          "rawDrumsWindows": 14,
+          "masterMinusStems": {
+            "drums": {
+              "offset": 0.0,
+              "residualMs": 0.0,
+              "windows": 16
+            },
+            "bass": {
+              "offset": 0.0,
+              "residualMs": 0.125,
+              "windows": 15
+            },
+            "guitars": {
+              "offset": 0.0,
+              "residualMs": 0.0,
+              "windows": 14
+            },
+            "vocals": {
+              "offset": 0.0,
+              "residualMs": 0.0,
+              "windows": 12
+            }
+          },
+          "website": {
+            "drums": {
+              "path": "assets/audio/stems/drums/middleton.mp3",
+              "offset": 1.75275,
+              "duration": 294.80063,
+              "waveformResidualMs": 1.125,
+              "windows": 16,
+              "minimumCorrelation": 0.964
+            },
+            "bass": {
+              "path": "assets/audio/stems/bass/middleton.mp3",
+              "offset": 0.152125,
+              "duration": 291.68912,
+              "waveformResidualMs": 1.125,
+              "windows": 15,
+              "minimumCorrelation": 0.999
+            },
+            "guitars": {
+              "path": "assets/audio/stems/guitars/middleton.mp3",
+              "offset": 0.048,
+              "duration": 282.912,
+              "waveformResidualMs": 1.125,
+              "windows": 14,
+              "minimumCorrelation": 0.985
+            },
+            "vocals": {
+              "path": "assets/audio/stems/vocals/middleton.mp3",
+              "offset": -4.5595,
+              "duration": 287.556,
+              "waveformResidualMs": 3.0,
+              "windows": 16,
+              "minimumCorrelation": 0.763
+            },
+            "master": {
+              "path": "assets/audio/Middleton.mp3",
+              "offset": 1.806125,
+              "duration": 296.28075,
+              "waveformResidualMs": 1.125,
+              "windows": 16,
+              "minimumCorrelation": 0.921
+            }
+          }
+        }
+      ]
+    },
+    "nordstrom": {
+      "label": "Fredrik Nordström",
+      "originals": {
+        "drums": "2) Original Stems for Comparison/6 Fredrik Nordstrom/Fredrik Nordström_Heaviness in Metal Music Production_Drums Stem.wav",
+        "bass": "2) Original Stems for Comparison/6 Fredrik Nordstrom/Fredrik Nordström_Heaviness in Metal Music Production_Bass Stem.wav",
+        "guitars": "2) Original Stems for Comparison/6 Fredrik Nordstrom/Fredrik Nordström_Heaviness in Metal Music Production_Guitars Stem.wav",
+        "vocals": "2) Original Stems for Comparison/6 Fredrik Nordstrom/Fredrik Nordström_Heaviness in Metal Music Production_Vocals Stem.wav",
+        "master": "1) Original Volume Masters/6. Fredrik Nordström_HiMMP_Original Master.wav",
+        "matchedMaster": "3) Loudness-Matched Masters for Comparison/6. Fredrik Nordström Mix_HiMMP -10.4 LUFS.wav"
+      },
+      "alignments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "stemsOffset": 7.200125,
+          "masterOffset": 1.75475,
+          "rawDrumsResidualMs": 0.625,
+          "rawDrumsWindows": 16,
+          "masterMinusStems": {
+            "drums": {
+              "offset": -5.445375,
+              "residualMs": 0.0,
+              "windows": 16
+            },
+            "bass": {
+              "offset": -5.445375,
+              "residualMs": 0.125,
+              "windows": 15
+            },
+            "guitars": {
+              "offset": -5.445375,
+              "residualMs": 0.0,
+              "windows": 14
+            },
+            "vocals": {
+              "offset": -5.445375,
+              "residualMs": 0.0,
+              "windows": 12
+            }
+          },
+          "website": {
+            "drums": {
+              "path": "assets/audio/stems/drums/nordstrom.mp3",
+              "offset": 1.752875,
+              "duration": 294.80063,
+              "waveformResidualMs": 0.625,
+              "windows": 16,
+              "minimumCorrelation": 0.957
+            },
+            "bass": {
+              "path": "assets/audio/stems/bass/nordstrom.mp3",
+              "offset": 0.153,
+              "duration": 291.68912,
+              "waveformResidualMs": 0.625,
+              "windows": 16,
+              "minimumCorrelation": 0.988
+            },
+            "guitars": {
+              "path": "assets/audio/stems/guitars/nordstrom.mp3",
+              "offset": 0.08325,
+              "duration": 282.912,
+              "waveformResidualMs": 0.625,
+              "windows": 15,
+              "minimumCorrelation": 0.868
+            },
+            "vocals": {
+              "path": "assets/audio/stems/vocals/nordstrom.mp3",
+              "offset": -4.559375,
+              "duration": 287.556,
+              "waveformResidualMs": 2.5,
+              "windows": 16,
+              "minimumCorrelation": 0.855
+            },
+            "master": {
+              "path": "assets/audio/Nordstrom.mp3",
+              "offset": 1.805875,
+              "duration": 295.1315,
+              "waveformResidualMs": 0.625,
+              "windows": 16,
+              "minimumCorrelation": 0.886
+            }
+          }
+        }
+      ]
+    },
+    "odeholm": {
+      "label": "Buster Odeholm",
+      "originals": {
+        "drums": "2) Original Stems for Comparison/7 Buster Odeholm/Odeholm_Heaviness in Metal Music Production_Drums Stem.wav",
+        "bass": "2) Original Stems for Comparison/7 Buster Odeholm/Odeholm_Heaviness in Metal Music Production_Bass Stem.wav",
+        "guitars": "2) Original Stems for Comparison/7 Buster Odeholm/Odeholm_Heaviness in Metal Music Production_Guitars Stem.wav",
+        "vocals": "2) Original Stems for Comparison/7 Buster Odeholm/Odeholm_Heaviness in Metal Music Production_Vocals Stem.wav",
+        "synths": "2) Original Stems for Comparison/7 Buster Odeholm/Odeholm_Heaviness in Metal Music Production_Synths Stem.wav",
+        "master": "1) Original Volume Masters/7. Buster Odeholm_HiMMP_Original Master.wav",
+        "matchedMaster": "3) Loudness-Matched Masters for Comparison/7. Buster Odeholm Mix_HiMMP -10.4.wav"
+      },
+      "alignments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "stemsOffset": 7.200375,
+          "masterOffset": 1.754125,
+          "rawDrumsResidualMs": 0.125,
+          "rawDrumsWindows": 16,
+          "masterMinusStems": {
+            "drums": {
+              "offset": -5.44625,
+              "residualMs": 0.125,
+              "windows": 14
+            },
+            "bass": {
+              "offset": -5.444625,
+              "residualMs": 28.125,
+              "windows": 14
+            },
+            "guitars": {
+              "offset": -5.44625,
+              "residualMs": 0.125,
+              "windows": 13
+            },
+            "vocals": {
+              "offset": -5.44625,
+              "residualMs": 0.0,
+              "windows": 12
+            }
+          },
+          "website": {
+            "drums": {
+              "path": "assets/audio/stems/drums/odeholm.mp3",
+              "offset": 1.7555,
+              "duration": 295.23,
+              "waveformResidualMs": 0.125,
+              "windows": 16,
+              "minimumCorrelation": 0.629
+            },
+            "bass": {
+              "path": "assets/audio/stems/bass/odeholm.mp3",
+              "offset": 0.14825,
+              "duration": 291.68912,
+              "waveformResidualMs": 0.125,
+              "windows": 16,
+              "minimumCorrelation": 0.998
+            },
+            "guitars": {
+              "path": "assets/audio/stems/guitars/odeholm.mp3",
+              "offset": 0.11325,
+              "duration": 282.912,
+              "waveformResidualMs": 0.125,
+              "windows": 15,
+              "minimumCorrelation": 0.977
+            },
+            "vocals": {
+              "path": "assets/audio/stems/vocals/odeholm.mp3",
+              "offset": -4.57,
+              "duration": 287.556,
+              "waveformResidualMs": 0.125,
+              "windows": 16,
+              "minimumCorrelation": 0.778
+            },
+            "master": {
+              "path": "assets/audio/Odeholm.mp3",
+              "offset": 1.80525,
+              "duration": 295.10537,
+              "waveformResidualMs": 0.25,
+              "windows": 16,
+              "minimumCorrelation": 0.668
+            }
+          }
+        }
+      ]
+    },
+    "otero": {
+      "label": "Dave Otero",
+      "originals": {
+        "drums": "2) Original Stems for Comparison/8 Dave Otero/Otero_Heaviness in Metal Music Production_Drums Stem.wav",
+        "bass": "2) Original Stems for Comparison/8 Dave Otero/Otero_Heaviness in Metal Music Production_Bass Stem.wav",
+        "guitars": "2) Original Stems for Comparison/8 Dave Otero/Otero_Heaviness in Metal Music Production_Guitars Stem.wav",
+        "vocals": "2) Original Stems for Comparison/8 Dave Otero/Otero_Heaviness in Metal Music Production_Vocals Stem.wav",
+        "orchestration": "2) Original Stems for Comparison/8 Dave Otero/Otero_Heaviness in Metal Music Production_Orchestration Stem.wav",
+        "master": "1) Original Volume Masters/8. Dave Otero_HiMMP_Original Master.wav",
+        "matchedMaster": "3) Loudness-Matched Masters for Comparison/8. Dave Otero Mix_HiMMP -10.4.wav"
+      },
+      "alignments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 289.2,
+          "stemsOffset": 0.600375,
+          "masterOffset": 1.740875,
+          "rawDrumsResidualMs": 4.75,
+          "rawDrumsWindows": 16,
+          "masterMinusStems": {
+            "drums": {
+              "offset": 1.1405,
+              "residualMs": 0.125,
+              "windows": 15
+            },
+            "bass": {
+              "offset": 1.14075,
+              "residualMs": 0.125,
+              "windows": 15
+            },
+            "guitars": {
+              "offset": 1.140625,
+              "residualMs": 0.125,
+              "windows": 14
+            },
+            "vocals": {
+              "offset": 1.140625,
+              "residualMs": 0.125,
+              "windows": 13
+            }
+          },
+          "website": {
+            "drums": {
+              "path": "assets/audio/stems/drums/otero.mp3",
+              "offset": 1.753125,
+              "duration": 296.053,
+              "waveformResidualMs": 4.875,
+              "windows": 16,
+              "minimumCorrelation": 0.643
+            },
+            "bass": {
+              "path": "assets/audio/stems/bass/otero.mp3",
+              "offset": 0.150625,
+              "duration": 291.68912,
+              "waveformResidualMs": 4.75,
+              "windows": 16,
+              "minimumCorrelation": 0.999
+            },
+            "guitars": {
+              "path": "assets/audio/stems/guitars/otero.mp3",
+              "offset": 0.07675,
+              "duration": 282.91775,
+              "waveformResidualMs": 4.75,
+              "windows": 15,
+              "minimumCorrelation": 0.858
+            },
+            "vocals": {
+              "path": "assets/audio/stems/vocals/otero.mp3",
+              "offset": -4.561125,
+              "duration": 287.556,
+              "waveformResidualMs": 4.75,
+              "windows": 16,
+              "minimumCorrelation": 0.869
+            },
+            "master": {
+              "path": "assets/audio/Otero.mp3",
+              "offset": 1.792,
+              "duration": 295.1315,
+              "waveformResidualMs": 4.875,
+              "windows": 16,
+              "minimumCorrelation": 0.664
+            }
+          }
+        }
+      ]
+    },
+    "scheps": {
+      "label": "Andrew Scheps",
+      "originals": {
+        "drums": "2) Original Stems for Comparison/9 Andrew Scheps/Andrew Scheps_Heaviness in Metal Music Production_Drums Stem.wav",
+        "bass": "2) Original Stems for Comparison/9 Andrew Scheps/Andrew Scheps_Heaviness in Metal Music Production_Bass Stem.wav",
+        "guitars": "2) Original Stems for Comparison/9 Andrew Scheps/Andrew Scheps_Heaviness in Metal Music Production_Guitars Stem.wav",
+        "vocals": "2) Original Stems for Comparison/9 Andrew Scheps/Andrew Scheps_Heaviness in Metal Music Production_Vocals Stem.wav",
+        "master": "1) Original Volume Masters/9. Andrew Scheps_HiMMP_Original Master.wav",
+        "matchedMaster": "3) Loudness-Matched Masters for Comparison/9. Andrew Scheps Mix_HiMMP -10.4 LUFS.wav"
+      },
+      "alignments": [
+        {
+          "commonStart": 0,
+          "commonEnd": 134.4,
+          "stemsOffset": 1.74325,
+          "masterOffset": 1.74325,
+          "rawDrumsResidualMs": 0.125,
+          "rawDrumsWindows": 7,
+          "masterMinusStems": {
+            "drums": {
+              "offset": 0.0,
+              "residualMs": 0.0,
+              "windows": 7
+            },
+            "bass": {
+              "offset": 0.0,
+              "residualMs": 0.125,
+              "windows": 7
+            },
+            "guitars": {
+              "offset": 0.0,
+              "residualMs": 0.0,
+              "windows": 7
+            },
+            "vocals": {
+              "offset": 0.0,
+              "residualMs": 0.0,
+              "windows": 7
+            }
+          },
+          "website": {
+            "drums": {
+              "path": "assets/audio/stems/drums/scheps.mp3",
+              "offset": 1.74325,
+              "duration": 293.34337,
+              "waveformResidualMs": 0.125,
+              "windows": 7,
+              "minimumCorrelation": 0.956
+            },
+            "bass": {
+              "path": "assets/audio/stems/bass/scheps.mp3",
+              "offset": 0.152625,
+              "duration": 291.68912,
+              "waveformResidualMs": 0.125,
+              "windows": 7,
+              "minimumCorrelation": 0.999
+            },
+            "guitars": {
+              "path": "assets/audio/stems/guitars/scheps.mp3",
+              "offset": 0.083,
+              "duration": 282.912,
+              "waveformResidualMs": 0.125,
+              "windows": 7,
+              "minimumCorrelation": 0.976
+            },
+            "vocals": {
+              "path": "assets/audio/stems/vocals/scheps.mp3",
+              "offset": -4.560625,
+              "duration": 287.0395,
+              "waveformResidualMs": 0.125,
+              "windows": 7,
+              "minimumCorrelation": 0.969
+            },
+            "master": {
+              "path": "assets/audio/Scheps.mp3",
+              "offset": 1.80575,
+              "duration": 289.90688,
+              "waveformResidualMs": 0.125,
+              "windows": 7,
+              "minimumCorrelation": 0.699
+            }
+          }
+        },
+        {
+          "commonStart": 144,
+          "commonEnd": 289.2,
+          "stemsOffset": -7.85675,
+          "masterOffset": -7.85675,
+          "rawDrumsResidualMs": 0.125,
+          "rawDrumsWindows": 9,
+          "masterMinusStems": {
+            "drums": {
+              "offset": 0.0,
+              "residualMs": 0.0,
+              "windows": 9
+            },
+            "bass": {
+              "offset": 0.0,
+              "residualMs": 0.125,
+              "windows": 8
+            },
+            "guitars": {
+              "offset": 0.0,
+              "residualMs": 0.0,
+              "windows": 7
+            },
+            "vocals": {
+              "offset": 0.0,
+              "residualMs": 0.0,
+              "windows": 5
+            }
+          },
+          "website": {
+            "drums": {
+              "path": "assets/audio/stems/drums/scheps.mp3",
+              "offset": -7.85675,
+              "duration": 293.34337,
+              "waveformResidualMs": 0.125,
+              "windows": 9,
+              "minimumCorrelation": 0.947
+            },
+            "bass": {
+              "path": "assets/audio/stems/bass/scheps.mp3",
+              "offset": -9.447375,
+              "duration": 291.68912,
+              "waveformResidualMs": 0.125,
+              "windows": 9,
+              "minimumCorrelation": 0.996
+            },
+            "guitars": {
+              "path": "assets/audio/stems/guitars/scheps.mp3",
+              "offset": -9.517,
+              "duration": 282.912,
+              "waveformResidualMs": 0.125,
+              "windows": 9,
+              "minimumCorrelation": 0.974
+            },
+            "vocals": {
+              "path": "assets/audio/stems/vocals/scheps.mp3",
+              "offset": -14.160625,
+              "duration": 287.0395,
+              "waveformResidualMs": 2.0,
+              "windows": 9,
+              "minimumCorrelation": 0.962
+            },
+            "master": {
+              "path": "assets/audio/Scheps.mp3",
+              "offset": -7.79425,
+              "duration": 289.90688,
+              "waveformResidualMs": 4.0,
+              "windows": 9,
+              "minimumCorrelation": 0.688
+            }
+          }
+        }
+      ]
+    }
+  },
+  "examples": {
+    "ch01-place": {
+      "bars": [
+        5,
+        17
+      ],
+      "mode": "parallel",
+      "level": "matched",
+      "versions": [
+        {
+          "producer": "exeter",
+          "clips": {
+            "default": [
+              "master"
+            ]
+          }
+        },
+        {
+          "producer": "odeholm",
+          "clips": {
+            "default": [
+              "master"
+            ]
+          }
+        }
+      ]
+    },
+    "ch04-space": {
+      "bars": [
+        29,
+        37
+      ],
+      "mode": "sections",
+      "level": "shared",
+      "versions": [
+        {
+          "producer": "nordstrom",
+          "clips": {
+            "default": [
+              "master"
+            ]
+          },
+          "id": "blast",
+          "partLabel": "Blast beat",
+          "bars": [
+            29,
+            33
+          ]
+        },
+        {
+          "producer": "nordstrom",
+          "clips": {
+            "default": [
+              "master"
+            ]
+          },
+          "id": "halftime",
+          "partLabel": "Half time",
+          "bars": [
+            33,
+            37
+          ]
+        }
+      ]
+    },
+    "ch05-drums": {
+      "bars": [
+        45,
+        53
+      ],
+      "mode": "parallel",
+      "level": "matched",
+      "versions": [
+        {
+          "producer": "nordstrom",
+          "clips": {
+            "default": [
+              "drums"
+            ]
+          }
+        },
+        {
+          "producer": "middleton",
+          "clips": {
+            "default": [
+              "drums"
+            ]
+          }
+        }
+      ]
+    },
+    "ch06-loudness": {
+      "bars": [
+        37,
+        45
+      ],
+      "mode": "parallel",
+      "level": "playback",
+      "versions": [
+        {
+          "producer": "odeholm",
+          "clips": {
+            "default": [
+              "master"
+            ]
+          },
+          "id": "quiet",
+          "partLabel": "Quieter"
+        },
+        {
+          "producer": "odeholm",
+          "clips": {
+            "default": [
+              "master"
+            ]
+          },
+          "id": "loud",
+          "partLabel": "Louder"
+        }
+      ]
+    },
+    "ch07-lowend": {
+      "bars": [
+        5,
+        13
+      ],
+      "mode": "parallel",
+      "level": "balance",
+      "versions": [
+        {
+          "producer": "getgood",
+          "clips": {
+            "together": [
+              "bass",
+              "guitars"
+            ],
+            "bass": [
+              "bass"
+            ],
+            "guitars": [
+              "guitars"
+            ]
+          }
+        },
+        {
+          "producer": "exeter",
+          "clips": {
+            "together": [
+              "bass",
+              "guitars"
+            ],
+            "bass": [
+              "bass"
+            ],
+            "guitars": [
+              "guitars"
+            ]
+          }
+        }
+      ],
+      "layers": [
+        {
+          "id": "together",
+          "label": "Bass and guitars"
+        },
+        {
+          "id": "bass",
+          "label": "Bass"
+        },
+        {
+          "id": "guitars",
+          "label": "Guitars"
+        }
+      ],
+      "anchor": "together"
+    },
+    "ch08-toms": {
+      "bars": [
+        53,
+        65
+      ],
+      "mode": "parallel",
+      "level": "matched",
+      "versions": [
+        {
+          "producer": "getgood",
+          "clips": {
+            "default": [
+              "drums"
+            ]
+          }
+        },
+        {
+          "producer": "exeter",
+          "clips": {
+            "default": [
+              "drums"
+            ]
+          }
+        }
+      ]
+    },
+    "ch09-palm": {
+      "bars": [
+        45,
+        53
+      ],
+      "mode": "parallel",
+      "level": "matched",
+      "versions": [
+        {
+          "producer": "middleton",
+          "clips": {
+            "guitars": [
+              "guitars"
+            ],
+            "mix": [
+              "bass",
+              "drums",
+              "guitars",
+              "vocals"
+            ]
+          }
+        },
+        {
+          "producer": "otero",
+          "clips": {
+            "guitars": [
+              "guitars"
+            ],
+            "mix": [
+              "bass",
+              "drums",
+              "guitars",
+              "vocals",
+              "orchestration"
+            ]
+          }
+        }
+      ],
+      "layers": [
+        {
+          "id": "guitars",
+          "label": "Guitars"
+        },
+        {
+          "id": "mix",
+          "label": "All stems together"
+        }
+      ]
+    },
+    "ch09-bass": {
+      "bars": [
+        5,
+        13
+      ],
+      "mode": "parallel",
+      "level": "balance",
+      "versions": [
+        {
+          "producer": "exeter",
+          "clips": {
+            "bass": [
+              "bass"
+            ],
+            "mix": [
+              "bass",
+              "drums",
+              "guitars",
+              "vocals"
+            ]
+          }
+        },
+        {
+          "producer": "odeholm",
+          "clips": {
+            "bass": [
+              "bass"
+            ],
+            "mix": [
+              "bass",
+              "drums",
+              "guitars",
+              "vocals"
+            ]
+          }
+        }
+      ],
+      "layers": [
+        {
+          "id": "bass",
+          "label": "Bass"
+        },
+        {
+          "id": "mix",
+          "label": "All stems together"
+        }
+      ],
+      "anchor": "mix"
+    },
+    "ch10-depth": {
+      "bars": [
+        37,
+        49
+      ],
+      "mode": "parallel",
+      "level": "stereo-matched",
+      "versions": [
+        {
+          "producer": "scheps",
+          "clips": {
+            "stereo": [
+              "master"
+            ],
+            "mono": [
+              "master"
+            ]
+          }
+        },
+        {
+          "producer": "odeholm",
+          "clips": {
+            "stereo": [
+              "master"
+            ],
+            "mono": [
+              "master"
+            ]
+          }
+        }
+      ],
+      "layers": [
+        {
+          "id": "stereo",
+          "label": "Stereo"
+        },
+        {
+          "id": "mono",
+          "label": "Mono"
+        }
+      ]
+    },
+    "ch10-orchestra": {
+      "bars": [
+        145,
+        161
+      ],
+      "mode": "parallel",
+      "level": "matched",
+      "versions": [
+        {
+          "producer": "bogren",
+          "clips": {
+            "default": [
+              "master"
+            ]
+          }
+        },
+        {
+          "producer": "nordstrom",
+          "clips": {
+            "default": [
+              "master"
+            ]
+          }
+        }
+      ]
+    },
+    "ch11-blind": {
+      "bars": [
+        81,
+        93
+      ],
+      "mode": "blind",
+      "level": "matched",
+      "versions": [
+        {
+          "producer": "getgood",
+          "clips": {
+            "default": [
+              "master"
+            ]
+          },
+          "id": "a",
+          "partLabel": "Mix A"
+        },
+        {
+          "producer": "scheps",
+          "clips": {
+            "default": [
+              "master"
+            ]
+          },
+          "id": "b",
+          "partLabel": "Mix B"
+        },
+        {
+          "producer": "bogren",
+          "clips": {
+            "default": [
+              "master"
+            ]
+          },
+          "id": "c",
+          "partLabel": "Mix C"
+        }
+      ]
+    }
+  }
+}

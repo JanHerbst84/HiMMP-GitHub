@@ -1,0 +1,1608 @@
+{
+  "version": 1,
+  "specSha256": "9e4158f0d570d2423cb9a9c0af2928b66c259d407e211933356319a5d5facff6",
+  "examples": {
+    "ch01-place": {
+      "level": "matched",
+      "targetReductionDb": 0,
+      "clips": {
+        "assets/audio/examples/ch01-place/exeter.mp3": {
+          "bars": [
+            5,
+            17
+          ],
+          "gainDb": -7.733,
+          "source": {
+            "lufs": -8.267,
+            "dbtp": 0.05
+          },
+          "before": {
+            "lufs": -16.0,
+            "dbtp": -7.65
+          },
+          "after": {
+            "lufs": -15.999,
+            "dbtp": -7.65
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 643860,
+          "bytes": 586235,
+          "sha256": "d25ebcef269a3d285c919e3df4f483103dbd86776a3d2a78ceeef53704d66516",
+          "drumGridResidualMs": 0.625,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "1) Original Volume Masters/3. Mike Exeter_HiMMP_Original Master.wav",
+              "sha256": "79cd5214740632d41e97b7a0d6db059bcaee436ec85d9f292b3776f7d00b139d",
+              "fileStart": 5.872131519274377
+            }
+          ]
+        },
+        "assets/audio/examples/ch01-place/odeholm.mp3": {
+          "bars": [
+            5,
+            17
+          ],
+          "gainDb": -11.025,
+          "source": {
+            "lufs": -4.975,
+            "dbtp": 0.05
+          },
+          "before": {
+            "lufs": -16.0,
+            "dbtp": -10.95
+          },
+          "after": {
+            "lufs": -15.998,
+            "dbtp": -10.25
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 643860,
+          "bytes": 586235,
+          "sha256": "2e896e2acf0e2639dd1601be632685dbd3088dc021d323828671afabbf14f9de",
+          "drumGridResidualMs": 0.25,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "1) Original Volume Masters/7. Buster Odeholm_HiMMP_Original Master.wav",
+              "sha256": "0c4c0b2b122288477241cbded35aefb012511b4dbc6fb5ebe9df4426e0743fd4",
+              "fileStart": 6.454126984126984
+            }
+          ]
+        }
+      },
+      "onsetPairs": [
+        {
+          "first": "assets/audio/examples/ch01-place/exeter.mp3",
+          "second": "assets/audio/examples/ch01-place/odeholm.mp3",
+          "lagMs": -25.0,
+          "correlation": 0.0675,
+          "sourceLagMs": -25.0,
+          "sourceCorrelation": 0.0679,
+          "residualMs": 0.0
+        }
+      ]
+    },
+    "ch04-space": {
+      "level": "shared",
+      "targetReductionDb": 0,
+      "combinedSourceLufs": -7.934,
+      "combinedTargetLufs": -16,
+      "clips": {
+        "assets/audio/examples/ch04-space/blast.mp3": {
+          "bars": [
+            29,
+            33
+          ],
+          "gainDb": -8.066,
+          "source": {
+            "lufs": -7.83,
+            "dbtp": 0.05
+          },
+          "before": {
+            "lufs": -15.895,
+            "dbtp": -8.05
+          },
+          "after": {
+            "lufs": -15.892,
+            "dbtp": -7.85
+          },
+          "targetLufs": -15.896,
+          "pcmFrames": 220500,
+          "bytes": 202758,
+          "sha256": "1345cea7ef5a011a6f32ee8ab8ea16424c4e74aa72543dd1813b44f7bcfbfbf6",
+          "drumGridResidualMs": 0.625,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "1) Original Volume Masters/6. Fredrik Nordström_HiMMP_Original Master.wav",
+              "sha256": "d6371a2109fcdc2c9cb985870a2a33cde25ee25006dec9c6731a2cca99ace2a4",
+              "fileStart": 35.25473922902494
+            }
+          ]
+        },
+        "assets/audio/examples/ch04-space/halftime.mp3": {
+          "bars": [
+            33,
+            37
+          ],
+          "gainDb": -8.066,
+          "source": {
+            "lufs": -8.053,
+            "dbtp": 0.05
+          },
+          "before": {
+            "lufs": -16.118,
+            "dbtp": -8.05
+          },
+          "after": {
+            "lufs": -16.117,
+            "dbtp": -7.85
+          },
+          "targetLufs": -16.119,
+          "pcmFrames": 220500,
+          "bytes": 202758,
+          "sha256": "f0ad4c6e1b7e9b48dad1aed4f36127f2355aabc5764f42402810c75a7cccb5bb",
+          "drumGridResidualMs": 0.625,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "1) Original Volume Masters/6. Fredrik Nordström_HiMMP_Original Master.wav",
+              "sha256": "d6371a2109fcdc2c9cb985870a2a33cde25ee25006dec9c6731a2cca99ace2a4",
+              "fileStart": 40.054739229024946
+            }
+          ]
+        }
+      },
+      "onsetPairs": []
+    },
+    "ch05-drums": {
+      "level": "matched",
+      "targetReductionDb": 0,
+      "clips": {
+        "assets/audio/examples/ch05-drums/nordstrom.mp3": {
+          "bars": [
+            45,
+            53
+          ],
+          "gainDb": -2.223,
+          "source": {
+            "lufs": -13.777,
+            "dbtp": 0.05
+          },
+          "before": {
+            "lufs": -16.0,
+            "dbtp": -2.15
+          },
+          "after": {
+            "lufs": -15.996,
+            "dbtp": -1.95
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "b981b394cbde7261a05458d2928ffe2cd395ed69648eb8d12b0ea725d99d2ff1",
+          "drumGridResidualMs": 0.625,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/6 Fredrik Nordstrom/Fredrik Nordström_Heaviness in Metal Music Production_Drums Stem.wav",
+              "sha256": "7ff7013b2c1112305bf13e5f968c9ea2d80dec681c20e17314a2cc847b79054f",
+              "fileStart": 59.90013605442177
+            }
+          ]
+        },
+        "assets/audio/examples/ch05-drums/middleton.mp3": {
+          "bars": [
+            45,
+            53
+          ],
+          "gainDb": -3.349,
+          "source": {
+            "lufs": -12.651,
+            "dbtp": 0.35
+          },
+          "before": {
+            "lufs": -15.999,
+            "dbtp": -3.042
+          },
+          "after": {
+            "lufs": -15.998,
+            "dbtp": -3.05
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "82caff98fb246cf26a80e1db3aeaebb600a01929b23b0b0a068f0cf2d3396759",
+          "drumGridResidualMs": 1.125,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/5 Josh Middleton/Josh Middleton_Heaviness in Metal Music Production_Drums Stem.wav",
+              "sha256": "e7ffdc4eafc474e297e464a82d93dc7eee89d4e4e91ded529dd7850de2527ace",
+              "fileStart": 59.9
+            }
+          ]
+        }
+      },
+      "onsetPairs": [
+        {
+          "first": "assets/audio/examples/ch05-drums/nordstrom.mp3",
+          "second": "assets/audio/examples/ch05-drums/middleton.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.265,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.2662,
+          "residualMs": 0.0
+        }
+      ]
+    },
+    "ch06-loudness": {
+      "level": "playback",
+      "targetReductionDb": 0,
+      "originalMasterLufs": -5.592,
+      "matchedMasterLufs": -10.405,
+      "levelDifferenceDb": 4.813,
+      "levelMeasurementInputs": [
+        {
+          "filename": "1) Original Volume Masters/7. Buster Odeholm_HiMMP_Original Master.wav",
+          "sha256": "0c4c0b2b122288477241cbded35aefb012511b4dbc6fb5ebe9df4426e0743fd4"
+        },
+        {
+          "filename": "3) Loudness-Matched Masters for Comparison/7. Buster Odeholm Mix_HiMMP -10.4.wav",
+          "sha256": "5ce4abefbed08631b08ced1080a4cbdffd57079374b0724b6cf62dc92fd95e3e"
+        }
+      ],
+      "clips": {
+        "assets/audio/examples/ch06-loudness/quiet.mp3": {
+          "bars": [
+            37,
+            45
+          ],
+          "gainDb": -16.236,
+          "source": {
+            "lufs": -4.764,
+            "dbtp": 0.05
+          },
+          "before": {
+            "lufs": -21.0,
+            "dbtp": -16.15
+          },
+          "after": {
+            "lufs": -20.997,
+            "dbtp": -15.75
+          },
+          "targetLufs": -21.0,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "358cd488fee8d5fff27ce8282da9b5b60a47d578cf49d5c199e9d06ca00bb9dc",
+          "drumGridResidualMs": 0.25,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "1) Original Volume Masters/7. Buster Odeholm_HiMMP_Original Master.wav",
+              "sha256": "0c4c0b2b122288477241cbded35aefb012511b4dbc6fb5ebe9df4426e0743fd4",
+              "fileStart": 44.854126984126985
+            }
+          ]
+        },
+        "assets/audio/examples/ch06-loudness/loud.mp3": {
+          "bars": [
+            37,
+            45
+          ],
+          "gainDb": -11.423,
+          "source": {
+            "lufs": -4.764,
+            "dbtp": 0.05
+          },
+          "before": {
+            "lufs": -16.187,
+            "dbtp": -11.35
+          },
+          "after": {
+            "lufs": -16.183,
+            "dbtp": -10.949
+          },
+          "targetLufs": -16.187,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "8163517738ab4bab301bcb15f1e2d01d9ee3ead5fa7285275db3b09b4131055e",
+          "drumGridResidualMs": 0.25,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "1) Original Volume Masters/7. Buster Odeholm_HiMMP_Original Master.wav",
+              "sha256": "0c4c0b2b122288477241cbded35aefb012511b4dbc6fb5ebe9df4426e0743fd4",
+              "fileStart": 44.854126984126985
+            }
+          ]
+        }
+      },
+      "onsetPairs": [
+        {
+          "first": "assets/audio/examples/ch06-loudness/quiet.mp3",
+          "second": "assets/audio/examples/ch06-loudness/loud.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.9974,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 1.0,
+          "residualMs": 0.0
+        }
+      ]
+    },
+    "ch07-lowend": {
+      "level": "balance",
+      "targetReductionDb": 0,
+      "clips": {
+        "assets/audio/examples/ch07-lowend/getgood-together.mp3": {
+          "bars": [
+            5,
+            13
+          ],
+          "gainDb": 4.053,
+          "source": {
+            "lufs": -20.053,
+            "dbtp": -9.35
+          },
+          "before": {
+            "lufs": -15.999,
+            "dbtp": -5.25
+          },
+          "after": {
+            "lufs": -15.999,
+            "dbtp": -5.25
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "ed4b52a89d55e9eb185bf6a45bd786edd0a52e6457cfa8c0b2bde563bfeb7681",
+          "drumGridResidualMs": 0.125,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/4 Adam Getgood/Nolly_Heaviness in Metal Music Production_Bass Stem.wav",
+              "sha256": "734c42f8d0438bcdf41937f2f8136b3cdbd997597c8d80aaea6427069244f97f",
+              "fileStart": 11.901632653061224
+            },
+            {
+              "filename": "2) Original Stems for Comparison/4 Adam Getgood/Nolly_Heaviness in Metal Music Production_Guitars Stem.wav",
+              "sha256": "6bd3ff93e297d1ded24d05acf3cafc319593ec81a7e55824cfaa2a9284f53724",
+              "fileStart": 11.901632653061224
+            }
+          ]
+        },
+        "assets/audio/examples/ch07-lowend/getgood-bass.mp3": {
+          "bars": [
+            5,
+            13
+          ],
+          "gainDb": 4.053,
+          "source": {
+            "lufs": -25.57,
+            "dbtp": -15.35
+          },
+          "before": {
+            "lufs": -21.516,
+            "dbtp": -11.25
+          },
+          "after": {
+            "lufs": -21.516,
+            "dbtp": -11.25
+          },
+          "targetLufs": -21.517,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "98600fc3649a53b40c171d243c9488f5da65110ddcb09bdd62e3d9dfc732ba81",
+          "drumGridResidualMs": 0.125,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/4 Adam Getgood/Nolly_Heaviness in Metal Music Production_Bass Stem.wav",
+              "sha256": "734c42f8d0438bcdf41937f2f8136b3cdbd997597c8d80aaea6427069244f97f",
+              "fileStart": 11.901632653061224
+            }
+          ]
+        },
+        "assets/audio/examples/ch07-lowend/getgood-guitars.mp3": {
+          "bars": [
+            5,
+            13
+          ],
+          "gainDb": 4.053,
+          "source": {
+            "lufs": -21.478,
+            "dbtp": -11.35
+          },
+          "before": {
+            "lufs": -17.424,
+            "dbtp": -7.25
+          },
+          "after": {
+            "lufs": -17.424,
+            "dbtp": -7.25
+          },
+          "targetLufs": -17.425,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "8c79a5f7bee15594e124ed35d3709437f7d8616ad70c276f84d012e4557930ea",
+          "drumGridResidualMs": 0.125,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/4 Adam Getgood/Nolly_Heaviness in Metal Music Production_Guitars Stem.wav",
+              "sha256": "6bd3ff93e297d1ded24d05acf3cafc319593ec81a7e55824cfaa2a9284f53724",
+              "fileStart": 11.901632653061224
+            }
+          ]
+        },
+        "assets/audio/examples/ch07-lowend/exeter-together.mp3": {
+          "bars": [
+            5,
+            13
+          ],
+          "gainDb": -2.518,
+          "source": {
+            "lufs": -13.482,
+            "dbtp": -2.75
+          },
+          "before": {
+            "lufs": -16.0,
+            "dbtp": -5.25
+          },
+          "after": {
+            "lufs": -16.0,
+            "dbtp": -5.25
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "0eaaa2ec4f99cd142c7c59c9d6367cca9451ffc0d5b5a538146a8950a2e4a2af",
+          "drumGridResidualMs": 0.5,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/3 Mike Exeter/Mike Exeter_Heaviness in Metal Music Production_Bass Stem.wav",
+              "sha256": "2ffd8b52dfbcba8354aeaeabd29e17997b2ddd85e33035afbe968ce7a8101cfb",
+              "fileStart": 6.489750566893424
+            },
+            {
+              "filename": "2) Original Stems for Comparison/3 Mike Exeter/Mike Exeter_Heaviness in Metal Music Production_Guitars Stem.wav",
+              "sha256": "697a4589a4062e0c4b8b614fc328dfdbb4dbef2d96e89d3449aeb5de88cdea56",
+              "fileStart": 6.489750566893424
+            }
+          ]
+        },
+        "assets/audio/examples/ch07-lowend/exeter-bass.mp3": {
+          "bars": [
+            5,
+            13
+          ],
+          "gainDb": -2.518,
+          "source": {
+            "lufs": -18.659,
+            "dbtp": -8.95
+          },
+          "before": {
+            "lufs": -21.177,
+            "dbtp": -11.45
+          },
+          "after": {
+            "lufs": -21.177,
+            "dbtp": -11.45
+          },
+          "targetLufs": -21.177,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "c36ac20a58f7625224f76e0d1568a577c8c6a739c1e9b2357b4872f8f9fdd62c",
+          "drumGridResidualMs": 0.5,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/3 Mike Exeter/Mike Exeter_Heaviness in Metal Music Production_Bass Stem.wav",
+              "sha256": "2ffd8b52dfbcba8354aeaeabd29e17997b2ddd85e33035afbe968ce7a8101cfb",
+              "fileStart": 6.489750566893424
+            }
+          ]
+        },
+        "assets/audio/examples/ch07-lowend/exeter-guitars.mp3": {
+          "bars": [
+            5,
+            13
+          ],
+          "gainDb": -2.518,
+          "source": {
+            "lufs": -15.009,
+            "dbtp": -4.55
+          },
+          "before": {
+            "lufs": -17.527,
+            "dbtp": -7.05
+          },
+          "after": {
+            "lufs": -17.527,
+            "dbtp": -7.05
+          },
+          "targetLufs": -17.527,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "e471a8c04d134ab82e24df32db137d986c38e755e866012a96e98cb1bfd6dbaa",
+          "drumGridResidualMs": 0.5,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/3 Mike Exeter/Mike Exeter_Heaviness in Metal Music Production_Guitars Stem.wav",
+              "sha256": "697a4589a4062e0c4b8b614fc328dfdbb4dbef2d96e89d3449aeb5de88cdea56",
+              "fileStart": 6.489750566893424
+            }
+          ]
+        }
+      },
+      "onsetPairs": [
+        {
+          "first": "assets/audio/examples/ch07-lowend/getgood-together.mp3",
+          "second": "assets/audio/examples/ch07-lowend/getgood-bass.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.208,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.208,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch07-lowend/getgood-together.mp3",
+          "second": "assets/audio/examples/ch07-lowend/getgood-guitars.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.4156,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.4151,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch07-lowend/getgood-together.mp3",
+          "second": "assets/audio/examples/ch07-lowend/exeter-together.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.1208,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.1208,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch07-lowend/getgood-together.mp3",
+          "second": "assets/audio/examples/ch07-lowend/exeter-bass.mp3",
+          "lagMs": -1.0,
+          "correlation": 0.076,
+          "sourceLagMs": -1.0,
+          "sourceCorrelation": 0.0761,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch07-lowend/getgood-together.mp3",
+          "second": "assets/audio/examples/ch07-lowend/exeter-guitars.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.1001,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.0999,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch07-lowend/getgood-bass.mp3",
+          "second": "assets/audio/examples/ch07-lowend/getgood-guitars.mp3",
+          "lagMs": -23.0,
+          "correlation": 0.0251,
+          "sourceLagMs": -23.0,
+          "sourceCorrelation": 0.0242,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch07-lowend/getgood-bass.mp3",
+          "second": "assets/audio/examples/ch07-lowend/exeter-together.mp3",
+          "lagMs": 57.0,
+          "correlation": 0.0343,
+          "sourceLagMs": 57.0,
+          "sourceCorrelation": 0.0343,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch07-lowend/getgood-bass.mp3",
+          "second": "assets/audio/examples/ch07-lowend/exeter-bass.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.2491,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.249,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch07-lowend/getgood-bass.mp3",
+          "second": "assets/audio/examples/ch07-lowend/exeter-guitars.mp3",
+          "lagMs": 70.0,
+          "correlation": 0.0321,
+          "sourceLagMs": 70.0,
+          "sourceCorrelation": 0.0325,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch07-lowend/getgood-guitars.mp3",
+          "second": "assets/audio/examples/ch07-lowend/exeter-together.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.1295,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.1301,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch07-lowend/getgood-guitars.mp3",
+          "second": "assets/audio/examples/ch07-lowend/exeter-bass.mp3",
+          "lagMs": 24.0,
+          "correlation": 0.0301,
+          "sourceLagMs": 24.0,
+          "sourceCorrelation": 0.0302,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch07-lowend/getgood-guitars.mp3",
+          "second": "assets/audio/examples/ch07-lowend/exeter-guitars.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.176,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.1764,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch07-lowend/exeter-together.mp3",
+          "second": "assets/audio/examples/ch07-lowend/exeter-bass.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.161,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.1609,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch07-lowend/exeter-together.mp3",
+          "second": "assets/audio/examples/ch07-lowend/exeter-guitars.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.4699,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.4701,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch07-lowend/exeter-bass.mp3",
+          "second": "assets/audio/examples/ch07-lowend/exeter-guitars.mp3",
+          "lagMs": -70.0,
+          "correlation": 0.0273,
+          "sourceLagMs": -70.0,
+          "sourceCorrelation": 0.0272,
+          "residualMs": 0.0
+        }
+      ]
+    },
+    "ch08-toms": {
+      "level": "matched",
+      "targetReductionDb": 2.502,
+      "clips": {
+        "assets/audio/examples/ch08-toms/getgood.mp3": {
+          "bars": [
+            53,
+            65
+          ],
+          "gainDb": 3.369,
+          "source": {
+            "lufs": -21.871,
+            "dbtp": -7.95
+          },
+          "before": {
+            "lufs": -18.501,
+            "dbtp": -4.55
+          },
+          "after": {
+            "lufs": -18.5,
+            "dbtp": -4.55
+          },
+          "targetLufs": -18.502,
+          "pcmFrames": 643860,
+          "bytes": 586235,
+          "sha256": "c2ce6d9d4abd326ced22a2b3b7edb56b9ae32ea273d726f6b122106409858c36",
+          "drumGridResidualMs": 0.125,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/4 Adam Getgood/Nolly_Heaviness in Metal Music Production_Drums Stem.wav",
+              "sha256": "a26869cc4fd89f7cdd3e7003a4607f06ab1c7c846f704b3e04e56ed0fd4fb019",
+              "fileStart": 69.50163265306122
+            }
+          ]
+        },
+        "assets/audio/examples/ch08-toms/exeter.mp3": {
+          "bars": [
+            53,
+            65
+          ],
+          "gainDb": -1.25,
+          "source": {
+            "lufs": -17.252,
+            "dbtp": 0.15
+          },
+          "before": {
+            "lufs": -18.502,
+            "dbtp": -1.15
+          },
+          "after": {
+            "lufs": -18.5,
+            "dbtp": -1.15
+          },
+          "targetLufs": -18.502,
+          "pcmFrames": 643860,
+          "bytes": 586235,
+          "sha256": "7f1622658a1e49375959de4ec7a9bc6d42c91b4c8f914294d7de5c5859aa87c3",
+          "drumGridResidualMs": 0.5,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/3 Mike Exeter/Mike Exeter_Heaviness in Metal Music Production_Drums Stem.wav",
+              "sha256": "f68f27d987775323bacb0dd421b4bcd24813edcc6a4d223f4d8950fb74c8dd8d",
+              "fileStart": 64.08975056689343
+            }
+          ]
+        }
+      },
+      "onsetPairs": [
+        {
+          "first": "assets/audio/examples/ch08-toms/getgood.mp3",
+          "second": "assets/audio/examples/ch08-toms/exeter.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.2697,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.2695,
+          "residualMs": 0.0
+        }
+      ]
+    },
+    "ch09-palm": {
+      "level": "matched",
+      "targetReductionDb": 0,
+      "clips": {
+        "assets/audio/examples/ch09-palm/middleton-guitars.mp3": {
+          "bars": [
+            45,
+            53
+          ],
+          "gainDb": -4.886,
+          "source": {
+            "lufs": -11.114,
+            "dbtp": -0.55
+          },
+          "before": {
+            "lufs": -16.001,
+            "dbtp": -5.45
+          },
+          "after": {
+            "lufs": -16.0,
+            "dbtp": -5.45
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "299778aab85e6b2d0886acd94dc0ca8af0386c1da39c8acb3f0a5c6788f1e25e",
+          "drumGridResidualMs": 1.125,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/5 Josh Middleton/Josh Middleton_Heaviness in Metal Music Production_Guitars Stem.wav",
+              "sha256": "2663cc31c8df763b596ec14722a7b92c7f972cc23c0b304c9bfce44d420dfcc9",
+              "fileStart": 59.9
+            }
+          ]
+        },
+        "assets/audio/examples/ch09-palm/middleton-mix.mp3": {
+          "bars": [
+            45,
+            53
+          ],
+          "gainDb": -9.194,
+          "source": {
+            "lufs": -6.806,
+            "dbtp": 5.25
+          },
+          "before": {
+            "lufs": -16.0,
+            "dbtp": -3.95
+          },
+          "after": {
+            "lufs": -15.998,
+            "dbtp": -3.95
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "73859a7b3d8240bf3d08eb1195987acf038cd36fba38128b7cccef1dfa489bec",
+          "drumGridResidualMs": 1.125,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/5 Josh Middleton/Josh Middleton_Heaviness in Metal Music Production_Bass Stem.wav",
+              "sha256": "7d469eedb4f009d7f92697aa5a5ea984990e4d909fa3794c2641c183668d7705",
+              "fileStart": 59.9
+            },
+            {
+              "filename": "2) Original Stems for Comparison/5 Josh Middleton/Josh Middleton_Heaviness in Metal Music Production_Drums Stem.wav",
+              "sha256": "e7ffdc4eafc474e297e464a82d93dc7eee89d4e4e91ded529dd7850de2527ace",
+              "fileStart": 59.9
+            },
+            {
+              "filename": "2) Original Stems for Comparison/5 Josh Middleton/Josh Middleton_Heaviness in Metal Music Production_Guitars Stem.wav",
+              "sha256": "2663cc31c8df763b596ec14722a7b92c7f972cc23c0b304c9bfce44d420dfcc9",
+              "fileStart": 59.9
+            },
+            {
+              "filename": "2) Original Stems for Comparison/5 Josh Middleton/Josh Middleton_Heaviness in Metal Music Production_Vocals Stem.wav",
+              "sha256": "8c3ce55917ef8a092a7cd42146abb56d4f029c8643bbb0f67dd6be4b2c1f8304",
+              "fileStart": 59.9
+            }
+          ]
+        },
+        "assets/audio/examples/ch09-palm/otero-guitars.mp3": {
+          "bars": [
+            45,
+            53
+          ],
+          "gainDb": -5.313,
+          "source": {
+            "lufs": -10.687,
+            "dbtp": -0.25
+          },
+          "before": {
+            "lufs": -16.001,
+            "dbtp": -5.55
+          },
+          "after": {
+            "lufs": -16.0,
+            "dbtp": -5.55
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "70bce6dac75a994482559a68bd27c4c2b7a88ac0e5a8202c341842b2e19e637d",
+          "drumGridResidualMs": 4.75,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/8 Dave Otero/Otero_Heaviness in Metal Music Production_Guitars Stem.wav",
+              "sha256": "c3a90a03f59f756d737aa2ae9ff9ccc80a3caf4f2b546392b034156ff94f89b0",
+              "fileStart": 53.300385487528345
+            }
+          ]
+        },
+        "assets/audio/examples/ch09-palm/otero-mix.mp3": {
+          "bars": [
+            45,
+            53
+          ],
+          "gainDb": -10.081,
+          "source": {
+            "lufs": -5.919,
+            "dbtp": 6.35
+          },
+          "before": {
+            "lufs": -16.0,
+            "dbtp": -3.65
+          },
+          "after": {
+            "lufs": -15.997,
+            "dbtp": -3.65
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "999fc8aa10eaae51615eb85bab6e5a082d373f467e5ff7390906c2dc7d28f0bf",
+          "drumGridResidualMs": 4.75,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/8 Dave Otero/Otero_Heaviness in Metal Music Production_Bass Stem.wav",
+              "sha256": "f45c25b27ceb1e41af029906885063f760aa605e4758705135a180fe0a33b53a",
+              "fileStart": 53.300385487528345
+            },
+            {
+              "filename": "2) Original Stems for Comparison/8 Dave Otero/Otero_Heaviness in Metal Music Production_Drums Stem.wav",
+              "sha256": "ef1de6cdff745cf91a3b8c96c910398c47d9bc7badb1c9ee2e9735723c768099",
+              "fileStart": 53.300385487528345
+            },
+            {
+              "filename": "2) Original Stems for Comparison/8 Dave Otero/Otero_Heaviness in Metal Music Production_Guitars Stem.wav",
+              "sha256": "c3a90a03f59f756d737aa2ae9ff9ccc80a3caf4f2b546392b034156ff94f89b0",
+              "fileStart": 53.300385487528345
+            },
+            {
+              "filename": "2) Original Stems for Comparison/8 Dave Otero/Otero_Heaviness in Metal Music Production_Vocals Stem.wav",
+              "sha256": "6ada8ea9fc65c79367e12cd85d737d29c49738ff8df9426bfe929f50799b7932",
+              "fileStart": 53.300385487528345
+            },
+            {
+              "filename": "2) Original Stems for Comparison/8 Dave Otero/Otero_Heaviness in Metal Music Production_Orchestration Stem.wav",
+              "sha256": "d0a3a95c6c224c2694c2e60e090e1f696223dd0de8096cd730a6f542052321c9",
+              "fileStart": 53.300385487528345
+            }
+          ]
+        }
+      },
+      "onsetPairs": [
+        {
+          "first": "assets/audio/examples/ch09-palm/middleton-guitars.mp3",
+          "second": "assets/audio/examples/ch09-palm/middleton-mix.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.1113,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.1108,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch09-palm/middleton-guitars.mp3",
+          "second": "assets/audio/examples/ch09-palm/otero-guitars.mp3",
+          "lagMs": -10.0,
+          "correlation": 0.1293,
+          "sourceLagMs": -10.0,
+          "sourceCorrelation": 0.1292,
+          "residualMs": 10.0
+        },
+        {
+          "first": "assets/audio/examples/ch09-palm/middleton-guitars.mp3",
+          "second": "assets/audio/examples/ch09-palm/otero-mix.mp3",
+          "lagMs": -10.0,
+          "correlation": 0.0274,
+          "sourceLagMs": -10.0,
+          "sourceCorrelation": 0.0268,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch09-palm/middleton-mix.mp3",
+          "second": "assets/audio/examples/ch09-palm/otero-guitars.mp3",
+          "lagMs": -50.0,
+          "correlation": 0.029,
+          "sourceLagMs": -50.0,
+          "sourceCorrelation": 0.0287,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch09-palm/middleton-mix.mp3",
+          "second": "assets/audio/examples/ch09-palm/otero-mix.mp3",
+          "lagMs": -2.0,
+          "correlation": 0.0764,
+          "sourceLagMs": -2.0,
+          "sourceCorrelation": 0.0749,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch09-palm/otero-guitars.mp3",
+          "second": "assets/audio/examples/ch09-palm/otero-mix.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.103,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.1043,
+          "residualMs": 0.0
+        }
+      ]
+    },
+    "ch09-bass": {
+      "level": "balance",
+      "targetReductionDb": 0,
+      "clips": {
+        "assets/audio/examples/ch09-bass/exeter-bass.mp3": {
+          "bars": [
+            5,
+            13
+          ],
+          "gainDb": -4.926,
+          "source": {
+            "lufs": -18.659,
+            "dbtp": -8.95
+          },
+          "before": {
+            "lufs": -23.585,
+            "dbtp": -13.85
+          },
+          "after": {
+            "lufs": -23.585,
+            "dbtp": -13.85
+          },
+          "targetLufs": -23.585,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "f2b66e261002ae03d3ac790981b5e378fad8bb2c45bd6158ef8f5435bddbc91c",
+          "drumGridResidualMs": 0.5,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/3 Mike Exeter/Mike Exeter_Heaviness in Metal Music Production_Bass Stem.wav",
+              "sha256": "2ffd8b52dfbcba8354aeaeabd29e17997b2ddd85e33035afbe968ce7a8101cfb",
+              "fileStart": 6.489750566893424
+            }
+          ]
+        },
+        "assets/audio/examples/ch09-bass/exeter-mix.mp3": {
+          "bars": [
+            5,
+            13
+          ],
+          "gainDb": -4.926,
+          "source": {
+            "lufs": -11.074,
+            "dbtp": 1.25
+          },
+          "before": {
+            "lufs": -16.001,
+            "dbtp": -3.65
+          },
+          "after": {
+            "lufs": -16.0,
+            "dbtp": -3.65
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "690bc7376042c5fb13cd1f11213f2ab19fd923906406d3bb008a8c4cb1c6da83",
+          "drumGridResidualMs": 0.5,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/3 Mike Exeter/Mike Exeter_Heaviness in Metal Music Production_Bass Stem.wav",
+              "sha256": "2ffd8b52dfbcba8354aeaeabd29e17997b2ddd85e33035afbe968ce7a8101cfb",
+              "fileStart": 6.489750566893424
+            },
+            {
+              "filename": "2) Original Stems for Comparison/3 Mike Exeter/Mike Exeter_Heaviness in Metal Music Production_Drums Stem.wav",
+              "sha256": "f68f27d987775323bacb0dd421b4bcd24813edcc6a4d223f4d8950fb74c8dd8d",
+              "fileStart": 6.489750566893424
+            },
+            {
+              "filename": "2) Original Stems for Comparison/3 Mike Exeter/Mike Exeter_Heaviness in Metal Music Production_Guitars Stem.wav",
+              "sha256": "697a4589a4062e0c4b8b614fc328dfdbb4dbef2d96e89d3449aeb5de88cdea56",
+              "fileStart": 6.489750566893424
+            },
+            {
+              "filename": "2) Original Stems for Comparison/3 Mike Exeter/Mike Exeter_Heaviness in Metal Music Production_Vocals Stem.wav",
+              "sha256": "71de7407a3c881d06477e1846a5bfdd7d8505d620b5410b318ecdd81f4de9301",
+              "fileStart": 6.489750566893424
+            }
+          ]
+        },
+        "assets/audio/examples/ch09-bass/odeholm-bass.mp3": {
+          "bars": [
+            5,
+            13
+          ],
+          "gainDb": -11.865,
+          "source": {
+            "lufs": -11.966,
+            "dbtp": -2.65
+          },
+          "before": {
+            "lufs": -23.831,
+            "dbtp": -14.45
+          },
+          "after": {
+            "lufs": -23.831,
+            "dbtp": -14.45
+          },
+          "targetLufs": -23.831,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "7b9812a71fd5f8156368dfdeea3c6c6dc1aa712643b8dfaa2583c1f4505d8a79",
+          "drumGridResidualMs": 0.125,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/7 Buster Odeholm/Odeholm_Heaviness in Metal Music Production_Bass Stem.wav",
+              "sha256": "59e8a22f0b9d0458431bad8c060d716bc1ecb743a9a2379c0d148415a28bfeac",
+              "fileStart": 11.900385487528345
+            }
+          ]
+        },
+        "assets/audio/examples/ch09-bass/odeholm-mix.mp3": {
+          "bars": [
+            5,
+            13
+          ],
+          "gainDb": -11.865,
+          "source": {
+            "lufs": -4.135,
+            "dbtp": 6.55
+          },
+          "before": {
+            "lufs": -16.0,
+            "dbtp": -5.25
+          },
+          "after": {
+            "lufs": -15.996,
+            "dbtp": -5.25
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 432180,
+          "bytes": 395019,
+          "sha256": "5bc075e4a47d9bce280e95b6c442214d8c92a1736eae4842aa4dcf71de0934b6",
+          "drumGridResidualMs": 0.125,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "2) Original Stems for Comparison/7 Buster Odeholm/Odeholm_Heaviness in Metal Music Production_Bass Stem.wav",
+              "sha256": "59e8a22f0b9d0458431bad8c060d716bc1ecb743a9a2379c0d148415a28bfeac",
+              "fileStart": 11.900385487528345
+            },
+            {
+              "filename": "2) Original Stems for Comparison/7 Buster Odeholm/Odeholm_Heaviness in Metal Music Production_Drums Stem.wav",
+              "sha256": "45e9efac9fa129c2b3ea8577832861657257483ab0997b2f1365241ada258fb1",
+              "fileStart": 11.900385487528345
+            },
+            {
+              "filename": "2) Original Stems for Comparison/7 Buster Odeholm/Odeholm_Heaviness in Metal Music Production_Guitars Stem.wav",
+              "sha256": "5c8338feff07b287830bd2d494f67cd4b1846bbbc6a29a773340646853c2f973",
+              "fileStart": 11.900385487528345
+            },
+            {
+              "filename": "2) Original Stems for Comparison/7 Buster Odeholm/Odeholm_Heaviness in Metal Music Production_Vocals Stem.wav",
+              "sha256": "aadcd767b528e0394cc1642e564ba8b62400178e268b5dfc1be39ebce35a04b8",
+              "fileStart": 11.900385487528345
+            }
+          ]
+        }
+      },
+      "onsetPairs": [
+        {
+          "first": "assets/audio/examples/ch09-bass/exeter-bass.mp3",
+          "second": "assets/audio/examples/ch09-bass/exeter-mix.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.0984,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.0992,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch09-bass/exeter-bass.mp3",
+          "second": "assets/audio/examples/ch09-bass/odeholm-bass.mp3",
+          "lagMs": -1.0,
+          "correlation": 0.1593,
+          "sourceLagMs": -1.0,
+          "sourceCorrelation": 0.1594,
+          "residualMs": 1.0
+        },
+        {
+          "first": "assets/audio/examples/ch09-bass/exeter-bass.mp3",
+          "second": "assets/audio/examples/ch09-bass/odeholm-mix.mp3",
+          "lagMs": -2.0,
+          "correlation": 0.0257,
+          "sourceLagMs": -2.0,
+          "sourceCorrelation": 0.0257,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch09-bass/exeter-mix.mp3",
+          "second": "assets/audio/examples/ch09-bass/odeholm-bass.mp3",
+          "lagMs": 26.0,
+          "correlation": 0.0404,
+          "sourceLagMs": 26.0,
+          "sourceCorrelation": 0.0405,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch09-bass/exeter-mix.mp3",
+          "second": "assets/audio/examples/ch09-bass/odeholm-mix.mp3",
+          "lagMs": -17.0,
+          "correlation": 0.0555,
+          "sourceLagMs": -17.0,
+          "sourceCorrelation": 0.0569,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch09-bass/odeholm-bass.mp3",
+          "second": "assets/audio/examples/ch09-bass/odeholm-mix.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.1047,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.1046,
+          "residualMs": 0.0
+        }
+      ]
+    },
+    "ch10-depth": {
+      "level": "stereo-matched",
+      "targetReductionDb": 0,
+      "clips": {
+        "assets/audio/examples/ch10-depth/scheps-stereo.mp3": {
+          "bars": [
+            37,
+            49
+          ],
+          "gainDb": -6.631,
+          "source": {
+            "lufs": -9.369,
+            "dbtp": -0.15
+          },
+          "before": {
+            "lufs": -16.0,
+            "dbtp": -6.75
+          },
+          "after": {
+            "lufs": -15.999,
+            "dbtp": -6.75
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 643860,
+          "bytes": 586235,
+          "sha256": "e3cd9be0ceae2bbbb39c3aa93e84c37317942b40639bc6016b2e5a99e929854e",
+          "drumGridResidualMs": 0.125,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "1) Original Volume Masters/9. Andrew Scheps_HiMMP_Original Master.wav",
+              "sha256": "ca6c3dd52b5f8d87f03533863323c87553d46e4f0111756213b32d806e3770cf",
+              "fileStart": 44.84324263038549
+            }
+          ]
+        },
+        "assets/audio/examples/ch10-depth/scheps-mono.mp3": {
+          "bars": [
+            37,
+            49
+          ],
+          "gainDb": -6.631,
+          "source": {
+            "lufs": -10.947,
+            "dbtp": -0.25
+          },
+          "before": {
+            "lufs": -17.578,
+            "dbtp": -6.85
+          },
+          "after": {
+            "lufs": -17.578,
+            "dbtp": -6.85
+          },
+          "targetLufs": -17.578,
+          "pcmFrames": 643860,
+          "bytes": 586235,
+          "sha256": "0a153a0092174f94d154a188df4796730059926edc153694dd241dfff8b1f890",
+          "drumGridResidualMs": 0.125,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "1) Original Volume Masters/9. Andrew Scheps_HiMMP_Original Master.wav",
+              "sha256": "ca6c3dd52b5f8d87f03533863323c87553d46e4f0111756213b32d806e3770cf",
+              "fileStart": 44.84324263038549
+            }
+          ]
+        },
+        "assets/audio/examples/ch10-depth/odeholm-stereo.mp3": {
+          "bars": [
+            37,
+            49
+          ],
+          "gainDb": -11.188,
+          "source": {
+            "lufs": -4.812,
+            "dbtp": 0.05
+          },
+          "before": {
+            "lufs": -16.0,
+            "dbtp": -11.15
+          },
+          "after": {
+            "lufs": -15.998,
+            "dbtp": -10.55
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 643860,
+          "bytes": 586235,
+          "sha256": "eb64a7ff8bcd154884bcb760a80976e7739ece8ff2b01110383bbe0253f17fe0",
+          "drumGridResidualMs": 0.25,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "1) Original Volume Masters/7. Buster Odeholm_HiMMP_Original Master.wav",
+              "sha256": "0c4c0b2b122288477241cbded35aefb012511b4dbc6fb5ebe9df4426e0743fd4",
+              "fileStart": 44.854126984126985
+            }
+          ]
+        },
+        "assets/audio/examples/ch10-depth/odeholm-mono.mp3": {
+          "bars": [
+            37,
+            49
+          ],
+          "gainDb": -11.188,
+          "source": {
+            "lufs": -5.972,
+            "dbtp": 0.05
+          },
+          "before": {
+            "lufs": -17.159,
+            "dbtp": -11.15
+          },
+          "after": {
+            "lufs": -17.159,
+            "dbtp": -11.135
+          },
+          "targetLufs": -17.16,
+          "pcmFrames": 643860,
+          "bytes": 586235,
+          "sha256": "7231465bc76ae437deaaef74ab9f8ce13638329df75319b039f792ae6143c1e8",
+          "drumGridResidualMs": 0.25,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "1) Original Volume Masters/7. Buster Odeholm_HiMMP_Original Master.wav",
+              "sha256": "0c4c0b2b122288477241cbded35aefb012511b4dbc6fb5ebe9df4426e0743fd4",
+              "fileStart": 44.854126984126985
+            }
+          ]
+        }
+      },
+      "onsetPairs": [
+        {
+          "first": "assets/audio/examples/ch10-depth/scheps-stereo.mp3",
+          "second": "assets/audio/examples/ch10-depth/scheps-mono.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.9987,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 1.0,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch10-depth/scheps-stereo.mp3",
+          "second": "assets/audio/examples/ch10-depth/odeholm-stereo.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.0684,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.0698,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch10-depth/scheps-stereo.mp3",
+          "second": "assets/audio/examples/ch10-depth/odeholm-mono.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.0691,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.0698,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch10-depth/scheps-mono.mp3",
+          "second": "assets/audio/examples/ch10-depth/odeholm-stereo.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.0692,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.0698,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch10-depth/scheps-mono.mp3",
+          "second": "assets/audio/examples/ch10-depth/odeholm-mono.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.07,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.0698,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch10-depth/odeholm-stereo.mp3",
+          "second": "assets/audio/examples/ch10-depth/odeholm-mono.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.9987,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 1.0,
+          "residualMs": 0.0
+        }
+      ]
+    },
+    "ch10-orchestra": {
+      "level": "matched",
+      "targetReductionDb": 0,
+      "clips": {
+        "assets/audio/examples/ch10-orchestra/bogren.mp3": {
+          "bars": [
+            145,
+            161
+          ],
+          "gainDb": -6.763,
+          "source": {
+            "lufs": -9.237,
+            "dbtp": -0.05
+          },
+          "before": {
+            "lufs": -16.0,
+            "dbtp": -6.85
+          },
+          "after": {
+            "lufs": -15.997,
+            "dbtp": -6.65
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 714420,
+          "bytes": 651019,
+          "sha256": "9720cd2c60db356472d1e6bdd092aa265512fddf63de9fafeb9356fdad89aa62",
+          "drumGridResidualMs": 0.25,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "1) Original Volume Masters/2. Jens Bogren_HiMMP_Original Master.wav",
+              "sha256": "1fdb0e927119e5673e3e1eb656307a4f681fca737e956385aadf3b20e12d16b7",
+              "fileStart": 171.25501133786847
+            }
+          ]
+        },
+        "assets/audio/examples/ch10-orchestra/nordstrom.mp3": {
+          "bars": [
+            145,
+            161
+          ],
+          "gainDb": -7.778,
+          "source": {
+            "lufs": -8.222,
+            "dbtp": 0.05
+          },
+          "before": {
+            "lufs": -16.0,
+            "dbtp": -7.75
+          },
+          "after": {
+            "lufs": -15.998,
+            "dbtp": -7.45
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 714420,
+          "bytes": 651019,
+          "sha256": "721eca41fe63f5d395e7626923568e461e4ed21515a247574562013fe1259e9f",
+          "drumGridResidualMs": 0.625,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "1) Original Volume Masters/6. Fredrik Nordström_HiMMP_Original Master.wav",
+              "sha256": "d6371a2109fcdc2c9cb985870a2a33cde25ee25006dec9c6731a2cca99ace2a4",
+              "fileStart": 171.25473922902495
+            }
+          ]
+        }
+      },
+      "onsetPairs": [
+        {
+          "first": "assets/audio/examples/ch10-orchestra/bogren.mp3",
+          "second": "assets/audio/examples/ch10-orchestra/nordstrom.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.0818,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.0825,
+          "residualMs": 0.0
+        }
+      ]
+    },
+    "ch11-blind": {
+      "level": "matched",
+      "targetReductionDb": 0,
+      "clips": {
+        "assets/audio/examples/ch11-blind/a.mp3": {
+          "bars": [
+            81,
+            93
+          ],
+          "gainDb": -7.293,
+          "source": {
+            "lufs": -8.707,
+            "dbtp": 0.05
+          },
+          "before": {
+            "lufs": -16.0,
+            "dbtp": -7.25
+          },
+          "after": {
+            "lufs": -15.998,
+            "dbtp": -7.043
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 643860,
+          "bytes": 586235,
+          "sha256": "673d8c3b57cb0349fa8afeb828ed53ffb3baa5c71f76f4c82644546af29e9135",
+          "drumGridResidualMs": 0.125,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "1) Original Volume Masters/4. Adam Nolly Getgood_HiMMP_Original Master.wav",
+              "sha256": "0100b7a30f7847e99c5323830a38e83c7159de5fcfa25be3011b8fb75d7736fe",
+              "fileStart": 103.10163265306123
+            }
+          ]
+        },
+        "assets/audio/examples/ch11-blind/b.mp3": {
+          "bars": [
+            81,
+            93
+          ],
+          "gainDb": -5.67,
+          "source": {
+            "lufs": -10.33,
+            "dbtp": -0.15
+          },
+          "before": {
+            "lufs": -16.0,
+            "dbtp": -5.85
+          },
+          "after": {
+            "lufs": -15.998,
+            "dbtp": -5.65
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 643860,
+          "bytes": 586235,
+          "sha256": "aa23e7fdeb92e21e42766b7c2a2b420f2a11e386c3892daec761c254545ff6a2",
+          "drumGridResidualMs": 0.125,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "1) Original Volume Masters/9. Andrew Scheps_HiMMP_Original Master.wav",
+              "sha256": "ca6c3dd52b5f8d87f03533863323c87553d46e4f0111756213b32d806e3770cf",
+              "fileStart": 97.64324263038549
+            }
+          ]
+        },
+        "assets/audio/examples/ch11-blind/c.mp3": {
+          "bars": [
+            81,
+            93
+          ],
+          "gainDb": -8.274,
+          "source": {
+            "lufs": -7.726,
+            "dbtp": -0.05
+          },
+          "before": {
+            "lufs": -15.999,
+            "dbtp": -8.35
+          },
+          "after": {
+            "lufs": -15.998,
+            "dbtp": -8.25
+          },
+          "targetLufs": -16.0,
+          "pcmFrames": 643860,
+          "bytes": 586235,
+          "sha256": "5c3cf9013a58755a9c39098a9cd99c408a34a25f9ee0bb1466f6a0dcb412ea2c",
+          "drumGridResidualMs": 0.25,
+          "encodingResidualMs": 0.0,
+          "inputs": [
+            {
+              "filename": "1) Original Volume Masters/2. Jens Bogren_HiMMP_Original Master.wav",
+              "sha256": "1fdb0e927119e5673e3e1eb656307a4f681fca737e956385aadf3b20e12d16b7",
+              "fileStart": 97.65501133786849
+            }
+          ]
+        }
+      },
+      "onsetPairs": [
+        {
+          "first": "assets/audio/examples/ch11-blind/a.mp3",
+          "second": "assets/audio/examples/ch11-blind/b.mp3",
+          "lagMs": 0.0,
+          "correlation": 0.1105,
+          "sourceLagMs": 0.0,
+          "sourceCorrelation": 0.1105,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch11-blind/a.mp3",
+          "second": "assets/audio/examples/ch11-blind/c.mp3",
+          "lagMs": -2.0,
+          "correlation": 0.0612,
+          "sourceLagMs": -2.0,
+          "sourceCorrelation": 0.0609,
+          "residualMs": 0.0
+        },
+        {
+          "first": "assets/audio/examples/ch11-blind/b.mp3",
+          "second": "assets/audio/examples/ch11-blind/c.mp3",
+          "lagMs": 8.0,
+          "correlation": 0.0619,
+          "sourceLagMs": 8.0,
+          "sourceCorrelation": 0.0629,
+          "residualMs": 0.0
+        }
+      ]
+    }
+  }
+}

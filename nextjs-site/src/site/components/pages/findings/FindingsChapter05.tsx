@@ -12,6 +12,8 @@
  * markup and state. D-3-b retired the controller; nothing
  * DOM-walks chapter audio surfaces any more.
  */
+import { ListeningExample } from "@/src/site/components/ListeningExample";
+
 export type FindingsChapterHeading = { id: string; text: string };
 
 /*
@@ -21,10 +23,10 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter05Headings: FindingsChapterHeading[] = [
-  { id: "historical-context-and-evolution", text: "Historical context and evolution" },
-  { id: "technical-implementation", text: "Technical implementation" },
-  { id: "effectiveness-and-application", text: "Effectiveness and application" },
-  { id: "challenges-and-limitations", text: "Challenges and limitations" }
+  { id: "where-the-approach-comes-from", text: "Where the approach comes from" },
+  { id: "how-it-is-done", text: "How it is done" },
+  { id: "what-we-heard", text: "What we heard" },
+  { id: "where-it-becomes-difficult", text: "Where it becomes difficult" }
 ];
 
 export function FindingsChapter05() {
@@ -35,7 +37,7 @@ export function FindingsChapter05() {
       <div className="container">
         <div className="hero-content">
           <h1 className="hero-title">Chapter 5: The naturalistic approach</h1>
-          <p className="hero-text">Organic heaviness: performance capture, dynamics, and human feel.</p>
+          <p className="hero-text">Heaviness from performance, dynamics, and human feel.</p>
         </div>
       </div>
     </section>
@@ -62,96 +64,82 @@ export function FindingsChapter05() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'5'" } as Record<string, string>}>
-        <p>The naturalistic approach to metal music production is one of the two primary philosophical frameworks we identified. Championed most explicitly by Mike Exeter and Fredrik Nordström, and to some extent Andrew Scheps, this approach prioritises capturing and preserving the organic interaction between musicians, even when using modern production tools. This philosophy has deep roots in traditional rock and metal production, dating back to the formative recordings that established the genre's sonic foundation.</p>
-
-        <h2 id="historical-context-and-evolution">Historical context and evolution</h2>
-        <p>The naturalistic approach emerged during metal's formative years (early 1970s) when technological limitations necessitated capturing bands performing together with minimal editing possibilities. Albums like Black Sabbath's early recordings engineered by Rodger Bain exemplify this approach, where heaviness derived primarily from the band's raw power rather than production enhancement. Mike Exeter, who later worked with Black Sabbath, carries this legacy forward while integrating modern techniques.</p>
-        <p>'If everything is super tight, super synced, it's not going to be heavy', explains Fredrik Nordström, articulating the core philosophy. 'You need to have some errors in there. Human feel'. This perspective values the subtle timing discrepancies and performance variations that occur when musicians interact, what Exeter describes as the 'ensemble feel'. Naturalistic producers consider these essential components of a convincing heavy sound rather than mere imperfections to be corrected.</p>
-
-        <h2 id="technical-implementation">Technical implementation</h2>
-        <p>While grounded in traditional values, the naturalistic approach has developed considerably with technology. Modern proponents like Exeter and Nordström do not reject contemporary tools, they simply employ them with restraint and purpose. Key characteristics of their technical implementation include:</p>
-        <ul>
-          <li><strong>Selective Sample Reinforcement:</strong> Unlike the sample-replacement approach that hyperreal producers favour, naturalistic mixing typically employs samples selectively to support rather than replace the original performance. Nordström's technique exemplifies this philosophy where he added samples under the real tom hits to bring out the finer details in the fills. This maintains the original toms' character and resonance while ensuring clarity and impact.</li>
-          <li><strong>Minimalist Signal chains:</strong> Exeter demonstrated remarkable restraint in his approach to the 'In Solitude' mix, choosing not to compress<sup id="ref-1"><a href="#endnote-1">1</a></sup> the kick or snare drum at all because he believed it would not improve them. His bass guitar chain similarly had no EQ<sup id="ref-2"><a href="#endnote-2">2</a></sup> or compression; instead, he employed fader automation to manage dynamics while preserving the natural tone. This approach requires advanced critical listening skills and confidence in the source material.</li>
-          <li><strong>Dynamic Preservation:</strong> While later sections will explore specific implementation techniques in detail, the naturalistic philosophy generally preserves more of the original dynamic range through careful automation<sup id="ref-3"><a href="#endnote-3">3</a></sup> or parallel processing<sup id="ref-4"><a href="#endnote-4">4</a></sup> rather than aggressive compression. This preserves the emotional impact of dynamic shifts within the composition.</li>
-          <li><strong>Performance-Focused Editing:</strong> Though not opposed to editing, naturalistic producers approach it differently. When Exeter found the original tom recordings unsuitable, he spent considerable time programming Superior Drummer with subtle timing and velocity variations<sup id="ref-5"><a href="#endnote-5">5</a></sup> to maintain a convincing performance feel, rather than simply replacing them with mechanical samples. The goal was to make edited elements sound natural and improve the clarity of the performance, not making them perfect.</li>
-          <li><strong>Three-Dimensional Soundstage:</strong> Naturalistic mixing often creates a more three-dimensional sound field where instruments occupy distinct spaces, including the depth plane (foreground and background). This approach gives the listener a sense of being in the room with the band, as opposed to being confronted by a single sonic mass "in your face". This spatial approach will be explored further in <a href="./10-spatial.html">Chapter 10</a>, but it represents a fundamental difference in how naturalistic producers conceptualise the relationship between listener and performance.</li>
-        </ul>
-
-        <h2 id="effectiveness-and-application">Effectiveness and application</h2>
-        <p>The research demonstrated that naturalistic approaches produce heavy results despite (or perhaps because of) their restrained application of technology. When compared with hyperreal mixes of 'In Solitude', the naturalistic versions displayed several notable characteristics:</p>
-        <ul>
-          <li>Greater dynamic range between song sections;</li>
-          <li>Heightened contrast between verse and chorus impact;</li>
-          <li>A more "live" and organic impression.</li>
-        </ul>
-        <p>This approach is particularly effective in styles like traditional heavy metal, doom, stoner metal, and classic death/thrash where the "band in a room" aesthetic remains culturally significant. As Nordström observed regarding Slayer's <em>Reign in Blood</em>, which 'does not sound good sound-wise' in a traditional sense yet conveys aggressive energy, sometimes technical imperfection creates a more energetic form of heaviness.</p>
-
-        <h2 id="challenges-and-limitations">Challenges and limitations</h2>
-        <p>The naturalistic approach faces particular challenges in extreme metal subgenres where speed and technical complexity push against human performance capabilities. Techniques like blast beats in subgenres like technical death metal, or sub-bass-rich styles like djent often benefit from more interventionist production techniques. Additionally, the approach requires exceptional performances at the source. As Exeter noted, you should ideally be able to 'broom-handle the mix' (set all faders to equal levels) and have it basically work, which demands impeccable recording balance and performance.</p>
-
-        <blockquote className="pull-quote">
-          <div className="pull-quote-content">
-            <p>'Production has way less to do with the perception of heaviness than people might think. You could get a heavy song... and shape it in a hundred different ways, and it could still be as heavy'.</p>
-            <footer>— Jens Bogren</footer>
-          </div>
-          <div className="pull-quote-photo">
-            <img src="../assets/images/people/Bogren.jpg" alt="Jens Bogren" loading="lazy" />
-          </div>
-        </blockquote>
-
-        <p>The natural approach suggests that heaviness resides primarily in composition and performance, with production serving to enhance rather than create that inherent power. When implemented by skilled engineers, it delivers an engaging heaviness that connects listeners to the human elements behind the music.</p>
-        <p>While the naturalistic approach maintains connections to metal's organic roots, a contrasting philosophy has emerged alongside technological advancement. The hyperreal approach represents a fundamental reconceptualisation of metal production, where engineering precision and mixing sophistication become creative tools in themselves.</p>
-
-        <blockquote className="pull-quote">
-          <div className="pull-quote-content">
-            <p>'Heaviness doesn't necessarily have to be about sound at all. I guess you can emphasize heaviness with the help of sound'.</p>
-            <footer>— Jens Bogren</footer>
-          </div>
-          <div className="pull-quote-photo">
-            <img src="../assets/images/people/Bogren.jpg" alt="Jens Bogren" loading="lazy" />
-          </div>
-        </blockquote>
-
-        <aside className="sidebar-box">
-          <strong>Sidebar: The evolution of natural</strong>
-          <p>Even the most traditional producers in the study employed modern tools and techniques. The difference lies in application philosophy: using technology to enhance rather than replace the human elements that create heaviness at the source.</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <strong>Call to action 1</strong>
-          <p>Want to hear naturalistic production in action? Compare isolated stems from Exeter's, Nordström's, and Scheps's mixes that demonstrate how minimal processing preserves dynamic character while achieving maximum impact.</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <strong>Call to action 2</strong>
-          <p>Try applying these principles to your own mixing projects. Start by focusing on capturing strong performances, use automation rather than heavy compression to control dynamics, and process instruments contextually rather than in solo. This approach often reveals that less truly can be more when working with quality source material.</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <h3>Key heuristics</h3>
-          <ul>
-            <li>Prioritise performance and arrangement: get the band playing convincingly before reaching for corrective tools.</li>
-            <li>Use editing and processing to clarify and support human feel, not to erase it; leave controlled imperfections that contribute to character.</li>
-            <li>Build a sense of real space and perspective (rooms, overheads, realistic reverbs) so listeners feel a band performing in front of them.</li>
-            <li>Preserve transient detail and some dynamic range, allowing the music to breathe and the heaviest moments to emerge naturally.</li>
-          </ul>
-        </aside>
-
-        <h2 id="endnotes">Endnotes</h2>
-        <ol className="endnotes">
-          <li id="endnote-1">Reduce dynamic range through processing. <a className="backref" href="#ref-1">↩</a></li>
-          <li id="endnote-2">Equalisation to adjust frequency response. <a className="backref" href="#ref-2">↩</a></li>
-          <li id="endnote-3">Modifying volume throughout the course of the source material. <a className="backref" href="#ref-3">↩</a></li>
-          <li id="endnote-4">Blending heavily processed signals with original signals. <a className="backref" href="#ref-4">↩</a></li>
-          <li id="endnote-5">Changes in the volume of MIDI notes. <a className="backref" href="#ref-5">↩</a></li>
-        </ol>
-
-        <aside className="citation-box" aria-label="Citation and Licence">
+<p>The naturalistic approach starts from the performance. Its aim is to capture how musicians play together and to keep that interaction audible in the finished mix, even when modern tools are used. Mike Exeter’s and Andrew Scheps’s mixes of ‘In Solitude’ represent it most clearly. Fredrik Nordström shares many of its values, although his mix sits closer to the middle of the spectrum.</p>
+<h2 id="where-the-approach-comes-from">Where the approach comes from</h2>
+<p>In metal’s formative years, limited technology left bands little choice but to perform together and accept the result with few edits. Early Black Sabbath albums, produced by Rodger Bain, show how heavy such recordings could be. Their heaviness came mainly from the songs and the band’s playing. Exeter, who later worked with Black Sabbath, continues this way of thinking with modern equipment.</p>
+<p>According to Nordström, perfection can get in the way of this feeling. ‘If everything is super tight, super synced, it’s not going to be heavy’, he said. ‘You need to have some errors in there. Human feel.’ From this point of view, small differences in timing and force are part of a convincing heavy sound. They show that people are playing, and slight discrepancies between left and right guitars also make the recording feel larger.</p>
+<h2 id="how-it-is-done">How it is done</h2>
+<p>None of these producers rejects current technology, but they use it with restraint and for a specific purpose, as five aspects of their work show:</p>
+<ul>
+<li><strong>Samples in support:</strong> Nordström blended a sample with the acoustic kick and also reinforced the toms with samples, so that quick fills remained clear while the original drums kept their character and resonance. He finds the sample on its own boring.</li>
+<li><strong>Short signal chains:</strong> Exeter shaped an acoustic kick channel but left the combined kick without further equalisation (EQ)<sup id="ref-1"><a href="#endnote-1">1</a></sup>. For the bass, he balanced two recorded tracks and used no compression<sup id="ref-2"><a href="#endnote-2">2</a></sup>, and he also took a compressor off the combined snare after trying it. Such decisions depend on good source material and on the confidence to leave it alone.</li>
+<li><strong>Dynamics through automation:</strong> fader automation<sup id="ref-3"><a href="#endnote-3">3</a></sup> and parallel processing<sup id="ref-4"><a href="#endnote-4">4</a></sup> can control level without flattening the performance. Exeter automates in detail and avoids parallel compression, whereas Scheps relies on it.</li>
+<li><strong>Edits that sound played:</strong> Exeter spent about half a day trying to make the original toms work. In the end, he used their triggers to play a drum kit he had designed in Superior Drummer, then adjusted the MIDI data<sup id="ref-5"><a href="#endnote-5">5</a></sup> wherever the result felt stiff. The replacement was complete, but its purpose was a more convincing performance.</li>
+<li><strong>A sense of space:</strong> instruments sit at different distances from the listener, as if a band were playing in a room. <a href="./10-spatial.html">Chapter 10</a> examines how depth and width are created.</li>
+</ul>
+<p>Restraint therefore describes an attitude more than an amount of processing. Exeter’s mix involved extensive automation, a synthetic sub-bass in some sections, and replaced toms, yet its aim was to let the band speak.</p>
+<h2 id="what-we-heard">What we heard</h2>
+<p>Compared with the most hyperreal versions of ‘In Solitude’, the mixes by Exeter and Scheps differ in several ways. Scheps’s mix is the quietest of the eight and keeps pronounced peaks<sup id="ref-6"><a href="#endnote-6">6</a></sup>, so that changes between sections remain noticeable. Both mixes use less distorted guitars than most others, and they also place parts of the drum kit further back, which gives us the impression of a band in front of the listener.</p>
+<ListeningExample example="ch05-drums" question={<><p>Both clips contain the drums from the first chorus. Nordström blended samples with the recorded kit, while Middleton replaced the kick, snare, and toms. Concentrate on the snare first. Do successive hits sound the same or different?</p></>} answer={<><p>Nordström’s snare changes slightly from hit to hit and seems to belong to the same room as the cymbals. In Middleton’s mix, the shells are more even and stand further in front of the cymbals. Neither result is better in itself. Listen again with the full mixes, and notice how much of the difference remains audible behind the guitars.</p></>}><h3>Listen: which hits vary?</h3></ListeningExample>
+<p>This way of working suits music in which the sound of a band in a room matters, such as traditional heavy metal, doom metal, stoner metal, and older styles of death and thrash metal. Technical imperfection need not weaken it, as Nordström explained with Slayer’s <em>Reign in Blood</em> (1986). Although he considers neither the sound nor the playing good, the album ‘has a heart in there that brings heaviness’, and its aggression makes it heavy for him.</p>
+<h2 id="where-it-becomes-difficult">Where it becomes difficult</h2>
+<p>Speed and technical complexity put the naturalistic approach to the test. In technical death metal, for instance, long blast beats can bring drummers to the limits of what they can play evenly, and the bass-heavy sound of djent often calls for tighter control of the low end. Producers who prefer a natural sound may then need more intervention than they would choose for a slower song.</p>
+<p>How far the approach can go also depends on what was recorded, for which Exeter has a simple test. It goes back to the days of 24-track tape, when engineers wanted to push all faders to the 0 dB mark at once with a broom handle and have a mix. ‘Can I broom handle that mix?’ is still the question he asks himself, although few recordings pass this test without careful arrangement, good playing, and well-chosen sounds.</p>
+<blockquote className="pull-quote">
+<div className="pull-quote-content">
+<p>‘I personally think that the production has way less to do with the perception of heaviness than people might give it credit for. My perspective is that you could get a heavy song, a heavily written song, and you could shape it in a hundred different ways. And it could still be as heavy.’</p>
+<footer>Jens Bogren</footer>
+</div>
+<div className="pull-quote-photo">
+<img src="../assets/images/people/Bogren.jpg" alt="Jens Bogren" loading="lazy" />
+</div>
+</blockquote>
+<p>Bogren’s own mix uses more samples and processing than Exeter’s, so his remark shows that the idea behind the naturalistic approach is widely shared. If heaviness lies mainly in composition and performance, production has the task of bringing it out. The hyperreal approach in the next chapter shares this respect for the song but treats engineering as a further source of heaviness.</p>
+<blockquote className="pull-quote">
+<div className="pull-quote-content">
+<p>‘Heaviness doesn’t necessarily have to be about sound at all. I guess you can emphasize heaviness with the help of sound.’</p>
+<footer>Jens Bogren</footer>
+</div>
+<div className="pull-quote-photo">
+<img src="../assets/images/people/Bogren.jpg" alt="Jens Bogren" loading="lazy" />
+</div>
+</blockquote>
+<aside className="sidebar-box">
+<h3>What ‘natural’ means today</h3>
+<p>Even the most traditional producers in our study used digital editing, samples, or virtual instruments. What sets the naturalistic approach apart is the purpose of these tools. They support what the musicians played and are heard as little as possible.</p>
+</aside>
+<aside className="sidebar-box">
+<h3>Listen further</h3>
+<p>Compare the drum, bass, and guitar stems from Exeter’s, Nordström’s, and Scheps’s mixes on the <a href="../audio.html">audio page</a>. Listen for changes in level between sections and for the distance of the drums and cymbals.</p>
+</aside>
+<aside className="sidebar-box">
+<h3>Try this</h3>
+<p>Mix one song by starting with the balance alone. Push up the faders, leave out all plugins, and automate levels until every section works. Only then add processing, one step at a time and with all instruments playing, and keep a step only if the song loses something without it.</p>
+</aside>
+<aside className="sidebar-box">
+<h3>Rules of thumb</h3>
+<ul>
+<li>Put performance and arrangement first, and get the band playing convincingly before you reach for corrective tools.</li>
+<li>Edit and process to support human feel, and leave imperfections that contribute to character.</li>
+<li>Create a believable space with room microphones, overheads, or natural-sounding reverb, so that listeners can imagine a band in front of them.</li>
+<li>Preserve attacks and some dynamic range, so that the heaviest moments can stand out.</li>
+</ul>
+</aside>
+<h2 id="endnotes">Endnotes</h2>
+<ol className="endnotes">
+<li id="endnote-1">Adjusting the level of selected frequency ranges. <a className="backref" href="#ref-1">↩</a></li>
+<li id="endnote-2">Reducing the difference between loud and quiet parts of a signal. <a className="backref" href="#ref-2">↩</a></li>
+<li id="endnote-3">Programmed changes of volume or other settings over the course of a song. <a className="backref" href="#ref-3">↩</a></li>
+<li id="endnote-4">Mixing a processed copy of a signal with the original. <a className="backref" href="#ref-4">↩</a></li>
+<li id="endnote-5">Digital notes that trigger a virtual instrument. Their <em>velocity</em> value usually controls how hard a note is struck and therefore its loudness and tone. <a className="backref" href="#ref-5">↩</a></li>
+<li id="endnote-6">Our comparison puts Scheps’s mix at roughly 8 to 10 dB and Odeholm’s at the 3 to 6 dB typical of electronic dance music. See <em>Heaviness in Metal Music Production, Volume 1</em>, pp. 258–260. <a className="backref" href="#ref-6">↩</a></li>
+</ol>
+<aside className="citation-box" aria-label="Citation and Licence">
           <strong>Citation</strong>
-          <p>Please cite as: Jan-Peter Herbst &amp; Mark Mynett (2025). <em>Heaviness in Metal Music Production: A Practical Guide</em>. Self-Published, <a href="https://himmp.net" target="_blank" rel="noopener noreferrer">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608064" target="_blank" rel="noopener noreferrer">10.5281/zenodo.17608064</a>.</p>
+          <p><span data-guide-version-line="">Version 2.0, 29 December 2026</span></p>
+          <p>Please cite as: <span data-guide-citation="">Jan-Peter Herbst &amp; Mark Mynett (2026). <em>Heaviness in Metal Music Production: A Practical Guide</em> (Version 2.0). Self-published, <a href="https://himmp.net">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608063">10.5281/zenodo.17608063</a>.</span></p>
           <strong>Copyright &amp; Licence</strong>
-          <p>© 2025 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
+          <p>© 2025, 2026 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
         </aside>
         <div className="chapter-resources">
           <div className="container">

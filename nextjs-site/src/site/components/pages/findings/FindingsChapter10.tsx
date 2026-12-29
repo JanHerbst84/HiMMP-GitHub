@@ -11,11 +11,9 @@
  * component calls (D-3-a) so the chapter audio surfaces own their
  * markup and state. D-3-b retired the controller; nothing
  * DOM-walks chapter audio surfaces any more.
- * This chapter also carries a markup correction from `correctSource`
- * in that script.
  */
-import { ChapterFigure } from "@/src/site/components/ChapterFigure";
 import { MixComparisonEmbed } from "@/src/site/components/MixComparisonEmbed";
+import { ListeningExample } from "@/src/site/components/ListeningExample";
 
 export type FindingsChapterHeading = { id: string; text: string };
 
@@ -26,8 +24,11 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter10Headings: FindingsChapterHeading[] = [
-  { id: "width-beyond-pan-positions", text: "Width: beyond pan positions" },
-  { id: "depth-from-in-your-face-to-three-dimensional", text: "Depth: from in-your-face to three-dimensional" }
+  { id: "width", text: "Width" },
+  { id: "depth", text: "Depth" },
+  { id: "reverb-and-delay", text: "Reverb and delay" },
+  { id: "space-for-the-orchestra", text: "Space for the orchestra" },
+  { id: "what-space-does-for-heaviness", text: "What space does for heaviness" }
 ];
 
 export function FindingsChapter10() {
@@ -38,7 +39,7 @@ export function FindingsChapter10() {
       <div className="container">
         <div className="hero-content">
           <h1 className="hero-title">Chapter 10: Spatial dimensions of heaviness</h1>
-          <p className="hero-text">Width, depth, and immersion in heavy production.</p>
+          <p className="hero-text">Width, distance, and ambience in heavy mixes.</p>
         </div>
       </div>
     </section>
@@ -65,22 +66,14 @@ export function FindingsChapter10() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'10'" } as Record<string, string>}>
-        <p>While previous sections have addressed tonal, dynamic, and technical elements of heaviness, this section explores an often-overlooked dimension: how spatial characteristics shape the listener’s perception. The research documented distinct approaches to spatial design that significantly impact the effectiveness of heavy productions.</p>
-
-        <h2 id="width-beyond-pan-positions">Width: beyond pan positions</h2>
-        <p>All producers employed stereo techniques to sculpt width, but with different approaches and philosophical underpinnings:</p>
-        <ul>
-          <li><strong>Traditional Hard-Panning</strong>: The foundational approach to width in metal involves hard-panning rhythm guitars left and right. This technique, dating back to early metal productions, creates a wide stereo field while maintaining a strong centre presence through kick, snare, bass, and vocals. Jens Bogren, representing the traditional Swedish death metal sound, maintained this approach with minimal embellishment, creating a classic metal wall of guitars.</li>
-          <li><strong>Enhanced Psychoacoustic Width</strong>: Several producers chose sophisticated techniques to create width beyond what simple panning permits. Adam Getgood and Josh Middleton utilised stereo enhancement plugins<sup id="ref-1"><a href="#endnote-1">1</a></sup> that create phase differences between channels, resulting in a perceived width that exceeds the physical speaker placement. Middleton described the outcome as extending beyond the speakers to create an enveloping experience that surrounds the listener.</li>
-          <li><strong>Asymmetrical EQ Approach</strong>: Notably, the research found that Andrew Scheps and Mike Exeter achieved comparable width through a more transparent technique: applying slightly different equalisation to left and right guitar channels. The brain perceives even subtle frequency imbalances between channels as increased width. This approach maintains phase coherence while still creating the impression of guitars extending beyond speaker boundaries.</li>
-          <li><strong>Extended Bass Width</strong>: Odeholm's application of the meta-instrument concept to spatial design (as described in <a href="./07-meta-instrument.html">Chapter 7</a>) represents perhaps the most radical departure from convention. His stereo bass approach created a distinct spatial configuration where traditional instrument roles are inverted: bass contributes to width while guitars reinforce central impact.</li>
-        </ul>
-        <p>Analysis of the ‘In Solitude’ suggests multiple valid paths to creating spatial staging, each with distinct tonal and phase characteristics.</p>
-
-        <div className="mix-comparison-embed" aria-label="Interactive Mix Comparison">
-          <h3>Interactive mix comparison</h3>
-          <p className="embed-intro">Compare stereo width and perceived depth between producers.</p>
-          <MixComparisonEmbed note={"Tip: Listen on headphones, then speakers, for spatial contrast."} mixes={[
+<p>Heavy music is often described in spatial terms, as a wall of sound or as something that is right in your face. Such images refer to two dimensions of a mix. <em>Width</em> is the spread between the left and the right speaker, and <em>depth</em> the distance between the sounds at the front and those at the back. The eight mixes of ‘In Solitude’ use both in different ways, and each creates its own impression of size.</p>
+<h2 id="width">Width</h2>
+<p>In most metal mixes, the basic layout is the same. Rhythm guitars are panned to the left and right, while kick, snare, bass, and lead vocals occupy the centre. The producers kept to this layout but refined it by the means described in <a href="./09-guitars-bass.html">Chapter 9</a>. Some placed additional guitars further in, others used different tones on each side, and Getgood and Bogren added a little artificial width.</p>
+<p>Odeholm departed furthest from this convention with a guitar in the centre and part of the bass spread to the sides, so that both instruments fill the same space. The lowest range of his bass remained in the middle, as low frequencies are difficult to locate and stereo differences there can weaken the sound in mono.</p>
+<p>Panning decisions also depend on taste and on the listening situation. Bogren prefers clear positions and warned that ‘if you start to overthink the panning too much, you will end up with a mix that feels a little narrower’. Scheps thinks of headphones as well. He widens the whole mix slightly with a process that leaves some of each side audible in the other ear because he finds complete separation uncomfortable.</p>
+<div className="mix-comparison-embed" role="group" aria-label="Compare the width of the nine mixes">
+<h3>Compare the width of the nine mixes</h3>
+<MixComparisonEmbed note={"Tip: Listen on headphones, then speakers, for spatial contrast."} mixes={[
         { src: "../assets/audio/HiMMP.mp3", name: "HiMMP Team", label: "HiMMP" },
         { src: "../assets/audio/Bogren.mp3", name: "Jens Bogren", label: "Bogren" },
         { src: "../assets/audio/Exeter.mp3", name: "Mike Exeter", label: "Exeter" },
@@ -91,68 +84,106 @@ export function FindingsChapter10() {
         { src: "../assets/audio/Otero.mp3", name: "Dave Otero", label: "Otero" },
         { src: "../assets/audio/Scheps.mp3", name: "Andrew Scheps", label: "Scheps" }
       ]} waveformHeights={[69, 40, 59, 50, 46, 67, 62, 84, 62, 85, 76, 72, 90, 78, 73, 92, 78, 65, 92, 80, 92, 70, 92, 66, 88, 69, 81, 73, 69, 86, 68, 92, 83, 77, 89, 76, 62, 60, 74, 92, 51, 79, 59, 46, 79, 53, 78, 72]} />
-        </div>
-
-        <p>Now that we have explored the various approaches to stereo width, let us turn our attention to the vertical dimension of the soundstage: depth.</p>
-
-        <h2 id="depth-from-in-your-face-to-three-dimensional">Depth: from in-your-face to three-dimensional</h2>
-        <p>The research identified depth perception as a central yet often overlooked dimension of heaviness, with approaches falling into several overlapping categories (Figures 10.1–10.2):</p>
-        <ul>
-          <li><strong>Immersive Depth Staging</strong>: Several producers including Andrew Scheps employed a virtual soundstage concept where instruments occupy distinct positions in a three-dimensional space. In Scheps’s mix, backing vocals were positioned deep in the soundstage while lead elements remained upfront. This creates a believable space where the band exists, which enhances the perceived authenticity and depth of the production. This approach aligns with traditional rock production values, where creating a realistic performance space enhances listener engagement.</li>
-          <li><strong>Controlled Ambient Space</strong>: Jens Bogren and Mike Exeter created depth through selective reverb application, using multiple ambient layers. Bogren used up to four different reverbs on drums alone, each tailored to specific elements but sharing complementary characteristics. This creates the impression of a cohesive space while maintaining separation between elements. Significantly, even these ambient-aware producers kept reverb times relatively short (typically under 1.5 seconds) to maintain impact and clarity.
-
-        <aside className="sidebar-box">
-          <strong>Sidebar: Reverb as a strategic tool</strong>
-          <p>Unlike many genres where reverb primarily creates space, metal producers use it as a strategic effect. The research found that even "dry" metal productions typically employ multiple short reverbs (under 1.5s), often frequency-specific and heavily controlled. Bogren used up to four different reverbs on drums alone, each serving a specific purpose, from attack enhancement to sustain extension, while always avoiding mud in the critical low-mid range.</p>
-        </aside>
-          </li>
-
-          <li><strong>Hyperreal Flatness</strong>: At the opposite extreme, Buster Odeholm minimised depth cues to create a direct transmission to the listener. By keeping elements extremely dry<sup id="ref-2"><a href="#endnote-2">2</a></sup> and upfront in the mix, he created the sensation of the sound bypassing space entirely; it is as if the instruments are physically present in the listener's space rather than captured in a recording. This approach sacrifices spatial realism for maximum impact and creates the impression of being physically confronted by sound.</li>
-        </ul>
-
-        <div className="figure figure-numbered">
-          <ChapterFigure src="Figures/Fig10.1_Soundstage1.png" alt="Soundstage visualisation of the mixes of Bogren, Exeter, Getgood, and Middleton" />
-          <div className="figure-caption">Soundstage visualisation of the mixes of Bogren, Exeter, Getgood, and Middleton. The soundstage represents stereo width and depth dimension. Height (frequency ranges) is not displayed.</div>
-        </div>
-        <div className="figure figure-numbered">
-          <ChapterFigure src="Figures/Fig10.2_Soundstage2.png" alt="Soundstage visualisation of the mixes of Nordström, Odeholm, Otero, and Scheps" />
-          <div className="figure-caption">Soundstage visualisation of the mixes of Nordström, Odeholm, Otero, and Scheps.</div>
-        </div>
-
-        <p>The analysis suggested that depth perception influences how listeners experience the characteristics of the mix, including the perception of heaviness. Three-dimensional mixes create heaviness through immersion and scale, while flattened presentations ("in your face") achieve it through directness and confrontation. Both approaches prove effective but engage listeners in different ways.</p>
-
-        <aside className="sidebar-box">
-          <strong>Call to action 1</strong>
-          <p>Compare the spatial characteristics of each producer's mix by listening with headphones, then on speakers. Notice how different approaches to width, depth, and ambience affect your perception of heaviness. Try implementing these spatial techniques in your own productions to achieve the balance of power and immersion that best serves your musical vision.</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <strong>Call to action 2</strong>
-          <p><a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">Download the multitrack of 'In Solitude' from our archive</a> and apply different spatial processing to enhance or reduce depth. Create three versions: one with traditional stereo width only, another with enhanced psychoacoustic width, and a third with additional depth through carefully crafted reverb. Listen to all three in different environments (headphones, speakers, car) to understand how spatial characteristics translate across listening scenarios.</p>
-        </aside>
-
-        <aside className="sidebar-box">
-          <h3>Key heuristics</h3>
-          <ul>
-            <li>Treat width and depth as part of heaviness: a mix can feel crushingly close, cavernously vast, or both by contrast.</li>
-            <li>Keep the lowest frequencies largely mono and centred, building width from higher-frequency elements and ambience.</li>
-            <li>Use reverbs, delays, and room mics to place elements at specific depths, but watch that cumulative ambience does not blur transients.</li>
-            <li>Make deliberate decisions about listener position (on stage, in the pit, in the control room) and let this guide panning, ambience, and front-back placement.</li>
-            <li>Regularly check the mix in mono and at lower levels to ensure spatial decisions survive translation.</li>
-          </ul>
-        </aside>
-
-        <h2 id="endnotes">Endnotes</h2>
-        <ol className="endnotes">
-          <li id="endnote-1">Processors that create phase differences between channels. <a className="backref" href="#ref-1">↩</a></li>
-          <li id="endnote-2">With minimal or no effects applied. <a className="backref" href="#ref-2">↩</a></li>
-        </ol>
-
-        <aside className="citation-box" aria-label="Citation and Licence">
+</div>
+<p>Listen to one section of these mixes on speakers and then on headphones. Guitars at the sides can seem much wider on headphones, where each ear hears only one channel, so that differences between the mixes become easier to notice.</p>
+<h2 id="depth">Depth</h2>
+<p>Our impression of how far away a sound is depends on several cues. Quiet, dark, and reverberant sounds appear distant, whereas loud, bright, and dry ones appear close. With level and brightness alone, producers can therefore create depth before they add any reverb. Figures 10.1 and 10.2 show how we located the instruments in each mix.</p>
+<div className="figure figure-numbered">
+<div className="soundstage-grid">
+<div className="soundstage"><p className="soundstage-name">Jens Bogren</p>
+<picture>
+<source srcSet="Figures/v2/soundstage-bogren-narrow.svg" media="(max-width: 600px)" />
+<img src="Figures/v2/soundstage-bogren.svg" alt="Bogren: Synth pads sit behind the cymbals and toms. The central bass, kick, snare and lead vocals progress from back to front, with guitars and harmonising vocals to either side." loading="lazy" />
+</picture></div>
+<div className="soundstage"><p className="soundstage-name">Mike Exeter</p>
+<picture>
+<source srcSet="Figures/v2/soundstage-exeter-narrow.svg" media="(max-width: 600px)" />
+<img src="Figures/v2/soundstage-exeter.svg" alt="Exeter: Harmonising vocals and toms sit behind the synth pads and wide guitars. At centre, the snare is behind the kick and lead vocals, and the bass is furthest forward." loading="lazy" />
+</picture></div>
+<div className="soundstage"><p className="soundstage-name">Adam ‘Nolly’ Getgood</p>
+<picture>
+<source srcSet="Figures/v2/soundstage-getgood-narrow.svg" media="(max-width: 600px)" />
+<img src="Figures/v2/soundstage-getgood.svg" alt="Getgood: The cymbal overheads sit apart at the back. Synth pads and toms are behind the clustered bass, kick, snare and voices, with the guitars wide and lead vocals in front." loading="lazy" />
+</picture></div>
+<div className="soundstage"><p className="soundstage-name">Josh Middleton</p>
+<picture>
+<source srcSet="Figures/v2/soundstage-middleton-narrow.svg" media="(max-width: 600px)" />
+<img src="Figures/v2/soundstage-middleton.svg" alt="Middleton: The overheads and synth pads sit behind the toms and harmonising vocals. The bass, snare and kick sit on the centre line, with lead vocals further forward and guitars to either side." loading="lazy" />
+</picture></div>
+</div>
+<div className="figure-caption"><strong>Figure 10.1:</strong> Soundstages of the mixes by Bogren, Exeter, Getgood, and Middleton, as we heard them. The horizontal axis shows stereo position, and the vertical axis shows distance, with the front at the bottom. Frequency range is not shown.</div>
+</div>
+<div className="figure figure-numbered">
+<div className="soundstage-grid">
+<div className="soundstage"><p className="soundstage-name">Fredrik Nordström</p>
+<picture>
+<source srcSet="Figures/v2/soundstage-nordstrom-narrow.svg" media="(max-width: 600px)" />
+<img src="Figures/v2/soundstage-nordstrom.svg" alt="Nordström: Harmonising vocals and synth pads sit at the back. The overheads span the stage just in front of the toms. Central kick, snare, bass and lead vocals progress towards the front." loading="lazy" />
+</picture></div>
+<div className="soundstage"><p className="soundstage-name">Buster Odeholm</p>
+<picture>
+<source srcSet="Figures/v2/soundstage-odeholm-narrow.svg" media="(max-width: 600px)" />
+<img src="Figures/v2/soundstage-odeholm.svg" alt="Odeholm: Wide overheads and synth pads sit behind the bass and harmonising vocals. Central lead vocals sit among the toms, with the snare and kick further forward and guitars either side." loading="lazy" />
+</picture></div>
+<div className="soundstage"><p className="soundstage-name">Dave Otero</p>
+<picture>
+<source srcSet="Figures/v2/soundstage-otero-narrow.svg" media="(max-width: 600px)" />
+<img src="Figures/v2/soundstage-otero.svg" alt="Otero: The cymbal overheads sit at the back, followed by synth pads, toms and harmonising vocals. The guitars are near the sides, and central lead vocals are behind the snare and kick." loading="lazy" />
+</picture></div>
+<div className="soundstage"><p className="soundstage-name">Andrew Scheps</p>
+<picture>
+<source srcSet="Figures/v2/soundstage-scheps-narrow.svg" media="(max-width: 600px)" />
+<img src="Figures/v2/soundstage-scheps.svg" alt="Scheps: Harmonising vocals sit at the rear. The kick is just ahead of the wide cymbal span, behind the guitars, toms, synth pads and lead vocals. The snare and bass sit further forward." loading="lazy" />
+</picture></div>
+</div>
+<div className="figure-caption"><strong>Figure 10.2:</strong> Soundstages of the mixes by Nordström, Odeholm, Otero, and Scheps.</div>
+</div>
+<p>Three solutions illustrate the range:</p>
+<ul>
+<li><strong>A band behind its guitars:</strong> Scheps placed most of the drum kit behind the wall of guitars and brought the snare to the foreground. His lead vocals also sit further back than in the other mixes, as he used reverb for them where others preferred delay. The impression is that of a band on a stage.</li>
+<li><strong>Shells in front, cymbals behind:</strong> Otero and Exeter gave the drum shells centre stage and let the cymbals recede. Kick and snare are the most direct, but the kit still has a front and a back.</li>
+<li><strong>Drums and guitars close:</strong> Odeholm brought drum shells and guitars as near to the listener as possible, with the cymbals and synthesisers further back. High frequencies fade with distance in everyday life, so the extreme brightness of his mix makes it seem closer still.</li>
+</ul>
+<p>Bogren’s mix shows that reverberation need not push a sound away. His vocals have clearly audible effects and are still among the most present.</p>
+<ListeningExample example="ch10-depth" question={<><p>Compare the first chorus in the mixes by Scheps and Odeholm. Where is the snare in relation to the guitars, and where are the cymbals? Then switch to the mono versions. What remains of the distance between the sounds?</p></>} answer={<><p>In Scheps’s mix, the snare stands in front of the guitars, while the kick and the cymbals sit well back. Odeholm’s kick and snare are right at the front, with the cymbals behind them. Mono removes the width and may shift the balance, but level, brightness, and reverb still suggest distance. Depth is therefore more than a stereo effect, and it can survive on a single small speaker.</p></>}><h3>Listen: how far away are the drums?</h3></ListeningExample>
+<h2 id="reverb-and-delay">Reverb and delay</h2>
+<p>Guitars and bass usually stay dry<sup id="ref-1"><a href="#endnote-1">1</a></sup> in metal, which keeps riffs tight. Drums and vocals receive most of the ambience, although the producers disagreed about how much of it the listener should notice.</p>
+<p>On the drums, Bogren used four reverbs with separate tasks, and Exeter used a considerable amount. Much of it disappears behind the guitars. Its effect becomes clear only when it is removed because, as Exeter put it, ‘the moment you take it away, it all jumps forward too much’. Odeholm’s single drum reverb is long but low in level, and Getgood’s is meant to go unnoticed. Scheps saved a large snare reverb for the breakdown and the end of the song, where there is room for it.</p>
+<p>For vocals, most producers preferred delay<sup id="ref-2"><a href="#endnote-2">2</a></sup> to reverb or combined the two, as echoes tend to keep the words clearer. Bogren and Exeter used longer delays, and Getgood and Middleton shorter ones. No single reverb time suits all these purposes. Exeter’s vocal reverb lasted 3.5 seconds, for example, while Scheps used a short ambience for most of his snare.</p>
+<aside className="sidebar-box">
+<h3>Reverb as a tool</h3>
+<p>Reverb gives metal producers more than the impression of a room. It can lengthen a snare hit until the next kick, add punch to a tom, or connect samples with the recorded cymbals. With pre-delay, a short gap before the reverb starts, the attack stays clear. Several reverbs together can still blur it, so check whether their tails cover the next kick or move the kit too far back.</p>
+</aside>
+<h2 id="space-for-the-orchestra">Space for the orchestra</h2>
+<p>The breakdown in the middle of ‘In Solitude’ asked the producers to find room for strings and brass within an already full mix. Their answers ranged from barely audible to prominent, and they changed which part of the song seemed largest.</p>
+<ListeningExample example="ch10-orchestra" question={<><p>Listen to the breakdown in the mixes by Bogren and Nordström. Which orchestral instruments do you notice, and do they make the section heavier, larger, or simply busier?</p></>} answer={<><p>Bogren lets the strings shine and brings in the brass from time to time. Nordström keeps the strings low and does not feature the brass, so that the band remains at the centre. Scheps told us that he finds high strings can take away from heaviness, although he regards this as a personal preference.</p></>}><h3>Listen: what does the orchestra add?</h3></ListeningExample>
+<h2 id="what-space-does-for-heaviness">What space does for heaviness</h2>
+<p>Closeness and size are two different ways of overwhelming a listener. A mix with everything at the front confronts us directly, whereas one with more depth can seem larger because it leaves room for instruments to be near or far. Producers can also move between the two within a song, for instance by opening the space in a breakdown.</p>
+<aside className="sidebar-box">
+<h3>Try this</h3>
+<p>Mix a section of ‘In Solitude’ in three versions. Use panning alone for the first, add stereo widening in the second, and create depth with level, brightness, and reverb in the third. Compare them on headphones, on speakers, and in mono.</p>
+</aside>
+<aside className="sidebar-box">
+<h3>Rules of thumb</h3>
+<ul>
+<li>Treat width and depth as part of heaviness. A mix can feel crushingly close or vast, and contrast between the two can be stronger than either.</li>
+<li>Keep the lowest frequencies near the centre, and build width from higher frequencies and ambience.</li>
+<li>Place sounds at different distances with level and brightness before you add reverb.</li>
+<li>Decide where the listener should stand, whether on stage with the band, in the crowd, or in a control room.</li>
+<li>Check the mix in mono and at low volume to hear whether the spatial decisions still work.</li>
+</ul>
+</aside>
+<h2 id="endnotes">Endnotes</h2>
+<ol className="endnotes">
+<li id="endnote-1">With little or no audible reverb or delay. A <em>dry</em> signal is also one that has not passed through an effect. <a className="backref" href="#ref-1">↩</a></li>
+<li id="endnote-2">One or more echoes of a sound. Short delays add depth while keeping a voice close. <a className="backref" href="#ref-2">↩</a></li>
+</ol>
+<aside className="citation-box" aria-label="Citation and Licence">
           <strong>Citation</strong>
-          <p>Please cite as: Jan-Peter Herbst &amp; Mark Mynett (2025). <em>Heaviness in Metal Music Production: A Practical Guide</em>. Self-Published, <a href="https://himmp.net" target="_blank" rel="noopener noreferrer">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608064" target="_blank" rel="noopener noreferrer">10.5281/zenodo.17608064</a>.</p>
+          <p><span data-guide-version-line="">Version 2.0, 29 December 2026</span></p>
+          <p>Please cite as: <span data-guide-citation="">Jan-Peter Herbst &amp; Mark Mynett (2026). <em>Heaviness in Metal Music Production: A Practical Guide</em> (Version 2.0). Self-published, <a href="https://himmp.net">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608063">10.5281/zenodo.17608063</a>.</span></p>
           <strong>Copyright &amp; Licence</strong>
-          <p>© 2025 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
+          <p>© 2025, 2026 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
         </aside>
         <div className="chapter-resources">
           <div className="container">

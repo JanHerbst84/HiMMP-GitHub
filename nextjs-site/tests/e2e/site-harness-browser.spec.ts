@@ -27,7 +27,7 @@ async function prepareContext(context: BrowserContext) {
   });
 }
 
-test("shared browser probes and WebKit smoke", async ({ playwright, channel }, testInfo) => {
+test("shared Chromium browser probes", async ({ playwright, channel }, testInfo) => {
   test.setTimeout(180_000);
   const routes = site.routes.filter(({ path }) => matrixRoutes.has(path));
   const chromium = await playwright.chromium.launch({ channel });
@@ -50,7 +50,10 @@ test("shared browser probes and WebKit smoke", async ({ playwright, channel }, t
   } finally {
     await chromium.close();
   }
+});
 
+test("shared WebKit smoke", async ({ playwright }, testInfo) => {
+  test.setTimeout(180_000);
   const smoke = await smokeSiteWebKit(playwright.webkit, site, { prepareContext, webkitLaunch: { channel: undefined } });
   await testInfo.attach("webkit-smoke", {
     body: JSON.stringify(smoke, null, 2), contentType: "application/json"

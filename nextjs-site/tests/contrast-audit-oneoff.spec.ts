@@ -7,12 +7,12 @@
  *
  * Walks every visible text element on every route in both schemes
  * (default + explicit dark), and writes a JSON list of failures
- * to `/tmp/d9e-baseline.json` for triage.
+ * to `d9e-baseline.json` in the Playwright output directory for triage.
  */
 
 import { expect } from "@playwright/test";
 import { test } from "./site-test";
-import { writeFileSync, readFileSync, existsSync } from "node:fs";
+import { writeFileSync, readFileSync, existsSync, mkdirSync } from "node:fs";
 import path from "node:path";
 
 const inventoryPath = path.resolve(__dirname, "../.migration/current-site-inventory.json");
@@ -22,7 +22,22 @@ const inventory = JSON.parse(readFileSync(inventoryPath, "utf8")) as {
 const routes = inventory.pages.map((page) => "/" + page.path);
 
 const auditScript = `(() => {
-  function parseRgb(s){const m=s.match(/rgba?\\(([^)]+)\\)/);if(!m)return null;const p=m[1].split(',').map(x=>Number(x.trim()));return [p[0],p[1],p[2],p[3]!==undefined?p[3]:1];}
+  const canvas = document.createElement('canvas');
+  canvas.width = canvas.height = 1;
+  const context = canvas.getContext('2d', { willReadFrequently: true });
+  const colours = new Map();
+
+  function parseRgb(value) {
+    if (!CSS.supports('color', value)) return null;
+    if (!colours.has(value)) {
+      context.clearRect(0, 0, 1, 1);
+      context.fillStyle = value;
+      context.fillRect(0, 0, 1, 1);
+      const [red, green, blue, alpha] = context.getImageData(0, 0, 1, 1).data;
+      colours.set(value, [red, green, blue, alpha / 255]);
+    }
+    return colours.get(value);
+  }
   function effectiveBg(el){
     // Element's own bg first (handles .resource-button etc. with explicit bg).
     const own=getComputedStyle(el);
@@ -101,31 +116,33 @@ type Finding = {
   threshold: number;
 };
 
-const OUTPUT = "/tmp/d9e-baseline.json";
+const auditFilename = "d9e-baseline.json";
 
-function appendFindings(newFindings: Finding[]) {
+function appendFindings(output: string, newFindings: Finding[]) {
   let existing: Finding[] = [];
-  if (existsSync(OUTPUT)) {
+  if (existsSync(output)) {
     try {
-      existing = JSON.parse(readFileSync(OUTPUT, "utf8"));
+      existing = JSON.parse(readFileSync(output, "utf8"));
     } catch {
       existing = [];
     }
   }
   existing.push(...newFindings);
-  writeFileSync(OUTPUT, JSON.stringify(existing, null, 2));
+  writeFileSync(output, JSON.stringify(existing, null, 2));
 }
 
 test.describe.serial("D-9-e baseline audit", () => {
-  test("reset output file", async () => {
-    writeFileSync(OUTPUT, "[]");
+  test("reset output file", async ({}, testInfo) => {
+    mkdirSync(testInfo.project.outputDir, { recursive: true });
+    writeFileSync(path.join(testInfo.project.outputDir, auditFilename), "[]");
   });
 
   for (const route of routes) {
-    test(`light: ${route}`, async ({ page }) => {
-      await page.goto(`http://localhost:4173${route}`);
+    test(`light: ${route}`, async ({ page }, testInfo) => {
+      await page.goto(route);
       const findings = await page.evaluate(auditScript);
       appendFindings(
+        path.join(testInfo.project.outputDir, auditFilename),
         (findings as Omit<Finding, "route" | "scheme">[]).map((f) => ({
           route,
           scheme: "light",
@@ -133,7 +150,7 @@ test.describe.serial("D-9-e baseline audit", () => {
         }))
       );
     });
-    test(`dark: ${route}`, async ({ page }) => {
+    test(`dark: ${route}`, async ({ page }, testInfo) => {
       await page.addInitScript(() => {
         try {
           window.localStorage.setItem("himmp-theme", "dark");
@@ -141,9 +158,10 @@ test.describe.serial("D-9-e baseline audit", () => {
           /* swallow */
         }
       });
-      await page.goto(`http://localhost:4173${route}`);
+      await page.goto(route);
       const findings = await page.evaluate(auditScript);
       appendFindings(
+        path.join(testInfo.project.outputDir, auditFilename),
         (findings as Omit<Finding, "route" | "scheme">[]).map((f) => ({
           route,
           scheme: "dark",

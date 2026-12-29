@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
+import guideVersion from "@/src/site/data/guide-version.json";
 import { applyJsonLdPatches } from "@/src/site/data/jsonld-patches";
 
 export type LegacyScript = {
@@ -251,10 +252,40 @@ function extractMetaMap(source: string, attributeName: "property" | "name", pref
   return values;
 }
 
+function guideHeadMeta(sourceFile: string, legacy: LegacyMeta[]): LegacyMeta[] {
+  const home = sourceFile === "findings.html";
+  const meta = legacy.filter(({ key }) =>
+    key !== "article:modified_time" && (!home || ![
+      "citation_author", "citation_doi", "citation_title", "citation_publication_date", "citation_online_date"
+    ].includes(key))
+  );
+  const name = (key: string, content: string) => meta.push({ attributeName: "name", key, content });
+  name("guide-version", guideVersion.version);
+  name("guide-status", guideVersion.status);
+  if (guideVersion.date) {
+    name("guide-date", guideVersion.date);
+    meta.push({ attributeName: "property", key: "article:modified_time", content: `${guideVersion.date}T00:00:00+00:00` });
+  }
+  if (home) {
+    const doi = guideVersion.doi ?? guideVersion.conceptDoi;
+    if (doi) name("citation_doi", doi);
+    name("citation_title", guideVersion.title);
+    for (const author of guideVersion.authors) name("citation_author", author);
+    if (guideVersion.date) {
+      const date = (guideVersion.date as string).replaceAll("-", "/");
+      name("citation_publication_date", date);
+      name("citation_online_date", date);
+    }
+  }
+  return meta;
+}
+
 export function getLegacyPageContent(sourceFile: string): LegacyPageContent {
   const source = readSource(sourceFile);
   const title = stripTags(firstMatch(source, /<title>([\s\S]*?)<\/title>/i) ?? "");
 
+  const originalHeadMeta = extractHeadMeta(source);
+  const isGuide = sourceFile === "findings.html" || sourceFile.startsWith("findings/");
   return {
     sourceFile,
     title,
@@ -262,7 +293,7 @@ export function getLegacyPageContent(sourceFile: string): LegacyPageContent {
     canonical: firstMatch(source, /<link\s+rel="canonical"\s+href="([^"]*)"/i),
     openGraph: extractMetaMap(source, "property", "og"),
     twitter: extractMetaMap(source, "name", "twitter"),
-    headMeta: extractHeadMeta(source),
+    headMeta: isGuide ? guideHeadMeta(sourceFile, originalHeadMeta) : originalHeadMeta,
     headLinks: extractHeadLinks(source),
     headStyles: extractHeadStyles(source),
     jsonLdScripts: applyJsonLdPatches(sourceFile, extractJsonLd(source)),

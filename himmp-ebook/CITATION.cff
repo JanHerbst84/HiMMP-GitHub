@@ -5,7 +5,7 @@ title: "Heaviness in Metal Music Production: A Producer's Guide"
 authors:
   - family-names: Herbst
     given-names: Jan-Peter
-    orcid: "https://orcid.org/0000-0002-0872-6084"
+    orcid: "https://orcid.org/0000-0001-7453-0141"
   - family-names: Mynett
     given-names: Mark
     orcid: "https://orcid.org/0000-0003-0020-3019"
@@ -27,11 +27,11 @@ keywords:
   - naturalistic production
   - hyperreal production
 license: CC-BY-4.0
-date-released: "2025-01-14"
+date-released: "2025-11-14"
 version: "1.0.0"
 doi: 10.5281/zenodo.17608064
 url: "https://himmp.net"
-repository-code: "https://github.com/yourusername/himmp-ebook"
+repository-code: "https://github.com/JanHerbst84/HiMMP-GitHub"
 funding:
   - name: "Arts and Humanities Research Council (AHRC)"
     country: "GB"

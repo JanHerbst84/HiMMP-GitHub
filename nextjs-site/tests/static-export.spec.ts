@@ -701,7 +701,8 @@ test.describe("static export legacy route smoke", () => {
     );
     await expect(comparisonPlayer.locator(".current-mix-name")).toHaveText("Dave Otero");
     await expect(audio).toHaveAttribute("src", "../assets/audio/Otero.mp3");
-    await expect.poll(() => audio.evaluate((element) => (element as HTMLAudioElement).currentTime)).toBe(42);
+    // The map preserves the song position across the producer files' small offsets.
+    await expect.poll(() => audio.evaluate((element) => (element as HTMLAudioElement).currentTime)).toBeCloseTo(42, 1);
     await expect(comparisonPlayer.locator(".enhanced-audio-status")).toContainText("Dave Otero");
 
     await waitForLocalResponses();
@@ -751,14 +752,14 @@ test.describe("static export legacy route smoke", () => {
     await expect(page.locator(".chapters-grid .chapter-card")).toHaveCount(15);
     await expect(page.locator(".chapters-grid .chapter-card").first()).toContainText("1. The pursuit of heaviness");
 
-    const portraits = await page
-      .locator("#main-content .author-bio .figure.portrait img")
-      .evaluateAll((images) => images.map((image) => {
-        const { width, height } = image.getBoundingClientRect();
-        return { width, height };
-      }));
-    expect(portraits).toHaveLength(2);
-    for (const { width, height } of portraits) {
+    const figures = page.locator("#main-content .author-bio .figure.portrait");
+    await expect(figures).toHaveCount(2);
+    for (const figure of await figures.all()) {
+      // The bios sit below the lazy-loading threshold on the longer guide home.
+      await figure.scrollIntoViewIfNeeded();
+      const portrait = figure.locator("img");
+      await expect.poll(() => portrait.evaluate((image: HTMLImageElement) => image.naturalWidth)).toBeGreaterThan(0);
+      const { width, height } = await portrait.evaluate((image) => image.getBoundingClientRect());
       expect(width).toBeGreaterThan(0);
       expect(width).toBeLessThanOrEqual(220);
       expect(height).toBeGreaterThan(0);
@@ -895,7 +896,7 @@ test.describe("static export legacy route smoke", () => {
   test("chapter copyright notices render as UTF-8", async ({ page }) => {
     for (const route of ["/findings/11-subjective.html", "/findings/13-future.html"]) {
       await page.goto(route);
-      await expect(page.locator("#main-content").getByText(/^© 2025 Jan-Peter Herbst and Mark Mynett\./)).toBeVisible();
+      await expect(page.locator("#main-content").getByText(/^© 2025, 2026 Jan-Peter Herbst and Mark Mynett\./)).toBeVisible();
     }
   });
 
@@ -924,7 +925,7 @@ test.describe("static export legacy route smoke", () => {
     await expect(page.locator("#main-content .chapter-nav")).toHaveCount(1);
     await expect(page.locator("#main-content .chapter-nav")).toBeHidden();
     await expect(page.locator("#main-content .chapter-content")).toContainText(
-      "One of the most significant insights to result from the research was the concept"
+      "The impact of the whole then matters more than the identity of its parts."
     );
     await expect(page.locator(".findings-reader-panel__status")).toHaveText("Chapter 7 of 14");
     await expect(page.getByRole("navigation", { name: "Chapter paging at start" })).toBeVisible();

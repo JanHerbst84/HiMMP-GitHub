@@ -21,10 +21,10 @@ export type FindingsChapterHeading = { id: string; text: string };
  * IDs match the values baked into the JSX below by `injectH2Ids`.
  */
 export const FindingsChapter14Headings: FindingsChapterHeading[] = [
-  { id: "core-himmp-publications", text: "Core HiMMP publications" },
-  { id: "foundational-journal-article", text: "Foundational journal article" },
-  { id: "professional-production-guide", text: "Professional production guide" },
-  { id: "further-himmp-project-outputs", text: "Further HiMMP project outputs" }
+  { id: "the-two-himmp-books", text: "The two HiMMP books" },
+  { id: "an-article-on-analysing-the-mixes", text: "An article on analysing the mixes" },
+  { id: "a-manual-for-metal-production", text: "A manual for metal production" },
+  { id: "more-from-the-project", text: "More from the project" }
 ];
 
 export function FindingsChapter14() {
@@ -35,7 +35,7 @@ export function FindingsChapter14() {
       <div className="container">
         <div className="hero-content">
           <h1 className="hero-title">Chapter 14: Recommended reading</h1>
-          <p className="hero-text">Essential reading on heaviness in metal music production.</p>
+          <p className="hero-text">Books and articles behind this guide, and where to read more.</p>
         </div>
       </div>
     </section>
@@ -62,49 +62,29 @@ export function FindingsChapter14() {
     </div>
     <section className="content-section">
       <div className="container chapter-content" style={{ "--chapter": "'14'" } as Record<string, string>}>
-        <p><em>Heaviness in Metal Music Production: A Practical Guide</em> has synthesised insights from the HiMMP research project to provide practical guidance on creating heaviness in metal music production. For those seeking to deepen their understanding of the theoretical foundations, production techniques, and broader context of this research, we recommend the following essential reading.</p>
-
-        <h2 id="core-himmp-publications">Core HiMMP publications</h2>
-        <p>The comprehensive scholarly work underlying the practical guide is available in two complementary volumes published by Routledge:</p>
-
-        <h3>Volume 1: Theoretical framework</h3>
-        <p><strong>Herbst, Jan-Peter &amp; Mynett, Mark</strong> (2025). <em>Heaviness in Metal Music Production, Volume 1: How and Why It Works</em>. Abingdon: Routledge. DOI: <a href="https://doi.org/10.4324/9781003325727" target="_blank" rel="noopener noreferrer">10.4324/9781003325727</a></p>
-        <p>This volume provides the theoretical framework and empirical foundation for understanding heaviness in metal production. It examines the sonic, performative, structural, and affective dimensions of heaviness through detailed analysis of professional production practices, thereby establishing the conceptual basis for the naturalistic and hyperreal production philosophies explored in the practical guide.</p>
-
-        <h3>Volume 2: Producer case studies</h3>
-        <p><strong>Herbst, Jan-Peter &amp; Mynett, Mark</strong> (2025). <em>Heaviness in Metal Music Production, Volume 2: Learn from the Masters</em>. Abingdon: Routledge. DOI: <a href="https://doi.org/10.4324/9781003564089" target="_blank" rel="noopener noreferrer">10.4324/9781003564089</a></p>
-        <p>Volume 2 presents in-depth case studies of the eight leading metal producers featured in the HiMMP research project. Through extended interviews and detailed technical analysis of their commissioned mixes, this volume offers unprecedented insight into how leading professionals conceptualise and create heaviness across the naturalistic-hyperreal spectrum.</p>
-
-        <h2 id="foundational-journal-article">Foundational journal article</h2>
-
-        <p><strong>Herbst, Jan-Peter &amp; Smialek, Eric</strong> (2025). "'Mixed' Results: An Introduction to Analyzing Metal Production through Eight Commissioned Metal Mixes". <em>Zeitschrift der Gesellschaft für Musiktheorie</em> (Journal of the German-Speaking Society for Music Theory), 22/1. DOI: <a href="https://doi.org/10.31751/1222" target="_blank" rel="noopener noreferrer">10.31751/1222</a></p>
-        <p>This peer-reviewed article introduces the methodological approach of the HiMMP project and explains how commissioned mixes from leading producers enable controlled analysis of production variables. The article demonstrates how this research method reveals the philosophical and technical diversity within professional metal production. It establishes the framework for understanding the naturalistic and hyperreal approaches detailed in the practical guide.</p>
-
-        <h2 id="professional-production-guide">Professional production guide</h2>
-
-        <p><strong>Mynett, Mark</strong> (2017). <em>Metal Music Manual: Producing, Engineering, Mixing, and Mastering Contemporary Heavy Music</em>. Abingdon: Routledge. DOI: <a href="https://doi.org/10.4324/9781315750071" target="_blank" rel="noopener noreferrer">10.4324/9781315750071</a></p>
-        <p>This comprehensive professional guide covers all aspects of metal production, from pre-production through mastering. Written by HiMMP co-investigator Mark Mynett, the Manual provides detailed technical instruction alongside conceptual frameworks for understanding heavy music production. It serves as an essential companion to the practical guide and offers extensive practical guidance on implementing the techniques and approaches discussed throughout the HiMMP research.</p>
-
-        <h2 id="further-himmp-project-outputs">Further HiMMP project outputs</h2>
-        <p>The HiMMP project has generated a substantial body of research outputs including journal articles, book chapters, conference presentations, and industry publications. For a complete listing of project outputs and additional recommended reading on metal production, heaviness, and related topics, please visit our <a href="../publications.html">Publications page</a>.</p>
-        <p>The Publications page includes:</p>
-        <ul>
-          <li><strong>Academic Publications:</strong> Peer-reviewed articles exploring specific aspects of heaviness, production aesthetics, and methodological innovations</li>
-          <li><strong>Industry Publications:</strong> Practical guides and technical articles for working professionals</li>
-          <li><strong>Conference Presentations:</strong> Research presentations at academic and industry conferences</li>
-          <li><strong>Further Reading:</strong> Curated recommendations for foundational texts in metal studies, music production research, and audio engineering</li>
-        </ul>
-
-        <aside className="sidebar-box">
-          <strong>Open access commitment</strong>
-          <p>The HiMMP project is committed to making research accessible to both academic and professional communities. All core publications, including both Routledge volumes, are published under Creative Commons licences and are freely available for download. Visit our <a href="../publications.html">Publications page</a> for direct access to all project outputs.</p>
-        </aside>
-
-        <aside className="citation-box" aria-label="Citation and Licence">
+<p>This guide condenses the results of a larger research project. If you would like to read the full interviews, follow the theory, or learn more about particular techniques, the following publications are the best places to continue.</p>
+<h2 id="the-two-himmp-books">The two HiMMP books</h2>
+<p>Both volumes are published by Routledge and can be read free of charge.</p>
+<h3>Volume 1: how and why heaviness works</h3>
+<p>Herbst, Jan-Peter &amp; Mynett, Mark (2025). <em>Heaviness in Metal Music Production, Volume I: How and Why It Works</em>. Abingdon: Routledge. DOI: <a href="https://doi.org/10.4324/9781003325727" target="_blank" rel="noopener noreferrer">10.4324/9781003325727</a></p>
+<p>The first volume explains what heaviness is and how sound, performance, song structure, and emotion contribute to it. Its chapter ‘In the Producers’ Lair’ compares the eight mixes of ‘In Solitude’ and forms the basis of much of this guide. Read it if you want to know the evidence behind the naturalistic and hyperreal approaches.</p>
+<h3>Volume 2: the producers in their own words</h3>
+<p>Herbst, Jan-Peter &amp; Mynett, Mark (2025). <em>Heaviness in Metal Music Production, Volume II: Learn from the Masters</em>. Abingdon: Routledge. DOI: <a href="https://doi.org/10.4324/9781003564089" target="_blank" rel="noopener noreferrer">10.4324/9781003564089</a></p>
+<p>The second volume contains the interviews with all eight producers and the detailed walkthroughs of their mixes, with many screenshots. Most quotations in this guide come from it. Choose one producer, and read the chapter while you listen to the mix.</p>
+<h2 id="an-article-on-analysing-the-mixes">An article on analysing the mixes</h2>
+<p>Herbst, Jan-Peter &amp; Smialek, Eric (2025). ‘“Mixed” Results: An Introduction to Analyzing Music Production through Eight Commissioned Metal Mixes’. <em>Zeitschrift der Gesellschaft für Musiktheorie</em>, 22/1. DOI: <a href="https://doi.org/10.31751/1222" target="_blank" rel="noopener noreferrer">10.31751/1222</a></p>
+<p>This open access article shows how to analyse productions when the song and the recordings are the same. It introduces methods for hearing and visualising differences between mixes, which makes it useful for teachers and students as well as for producers who want to train their listening.</p>
+<h2 id="a-manual-for-metal-production">A manual for metal production</h2>
+<p>Mynett, Mark (2017). <em>Metal Music Manual: Producing, Engineering, Mixing, and Mastering Contemporary Heavy Music</em>. Abingdon: Routledge. DOI: <a href="https://doi.org/10.4324/9781315750071" target="_blank" rel="noopener noreferrer">10.4324/9781315750071</a></p>
+<p>Mark Mynett’s book covers the complete process from pre-production to mastering. It explains many techniques mentioned in this guide step by step, so it is a good companion if you want to put them into practice.</p>
+<h2 id="more-from-the-project">More from the project</h2>
+<p>Journal articles, book chapters, talks, and magazine features by the project team are listed on our <a href="../publications.html">Publications page</a>, which also recommends further reading on metal, music production, and audio engineering. The recordings, mixes, stems, and videos are available in the <a href="https://huddersfield.app.box.com/s/8gren2ma4kesvf5vwip2axzz1v8sawur" target="_blank" rel="noopener noreferrer">HiMMP Research Dataset</a>.</p>
+<aside className="citation-box" aria-label="Citation and Licence">
           <strong>Citation</strong>
-          <p>Please cite as: Jan-Peter Herbst &amp; Mark Mynett (2025). <em>Heaviness in Metal Music Production: A Practical Guide</em>. Self-Published, <a href="https://himmp.net" target="_blank" rel="noopener noreferrer">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608064" target="_blank" rel="noopener noreferrer">10.5281/zenodo.17608064</a>.</p>
+          <p><span data-guide-version-line="">Version 2.0, 29 December 2026</span></p>
+          <p>Please cite as: <span data-guide-citation="">Jan-Peter Herbst &amp; Mark Mynett (2026). <em>Heaviness in Metal Music Production: A Practical Guide</em> (Version 2.0). Self-published, <a href="https://himmp.net">www.himmp.net</a>. DOI: <a href="https://doi.org/10.5281/zenodo.17608063">10.5281/zenodo.17608063</a>.</span></p>
           <strong>Copyright &amp; Licence</strong>
-          <p>© 2025 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
+          <p>© 2025, 2026 Jan-Peter Herbst and Mark Mynett. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">Creative Commons Attribution (CC BY 4.0)</a>. You are free to share and adapt the material for any purpose, provided appropriate credit is given.</p>
         </aside>
         <div className="chapter-resources">
           <div className="container">
