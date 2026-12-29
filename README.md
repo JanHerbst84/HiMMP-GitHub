@@ -51,7 +51,7 @@ npm run typecheck
 npm run build            # lightweight export (no audio)
 npm run parity:content && npm run parity:text && npm run parity:links
 npx playwright test
-npm run build:audio      # promotable artifact (45 MP3s)
+npm run build:audio      # promotable artifact (78 MP3s)
 npm run preflight:deploy
 ```
 

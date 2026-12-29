@@ -20,6 +20,7 @@ export type MixComparisonEmbedProps = {
 type PlayerProps = MixComparisonEmbedProps & {
   sections: SongSection[];
   mixSegments: (SongSegment[] | null)[];
+  deferPreload?: boolean;
 };
 
 type StatusState = "ready" | "loading" | "error";
@@ -30,7 +31,12 @@ type PendingSeek = {
   resume: boolean;
 };
 
-export function MixComparisonPlayer({ mixes, note, waveformHeights, sections, mixSegments }: PlayerProps) {
+function loadMetadata(audio: HTMLAudioElement) {
+  audio.preload = "metadata";
+  audio.load();
+}
+
+export function MixComparisonPlayer({ mixes, note, waveformHeights, sections, mixSegments, deferPreload }: PlayerProps) {
   const audioRef = useRef<HTMLAudioElement>(null);
   const pending = useRef<PendingSeek>(null);
   const selected = useRef(0);
@@ -83,7 +89,7 @@ export function MixComparisonPlayer({ mixes, note, waveformHeights, sections, mi
   }
 
   useLayoutEffect(() => {
-    if (pending.current?.index === index) audioRef.current?.load();
+    if (pending.current?.index === index && audioRef.current) loadMetadata(audioRef.current);
   }, [index]);
 
   function loadedMetadata(audio: HTMLAudioElement) {
@@ -113,7 +119,7 @@ export function MixComparisonPlayer({ mixes, note, waveformHeights, sections, mi
     } else if (audio.readyState === 0) {
       pending.current = { index, time: target.time, resume: false };
       setState("loading");
-      audio.load();
+      loadMetadata(audio);
     } else {
       seek(audio, target.time);
       setState("ready");
@@ -160,7 +166,7 @@ export function MixComparisonPlayer({ mixes, note, waveformHeights, sections, mi
       <audio
         ref={audioRef}
         controls
-        preload="metadata"
+        preload={deferPreload ? "none" : "metadata"}
         src={activeMix.src}
         onLoadedMetadata={(event) => loadedMetadata(event.currentTarget)}
         onError={(event) => {

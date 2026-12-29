@@ -43,6 +43,19 @@ npm run build:audio
 npm run preflight:deploy
 ```
 
+The offline edition of the practical guide for Zenodo is made from an export
+with audio. The target folder must not exist yet:
+
+```bash
+npm run build:audio
+npm run build:offline-guide -- out /path/to/himmp-practical-guide-2.0
+npm run test:offline-guide
+```
+
+It opens from `index.html` without a web server. The text of every page equals
+the website, and the build stops if a page, a figure or an audio file is missing.
+Version, date, authors and DOI come from `src/site/data/guide-version.json`.
+
 `npm run parity:visual` compares representative legacy and Next-export
 screenshots with ImageMagick and writes artifacts to `.migration/visual-parity/`.
 It hides the fixed header during main-content captures because the current source
@@ -59,7 +72,7 @@ GitHub Actions runs on pull requests and on pushes to `main`, using Node
 24.24.0 and a clean `npm ci` install. The proposed required checks are:
 
 - **Static export, parity, and audits** builds the production static export with
-  the 45 MP3s tracked in Git. It runs the deployment preflight locally on the
+  the 78 MP3s tracked in Git. It runs the deployment preflight locally on the
   runner, all five export parity gates, contrast, JSON-LD, inline-style checks,
   the copy audit, and the production dependency audit.
 - **Browser tests (1 to 3 of 3)** each run a third of the full Playwright suite
