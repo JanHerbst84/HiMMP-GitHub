@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import type { ListeningPlayerData } from "./listening-data";
-import { decodeClips, ListeningTransport } from "./listening-transport";
+import { decodeClips, ListeningTransport, type ReadClip } from "./listening-transport";
 import { claimPlayback, observeNativePlayback, releasePlayback } from "./playback-group";
 
 const levelNotes = {
@@ -67,11 +67,13 @@ function BlindChoice({ versions }: Pick<ListeningPlayerData, "versions">) {
   );
 }
 
-export function ListeningControls({ data }: { data: ListeningPlayerData }) {
+export function ListeningControls({ data, readClip }: { data: ListeningPlayerData; readClip?: ReadClip }) {
   const { clips, layers, versions, mode, padSeconds } = data;
   const [available, setAvailable] = useState(false);
   const [phase, setPhase] = useState<Phase>("ready");
   const [loop, setLoop] = useState(true);
+  const [plainSources, setPlainSources] = useState<string[]>([]);
+  const plainLoad = useRef<Promise<void> | null>(null);
   const [selection, setSelection] = useState<Selection>({ version: 0, layer: clips[0].layer });
   const session = useRef({
     phase: "ready" as Phase,
@@ -101,7 +103,7 @@ export function ListeningControls({ data }: { data: ListeningPlayerData }) {
   }
 
   useEffect(() => {
-    const supported = location.protocol !== "file:" && typeof AudioContext !== "undefined";
+    const supported = (readClip || location.protocol !== "file:") && typeof AudioContext !== "undefined";
     setAvailable(supported);
     const stopObserving = observeNativePlayback();
     return () => {
@@ -111,7 +113,7 @@ export function ListeningControls({ data }: { data: ListeningPlayerData }) {
       session.transport?.stop();
       if (session.context) void session.context.close();
     };
-  }, [session]);
+  }, [readClip, session]);
 
   function begin() {
     const { version, layer } = session.selection;
@@ -151,7 +153,7 @@ export function ListeningControls({ data }: { data: ListeningPlayerData }) {
       updatePhase("loading");
       const [, buffers] = await Promise.all([
         session.context.resume(),
-        session.buffers ?? decodeClips(session.context, clips, request.signal)
+        session.buffers ?? decodeClips(session.context, clips, request.signal, readClip)
       ]);
       if (request.signal.aborted) return;
       session.buffers = buffers;
@@ -194,6 +196,16 @@ export function ListeningControls({ data }: { data: ListeningPlayerData }) {
     }
   }
 
+  function loadPlainPlayers(details: HTMLDetailsElement) {
+    if (!readClip || !details.open || plainLoad.current) return;
+    plainLoad.current = Promise.all(clips.map((clip) => readClip(clip.src)))
+      .then((blobs) => setPlainSources(blobs.map((blob) => URL.createObjectURL(blob))))
+      .catch(() => {
+        plainLoad.current = null;
+        updatePhase("error");
+      });
+  }
+
   const busy = phase === "loading" || phase === "playing";
   return (
     <>
@@ -226,12 +238,12 @@ export function ListeningControls({ data }: { data: ListeningPlayerData }) {
       </fieldset>
       <p className="listening-note">{mode === "sections" ? "Both sections use the same playback gain." : levelNotes[data.loudness]}</p>
       <p className="listening-note">From {formatTime(versions[selection.version].songStart)} in the song.</p>
-      <details className="listening-plain">
+      <details className="listening-plain" onToggle={(event) => loadPlainPlayers(event.currentTarget)}>
         <summary>Plain players</summary>
-        {clips.map((clip) => (
+        {clips.map((clip, index) => (
           <div className="listening-plain-clip" key={`${clip.version}:${clip.layer}`}>
             <span>{clip.label}</span>
-            <audio controls preload="none" src={clip.src} aria-label={clip.label} />
+            <audio controls preload="none" src={readClip ? plainSources[index] : clip.src} aria-label={clip.label} />
           </div>
         ))}
       </details>

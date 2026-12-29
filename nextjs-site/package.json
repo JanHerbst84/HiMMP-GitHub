@@ -41,7 +41,9 @@
     "figures:optimize": "node scripts/optimize-figures.mjs",
     "figures:check": "node scripts/optimize-figures.mjs --check",
     "test:figures": "node scripts/test-optimize-figures.mjs",
-    "audit:csp:live": "node scripts/audit-live-csp.mjs"
+    "audit:csp:live": "node scripts/audit-live-csp.mjs",
+    "build:offline-guide": "node scripts/build-offline-guide.mjs",
+    "test:offline-guide": "playwright test offline-guide.spec.ts"
   },
   "engines": {
     "node": ">=24.0.0",

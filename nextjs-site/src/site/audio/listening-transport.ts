@@ -2,11 +2,13 @@ import type { ListeningClip } from "./listening-data";
 
 const CROSSFADE_SECONDS = 0.015;
 
-export async function decodeClips(context: AudioContext, clips: ListeningClip[], signal: AbortSignal) {
+export type ReadClip = (src: string) => Promise<Blob>;
+
+export async function decodeClips(context: AudioContext, clips: ListeningClip[], signal: AbortSignal, readClip?: ReadClip) {
   return Promise.all(clips.map(async (clip) => {
-    const response = await fetch(clip.src, { signal });
-    if (!response.ok) throw new Error("Clip unavailable");
-    return context.decodeAudioData(await response.arrayBuffer());
+    const source = readClip ? await readClip(clip.src) : await fetch(clip.src, { signal });
+    if (signal.aborted || (source instanceof Response && !source.ok)) throw new Error("Clip unavailable");
+    return context.decodeAudioData(await source.arrayBuffer());
   }));
 }
 
